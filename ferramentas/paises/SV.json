@@ -1,0 +1,73 @@
+{
+ "c": "SV",
+ "idiomas": [
+  "es"
+ ],
+ "tipos": [
+  {
+   "id": "geral",
+   "nome": {
+    "en": "General election",
+    "es": "Elecciones generales"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "pres",
+     "oficio": "presidente",
+     "nome": {
+      "en": "President and Vice President",
+      "es": "Presidente y Vicepresidente"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "dip",
+     "oficio": "camara",
+     "nome": {
+      "en": "Legislative Assembly deputies",
+      "es": "Diputados a la Asamblea Legislativa"
+     },
+     "voto": "lista",
+     "max": 11
+    },
+    {
+     "id": "cm",
+     "oficio": "prefeito",
+     "nome": {
+      "en": "Municipal Council",
+      "es": "Concejo Municipal"
+     },
+     "voto": "nome"
+    }
+   ]
+  }
+ ],
+ "varia": true,
+ "celular": "proibido",
+ "anotacao": "nao_definido",
+ "regra": "A mesa informa ao eleitor que é proibido usar celular, câmera ou outro aparelho de captura de imagem desde o momento de votar até depositar as cédulas (instrutivo do TSE para as mesas, 2024); sobre papel com anotações nada foi encontrado.",
+ "fontes": [
+  {
+   "o": "autoridade eleitoral nacional (TSE)",
+   "url": "https://www.tse.gob.sv/"
+  },
+  {
+   "o": "cédulas, marcas e celular: instrutivo do TSE para as mesas (2024)",
+   "url": "https://transparencia.tse.gob.sv/laip_tse/phocadownload/rutas/2024-01-11/instructivo-JRV-2024.pdf"
+  },
+  {
+   "o": "eleição geral de 2027 (TSE)",
+   "url": "https://tse.gob.sv/docs/CICLO-ELECTORAL-2025-2027-TSE.pdf"
+  },
+  {
+   "o": "fim do segundo turno e cargos de 2027 (imprensa)",
+   "url": "https://www.elsalvador.com/noticias/nacional/elecciones-presidenciales-cambios-votacion-tse/1305029/2026/"
+  },
+  {
+   "o": "vagas por departamento desde 2026 (imprensa)",
+   "url": "https://diario.elmundo.sv/politica/asamblea-reforma-el-codigo-electoral-asi-redistribuyeron-los-60-escanos-legislativos"
+  }
+ ],
+ "duvidas": "O PDF do Código Eleitoral no site do TSE não respondeu; o instrutivo de 2027 não foi encontrado: forma de marcar e celular são os de 2024. Deputados: marca-se a bandeira, a bandeira e rostos, ou só rostos; com só rostos pode-se misturar partidos, o que o tipo 'lista' não mostra. Máximo 11 = San Salvador depois da reforma de maio de 2026 (imprensa); cada departamento tem o seu número. O fim do segundo turno (reforma constitucional de 2025) e a retirada do Parlamento Centro-Americano foram lidos na imprensa. No exterior (voto eletrônico) não há cédula municipal segundo o material visto. Referendo não confirmado."
+}

@@ -1,0 +1,114 @@
+{
+ "c": "EE",
+ "idiomas": [
+  "et"
+ ],
+ "tipos": [
+  {
+   "id": "parlamento",
+   "nome": {
+    "en": "Riigikogu election",
+    "et": "Riigikogu valimised"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "deputado",
+     "oficio": "camara",
+     "nome": {
+      "en": "Member of the Riigikogu",
+      "et": "Riigikogu liige"
+     },
+     "voto": "num",
+     "digitos": 4
+    }
+   ]
+  },
+  {
+   "id": "local",
+   "nome": {
+    "en": "Local council election",
+    "et": "Kohaliku omavalitsuse volikogu valimised"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "conselho",
+     "oficio": "vereador",
+     "nome": {
+      "en": "Municipal council",
+      "et": "Kohaliku omavalitsuse volikogu"
+     },
+     "voto": "num",
+     "digitos": 4
+    }
+   ]
+  },
+  {
+   "id": "europeia",
+   "nome": {
+    "en": "European Parliament election",
+    "et": "Euroopa Parlamendi valimised"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "eurodeputado",
+     "oficio": "parlamento_europeu",
+     "nome": {
+      "en": "Member of the European Parliament",
+      "et": "Euroopa Parlamendi liige"
+     },
+     "voto": "num",
+     "digitos": 4
+    }
+   ]
+  },
+  {
+   "id": "referendo",
+   "nome": {
+    "en": "Referendum",
+    "et": "Rahvahääletus"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "pergunta",
+     "oficio": "referendo",
+     "nome": {
+      "en": "Referendum question",
+      "et": "Rahvahääletuse küsimus"
+     },
+     "voto": "sim"
+    }
+   ]
+  }
+ ],
+ "varia": false,
+ "celular": "nao_definido",
+ "anotacao": "nao_definido",
+ "regra": "Na cabine, com a lista de candidatos na parede, o eleitor escreve na cédula o número de registro do candidato; as páginas oficiais lidas não citam celular nem papel de anotação.",
+ "fontes": [
+  {
+   "o": "autoridade eleitoral nacional: Valimised, Serviço Eleitoral do Estado",
+   "url": "https://www.valimised.ee/"
+  },
+  {
+   "o": "voto por número e referendo jah/ei",
+   "url": "https://www.valimised.ee/en/estonian-elections-nutshell/voting-election-day/voting-election-day-polling-place"
+  },
+  {
+   "o": "números de registro a partir de 101",
+   "url": "https://www.valimised.ee/en/estonian-elections-nutshell/candidate/registration-candidates"
+  },
+  {
+   "o": "próxima eleição do parlamento, 2027",
+   "url": "https://www.valimised.ee/et/riigikogu-valimised-2027"
+  },
+  {
+   "o": "leis eleitorais",
+   "url": "https://www.valimised.ee/en/estonian-elections-nutshell/electoral-acts-estonia"
+  }
+ ],
+ "duvidas": "Celular e anotação na cabine: nada encontrado. Os números começam em 101; o teto de 4 algarismos é folga prática, não regra escrita, e a numeração da europeia não foi conferida (a página cita só parlamento e locais). Também se vota pela internet, escolhendo o candidato na tela. O presidente não é eleito pelo povo. As leis no Riigi Teataja não abriram nesta pesquisa."
+}

@@ -1,0 +1,69 @@
+{
+ "c": "JM",
+ "idiomas": [
+  "en"
+ ],
+ "tipos": [
+  {
+   "id": "geral",
+   "nome": {
+    "en": "General election"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "mp",
+     "oficio": "camara",
+     "nome": {
+      "en": "Member of Parliament"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "local",
+   "nome": {
+    "en": "Local government election"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "cou",
+     "oficio": "vereador",
+     "nome": {
+      "en": "Councillor"
+     },
+     "voto": "nome"
+    }
+   ]
+  }
+ ],
+ "varia": false,
+ "celular": "proibido",
+ "anotacao": "nao_definido",
+ "regra": "O Escritório Eleitoral lembra que o uso de celular ou aparelho parecido dentro da seção de votação é estritamente proibido (aviso de 2025 publicado pelo serviço de informação do governo); não foi achada regra sobre papel com anotações.",
+ "fontes": [
+  {
+   "o": "autoridade eleitoral nacional (Electoral Commission of Jamaica)",
+   "url": "https://ecj.com.jm/"
+  },
+  {
+   "o": "celular proibido na seção (JIS, governo, 2025)",
+   "url": "https://jis.gov.jm/eoj-urges-proper-conduct-on-election-day/"
+  },
+  {
+   "o": "X ao lado do candidato e celular (JIS)",
+   "url": "https://jis.gov.jm/rules-to-obey-on-election-day/"
+  },
+  {
+   "o": "eleição local: 228 divisões (JIS)",
+   "url": "https://jis.gov.jm/information/get-the-facts/local-government-elections-in-jamaica/"
+  },
+  {
+   "o": "Representation of the People Act, cópia antiga",
+   "url": "https://pdba.georgetown.edu/Electoral/Jamaica/jamrep.html"
+  }
+ ],
+ "duvidas": "O site da ECJ recusou a leitura direta e a lei vigente não abriu. Papel com anotações: nenhuma regra oficial encontrada. Em Portmore o prefeito é eleito direto pelo povo segundo fontes não oficiais; o número de cédulas lá não foi confirmado e o cargo ficou fora (o JIS fala em eleger 'councillors and mayors'). Nos demais municípios o prefeito não aparece na cédula (não relido na lei). Referendo está previsto, mas a cédula não foi confirmada."
+}

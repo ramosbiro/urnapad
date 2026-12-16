@@ -1,0 +1,114 @@
+{
+ "c": "LV",
+ "idiomas": [
+  "lv"
+ ],
+ "tipos": [
+  {
+   "id": "parlamento",
+   "nome": {
+    "en": "Saeima election",
+    "lv": "Saeimas vēlēšanas"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "deputado",
+     "oficio": "camara",
+     "nome": {
+      "en": "Member of the Saeima",
+      "lv": "Saeimas deputāts"
+     },
+     "voto": "lista",
+     "max": 12
+    }
+   ]
+  },
+  {
+   "id": "local",
+   "nome": {
+    "en": "Municipal election",
+    "lv": "Pašvaldību vēlēšanas"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "conselho",
+     "oficio": "vereador",
+     "nome": {
+      "en": "Municipal council",
+      "lv": "Pašvaldības dome"
+     },
+     "voto": "lista",
+     "max": 12
+    }
+   ]
+  },
+  {
+   "id": "europeia",
+   "nome": {
+    "en": "European Parliament election",
+    "lv": "Eiropas Parlamenta vēlēšanas"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "eurodeputado",
+     "oficio": "parlamento_europeu",
+     "nome": {
+      "en": "Member of the European Parliament",
+      "lv": "Eiropas Parlamenta deputāts"
+     },
+     "voto": "lista",
+     "max": 12
+    }
+   ]
+  },
+  {
+   "id": "referendo",
+   "nome": {
+    "en": "Referendum",
+    "lv": "Tautas nobalsošana"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "pergunta",
+     "oficio": "referendo",
+     "nome": {
+      "en": "Referendum question",
+      "lv": "Tautas nobalsošanas jautājums"
+     },
+     "voto": "sim"
+    }
+   ]
+  }
+ ],
+ "varia": false,
+ "celular": "nao_definido",
+ "anotacao": "nao_definido",
+ "regra": "O eleitor fica sozinho em sala ou cabine separada, põe no envelope a cédula de uma lista e pode marcar candidatos (art. 23 da lei da Saeima); a lei não cita celular, foto nem papel de anotação do eleitor.",
+ "fontes": [
+  {
+   "o": "autoridade eleitoral nacional: Centrālā vēlēšanu komisija",
+   "url": "https://www.cvk.lv/"
+  },
+  {
+   "o": "Saeima: marcas \"par\" e \"pret\" nos candidatos da lista",
+   "url": "https://likumi.lv/ta/id/35261-saeimas-velesanu-likums"
+  },
+  {
+   "o": "municipais: marcas \"par\" e \"pret\"",
+   "url": "https://likumi.lv/ta/id/57839-republikas-pilsetas-domes-un-novada-domes-velesanu-likums"
+  },
+  {
+   "o": "Parlamento Europeu: marca \"+\" ou nome riscado",
+   "url": "https://likumi.lv/ta/id/84185-eiropas-parlamenta-velesanu-likums"
+  },
+  {
+   "o": "referendo, \"par\" ou \"pret\"",
+   "url": "https://likumi.lv/ta/id/58065-par-tautas-nobalsosanu-likumu-ierosinasanu-un-eiropas-pilsonu-iniciativu"
+  }
+ ],
+ "duvidas": "Celular e anotação: nada na lei. Não há máximo de marcas: a pessoa pode marcar a favor ou contra quantos candidatos da lista quiser, ou nenhum; 12 é só um limite prático do app, que não separa as marcas a favor das contrárias. Na europeia a lei ainda usa \"+\" e riscar o nome, em vez de \"par\" e \"pret\". O presidente é eleito pelo parlamento. Referendo municipal tem lei própria, com a cédula não conferida."
+}

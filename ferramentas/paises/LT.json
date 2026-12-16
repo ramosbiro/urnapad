@@ -1,0 +1,166 @@
+{
+ "c": "LT",
+ "idiomas": [
+  "lt"
+ ],
+ "tipos": [
+  {
+   "id": "parlamento",
+   "nome": {
+    "en": "Seimas election",
+    "lt": "Seimo rinkimai"
+   },
+   "turnos": 2,
+   "cargos": [
+    {
+     "id": "lista",
+     "oficio": "camara",
+     "nome": {
+      "en": "Party list (multi-member district)",
+      "lt": "Daugiamandatė apygarda"
+     },
+     "voto": "lista",
+     "max": 5
+    },
+    {
+     "id": "distrito_unico",
+     "oficio": "camara",
+     "nome": {
+      "en": "Candidate (single-member district)",
+      "lt": "Vienmandatė apygarda"
+     },
+     "voto": "nome",
+     "segundo": true
+    }
+   ]
+  },
+  {
+   "id": "presidente",
+   "nome": {
+    "en": "Presidential election",
+    "lt": "Respublikos Prezidento rinkimai"
+   },
+   "turnos": 2,
+   "cargos": [
+    {
+     "id": "presidente",
+     "oficio": "presidente",
+     "nome": {
+      "en": "President of the Republic",
+      "lt": "Respublikos Prezidentas"
+     },
+     "voto": "nome",
+     "segundo": true
+    }
+   ]
+  },
+  {
+   "id": "local",
+   "nome": {
+    "en": "Municipal election",
+    "lt": "Savivaldybių tarybų ir merų rinkimai"
+   },
+   "turnos": 2,
+   "cargos": [
+    {
+     "id": "prefeito",
+     "oficio": "prefeito",
+     "nome": {
+      "en": "Mayor",
+      "lt": "Savivaldybės meras"
+     },
+     "voto": "nome",
+     "segundo": true
+    },
+    {
+     "id": "conselho",
+     "oficio": "vereador",
+     "nome": {
+      "en": "Municipal council",
+      "lt": "Savivaldybės taryba"
+     },
+     "voto": "lista",
+     "max": 5
+    }
+   ]
+  },
+  {
+   "id": "europeia",
+   "nome": {
+    "en": "European Parliament election",
+    "lt": "Rinkimai į Europos Parlamentą"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "eurodeputado",
+     "oficio": "parlamento_europeu",
+     "nome": {
+      "en": "Member of the European Parliament",
+      "lt": "Europos Parlamento narys"
+     },
+     "voto": "lista",
+     "max": 5
+    }
+   ]
+  },
+  {
+   "id": "referendo",
+   "nome": {
+    "en": "Referendum",
+    "lt": "Referendumas"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "pergunta",
+     "oficio": "referendo",
+     "nome": {
+      "en": "Referendum question",
+      "lt": "Referendumo klausimas"
+     },
+     "voto": "sim"
+    }
+   ]
+  }
+ ],
+ "varia": false,
+ "celular": "nao_definido",
+ "anotacao": "nao_definido",
+ "regra": "A cédula é preenchida na cabine e o Código Eleitoral proíbe divulgar a cédula preenchida; não foi lida regra oficial em vigor sobre porte de celular nem sobre papel de anotação.",
+ "fontes": [
+  {
+   "o": "autoridade eleitoral nacional: Vyriausioji rinkimų komisija",
+   "url": "https://www.vrk.lt/"
+  },
+  {
+   "o": "Código Eleitoral: lista e até 5 preferências (art. 144)",
+   "url": "https://e-seimas.lrs.lt/rs/actualedition/84519f7024ac11edb36fa1cf41a91fd9/oQDGypsxHi/"
+  },
+  {
+   "o": "projeto do Código Eleitoral, trecho lido do art. 144",
+   "url": "https://e-seimas.lrs.lt/rs/legalact/TAP/f7d39a90dffe11ecb1b39d276e924a5d/"
+  },
+  {
+   "o": "Seimas: escrever o número de até 5 candidatos",
+   "url": "https://www.vrk.lt/naujienos/-/content/10180/1/verta-zinoti-kaip-reitinguoti-kandidatus-i-seima-ir-kodel-tai-svarbu"
+  },
+  {
+   "o": "municipais de 07/03/2027: prefeito em dois turnos, lista e preferências",
+   "url": "https://www.vrk.lt/lt/2027-m-kovo-7-d-savivaldybiu-tarybu-nariu-ir-meru-rinkimai/bendra-informacija"
+  },
+  {
+   "o": "presidente: folheto da comissão, 2024",
+   "url": "https://www.vrk.lt/documents/10180/784347/Leidinys+A5+Prezidento+rinkimams.pdf/c084997d-19ac-4b92-b3b9-84ebc7cfdbe0"
+  },
+  {
+   "o": "referendo, TAIP ou NE",
+   "url": "https://www.vrk.lt/naujienos/-/content/10180/1/referendumas-del-pilietybes-issaugojimo-kaip-atrodys-balsavimo-biuletenis"
+  },
+  {
+   "o": "presidente, nova votação entre dois candidatos: Constituição, art. 81",
+   "url": "https://www.lrs.lt/home/Konstitucija/Konstitucija.htm"
+  }
+ ],
+ "duvidas": "Os sites da comissão e do parlamento recusaram a leitura automática: tudo veio dos trechos dessas páginas oficiais mostrados pelo buscador, e falta conferir no texto em vigor. As preferências são dadas ESCREVENDO o número de até 5 candidatos da lista; vale anotar os números. O limite de 5 foi visto para o Seimas e no artigo geral do projeto do Código; nas municipais e na europeia a página atual só fala em preferências, e o 5 vem do artigo geral e de leis anteriores. Foto na cabine: leis antigas proibiam; regra atual não conferida. A ordem das cédulas não foi conferida."
+}

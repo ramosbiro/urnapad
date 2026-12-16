@@ -1,0 +1,146 @@
+minhas	ምርጫዎቼ
+na_ordem	በድምጽ አሰጣጥ ቅደም ተከተል
+pronto	ድምጽ ለመስጠት ዝግጁ ነዎት?
+pronto_sub	የምርጫውን ዓይነት ይምረጡ፣ ከዚያ ድምጽ በሚሰጡበት ቅደም ተከተል ምርጫዎችዎን ይጻፉ።
+criar	አዲስ ዝርዝር
+criar_abrir	ፍጠር እና ክፈት
+nome_lista	የዝርዝር ስም
+lista_n	ዝርዝር {0}
+pais	ድምጽ የሚሰጡበት አገር
+pais_buscar	አገር ይፈልጉ
+conferido	ለመጠቀም ዝግጁ
+idioma	ቋንቋ
+idioma_aparelho	ከመሣሪያው ጋር ተመሳሳይ
+tipo	የምርጫ ዓይነት
+propria	ብጁ
+propria_sub	ድምጾቹን እርስዎ ይፈጥራሉ
+turno	ዙር
+turno_n	ዙር {0}
+votos_ordem	ድምጾች፣ በአሰጣጥ ቅደም ተከተል
+votos_n	ድምጾች፦ {0}
+mudar_votos	ድምጾችን ይቀይሩ፣ ያስወግዱ ወይም ያክሉ
+add_voto	+ ድምጽ አክል
+voto_ph	ለምሳሌ፦ የትምህርት ቤት ቦርድ
+voto_nome	የድምጽ {0} ስም
+voto_n	ድምጽ {0}
+tirar	አስወግድ
+menos	ያነሰ
+mais	ተጨማሪ
+como_marca	እንዴት ድምጽ እንደሚሰጡ
+f_num	ቁጥር አስገባለሁ
+f_nome	አንድ እመርጣለሁ
+f_varios	ብዙ እመርጣለሁ
+f_ordem	በቅድሚያ ደረጃ እደረድራለሁ
+f_lista	ፓርቲ እና ቅድሚያ ምርጫዎች
+f_sim	አዎ ወይም አይ
+q_digitos	አሃዞች፦ {0}
+q_max	እስከ {0}
+ph_nome	እጩ፣ ፓርቲ ወይም ዝርዝር
+ph_lista	ፓርቲ ወይም ዝርዝር
+ph_pref	ቅድሚያ ምርጫ {0}
+ph_escolha	ምርጫ {0}
+sim	አዎ
+nao	አይ
+subir	ወደ ላይ ውሰድ
+descer	ወደ ታች ውሰድ
+a_votar	ድምጽ {0}
+limpar	አጽዳ
+ajustar	ድምጾችን እና የምርጫ ዓይነትን ያስተካክሉ
+ajustar_t	ዝርዝሩን ያስተካክሉ
+ajustar_sub	ድምጾቹን እና የድምጽ አሰጣጥዎን ይቀይሩ። የጻፉት እንዳለ ይቆያል።
+salvar_ajustes	ለውጦችን አስቀምጥ
+cancelar	ይቅር
+compartilhar	አጋራ
+salvar	አስቀምጥ
+imprimir	አትም
+excluir	ሰርዝ
+fechar	ዝጋ
+voltar	ተመለስ
+entendi	ገባኝ
+menu	ምናሌውን ክፈት
+tema	ብሩህ ወይም ጨለማ ሁነታ
+r_cel_nao	በሚስጥራዊ ድምጽ መስጫ ክፍሉ ውስጥ ስልክ መጠቀም አይቻልም።
+r_cel_sim	በድምጽ መስጫ ክፍሉ ውስጥ ስልክ ይፈቀዳል፣ ነገር ግን ድምጽዎን ፎቶ አያንሱ።
+r_nota_sim	ማስታወሻዎን በወረቀት ይዘው መሄድ ይችላሉ።
+r_nota_nao	ማስታወሻ መያዝ አይፈቀድም፦ Urnapadን ቤት ውስጥ ለመዘጋጀት ብቻ ይጠቀሙ።
+r_confira	ስልክ ወይም ማስታወሻ ይፈቀድ እንደሆነ ከምርጫ አስፈጻሚው አካል ያረጋግጡ።
+r_varia	የድምጽ መስጫ ወረቀቱ እንደ ቦታው ይለያያል። ድምጾቹን ከእርስዎ ወረቀት ጋር ያስተካክሉ።
+r_sem_ficha	የዚህን አገር ምርጫዎች ገና አላረጋገጥንም። ድምጾቹን በራስዎ መንገድ ይፍጠሩ።
+r_fonte	ይፋዊ ምንጭ
+confira	ድምጽዎን ከማጽደቅዎ በፊት ሁልጊዜ ያረጋግጡ።
+pessoal	የግል ማስታወሻ፣ በድምጽ አሰጣጥ ቅደም ተከተል
+impresso	የታተመበት ቀን፦ {0}
+falta_nome	ስም የሌለው ድምጽ አለ
+falta_nome_m	ለእያንዳንዱ ድምጽ ስም ይጻፉ ወይም ባዶዎቹን ያስወግዱ።
+nenhum_voto	ዝርዝሩን ለመፍጠር ቢያንስ አንድ ድምጽ ያክሉ።
+renomear	የዝርዝሩን ስም ቀይር
+toque_renomear	ስሙን ለመቀየር መታ ያድርጉ
+limpar_t	ዝርዝሩን አጽዳ
+limpar_m	በዚህ ዝርዝር የተጻፈው ሁሉ ይጥፋ? ድምጾቹ ይቆያሉ።
+salva	ዝርዝሩ ተቀምጧል
+salva_m	"{0}" በዚህ መሣሪያ ላይ ተቀምጧል።
+listas	የተቀመጡ ዝርዝሮች
+so_aqui	በዚህ መሣሪያ ላይ ብቻ የተቀመጡ
+exportar	ቅጂ ወደ ውጭ ላክ
+importar	ቅጂ አስገባ
+nenhuma	የተቀመጠ ዝርዝር የለም። የመጀመሪያውን ለመፍጠር ከላይ ያለውን አዝራር መታ ያድርጉ።
+vazia	ገና አልተሞላም
+em_uso	በጥቅም ላይ
+abrir	ክፈት
+editando	በአርትዖት ላይ
+selecionar	ሁሉንም ምረጥ
+excluir_m	"{0}" ይሰረዝ? ይህ ሊቀለበስ አይችልም።
+excluir_n	የተመረጡት ዝርዝሮች ({0}) ይሰረዙ? ይህ ሊቀለበስ አይችልም።
+comp_como	አጋራ እንደ
+comp_texto	ጽሑፍ
+comp_pdf	የPDF ፋይል
+listas_n	ዝርዝሮች፦ {0}
+copiar	ጽሑፍ ቅዳ
+copiado	ጽሑፉ ተቀድቷል
+erro_pdf	PDF መፍጠር አልተቻለም።
+erro	የሆነ ችግር ተፈጥሯል
+nada_exportar	ወደ ውጭ የሚላክ ዝርዝር የለም።
+erro_ler	ይህ ፋይል የUrnapad ቅጂ አይደለም።
+importar_m	በፋይሉ ውስጥ ያሉ ዝርዝሮች፦ {0}። በዚህ መሣሪያ ላይ ያሉ ዝርዝሮች፦ {1}። ምን ማድረግ ይፈልጋሉ?
+juntar	ካሉት ጋር አዋህድ
+substituir	ሁሉንም ተካ
+importado	ቅጂው ገብቷል
+recuperadas	ዝርዝሮቹ ከመጠባበቂያ ቅጂው ተመልሰዋል።
+sobre	ስለ
+frase	ለድምጽ አሰጣጥ ምርጫዎችዎ፣ የተቀመጡ እና በትክክለኛው ቅደም ተከተል።
+o_que_faz	Urnapad ምን ያደርጋል
+faz_1	የአገርዎን ምርጫዎች ይዞ ይመጣል፣ እርስዎ የሚፈጥሯቸውንም ይቀበላል።
+faz_2	በወረቀት ይዘውት እንዲሄዱ በA4 ያትማል፣ በPDF ወይም በጽሑፍ ያጋራል።
+faz_3	እያንዳንዱን ምርጫ ወዲያውኑ ያስቀምጣል፣ በመሣሪያዎ ላይ ብቻ።
+atualizacao	ዝማኔ
+atu_sozinho	በራስ-ሰር አዘምን
+atu_sozinho_m	አዲሱን ስሪት ያወርዳል፣ ከመተግበሪያው ሲወጡ ይጭነዋል
+atu_procurar	ዝማኔ ፈልግ
+atu_procurando	አዲስ ስሪት በመፈለግ ላይ…
+atu_baixando	ስሪት {0} በመውረድ ላይ፦ {1}%
+atu_instalando	ስሪት {0} በመጫን ላይ። መተግበሪያው ይዘጋል፣ ከዚያ እንደገና ሊከፈት ይችላል።
+atu_pronta	ስሪት {0} ዝግጁ ነው። ከመተግበሪያው ሲወጡ ይጫናል።
+atu_permitir	ስሪት {0} ወርዷል። Urnapad ዝማኔዎችን እንዲጭን ይፍቀዱ።
+atu_em_dia	የቅርብ ጊዜው ስሪት አለዎት።
+atu_sem_rede	አሁን የበይነመረብ ግንኙነት የለም። መተግበሪያው መሥራቱን ይቀጥላል።
+atu_falhou	መጫኑ አልተጠናቀቀም። እንደገና ይሞክሩ።
+atu_ligada	Urnapad አዲስ ስሪት መኖሩን በራሱ ያረጋግጣል።
+atu_desligada	ራስ-ሰር ዝማኔ ጠፍቷል።
+instalar	ጫን
+permitir	ፍቀድ
+atu_feita	Urnapad ወደ {0} ተዘምኗል።
+ver_mudou	ምን እንደተቀየረ ይመልከቱ
+historico	የስሪት ታሪክ
+atual	የአሁኑ
+versao	ስሪት {0}
+privacidade	ግላዊነት እና ማሳሰቢያ
+priv_1	Urnapad የሚጽፉትን አይሰበስብም፣ አይልክምም። ዝርዝሮቹ በመሣሪያው ላይ ይቆያሉ፤ Android በGoogle መለያዎ ምትኬ ውስጥ ሊያካትታቸው ይችላል።
+priv_pais	አገሩ የሚጠቆመው ከሞባይል አውታረ መረብ ወይም ከመሣሪያው ክልል ነው፣ አካባቢዎን ሳይጠቀም። ሊቀይሩት ይችላሉ።
+priv_rede	ብቸኛው የበይነመረብ ጥያቄ አዲስ ስሪት መኖሩን ለማወቅ ወደ GitHub የሚላከው ነው። ከላይ ሊያጠፉት ይችላሉ።
+priv_2	ይህ ገለልተኛ መተግበሪያ ነው፤ ከምርጫ አስፈጻሚ አካላት፣ ከመንግሥታት፣ ከፓርቲዎች ወይም ከእጩዎች ጋር ግንኙነት የለውም። የእያንዳንዱ አገር ይፋዊ ምንጭ በዝርዝሩ ውስጥ ይታያል።
+l_site	የUrnapad ድር ጣቢያ
+l_priv	የግላዊነት መመሪያ
+l_sugestao	አስተያየት ወይም ችግር ላክ
+l_codigo	ኮድ በGitHub ላይ
+tecnicos	ቴክኒካዊ ዝርዝሮች
+feito	የተሠራው በ{0}

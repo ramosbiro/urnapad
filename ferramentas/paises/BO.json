@@ -1,0 +1,190 @@
+{
+ "c": "BO",
+ "idiomas": [
+  "es"
+ ],
+ "tipos": [
+  {
+   "id": "geral",
+   "nome": {
+    "en": "General election",
+    "es": "Elecciones generales"
+   },
+   "turnos": 2,
+   "cargos": [
+    {
+     "id": "pres",
+     "oficio": "presidente",
+     "nome": {
+      "en": "President, senators and list deputies",
+      "es": "Presidente, senadores y plurinominales"
+     },
+     "voto": "nome",
+     "segundo": true
+    },
+    {
+     "id": "uni",
+     "oficio": "camara",
+     "nome": {
+      "en": "Constituency Deputy",
+      "es": "Diputado uninominal o especial"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "subnacional",
+   "nome": {
+    "en": "Subnational election",
+    "es": "Elecciones subnacionales"
+   },
+   "turnos": 2,
+   "cargos": [
+    {
+     "id": "gov",
+     "oficio": "governador",
+     "nome": {
+      "en": "Governor",
+      "es": "Gobernador"
+     },
+     "voto": "nome",
+     "segundo": true
+    },
+    {
+     "id": "ast",
+     "oficio": "assembleia",
+     "nome": {
+      "en": "Departmental Assembly (territory)",
+      "es": "Asambleísta por territorio"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "asp",
+     "oficio": "assembleia",
+     "nome": {
+      "en": "Departmental Assembly (population)",
+      "es": "Asambleístas por población"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "alc",
+     "oficio": "prefeito",
+     "nome": {
+      "en": "Mayor",
+      "es": "Alcalde"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "con",
+     "oficio": "vereador",
+     "nome": {
+      "en": "Municipal Councillor",
+      "es": "Concejales"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "judicial",
+   "nome": {
+    "en": "Judicial election",
+    "es": "Elecciones judiciales"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "tsjm",
+     "oficio": "juiz",
+     "nome": {
+      "en": "Supreme Court of Justice (women)",
+      "es": "Tribunal Supremo de Justicia: mujeres"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "tsjh",
+     "oficio": "juiz",
+     "nome": {
+      "en": "Supreme Court of Justice (men)",
+      "es": "Tribunal Supremo de Justicia: hombres"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "tcp",
+     "oficio": "juiz",
+     "nome": {
+      "en": "Plurinational Constitutional Court",
+      "es": "Tribunal Constitucional Plurinacional"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "cm",
+     "oficio": "juiz",
+     "nome": {
+      "en": "Council of the Judiciary",
+      "es": "Consejo de la Magistratura"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "ta",
+     "oficio": "juiz",
+     "nome": {
+      "en": "Agro-environmental Court",
+      "es": "Tribunal Agroambiental"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "referendo",
+   "nome": {
+    "en": "Referendum",
+    "es": "Referendo"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "ref",
+     "oficio": "referendo",
+     "nome": {
+      "en": "Referendum question",
+      "es": "Pregunta del referendo"
+     },
+     "voto": "sim"
+    }
+   ]
+  }
+ ],
+ "varia": true,
+ "celular": "nao_definido",
+ "anotacao": "nao_definido",
+ "regra": "O Tribunal Supremo Electoral tratou o celular no recinto reservado de votação como recomendação (Instrutivo TSE-PRES-SC 023/2025), sem proibição confirmada; a Lei 026 não traz regra expressa para o eleitor sobre celular ou papel.",
+ "fontes": [
+  {
+   "o": "autoridade eleitoral nacional (OEP/TSE)",
+   "url": "https://www.oep.org.bo/"
+  },
+  {
+   "o": "cargos, cédula e tipos de voto: Lei 026 consolidada (arts. 50 a 79, 139, 159, 161)",
+   "url": "https://aceproject.org/ero-en/regions/americas/BO/bolivia-ley-026-2010-regimen-electoral-vigente/at_download/file"
+  },
+  {
+   "o": "eleições subnacionais 2026: regulamento",
+   "url": "https://web.oep.org.bo/wp-content/uploads/2025/12/REGLAMENTO-PARA-LAS-ELECCIONES-SUBNACIONALES-ES2026.pdf"
+  },
+  {
+   "o": "celular: lista de instrutivos 2025 do TSE",
+   "url": "https://web.oep.org.bo/marco-normativo/instructivos/instructivos-2025/"
+  }
+ ],
+ "duvidas": "O site do OEP recusou a leitura direta: o regulamento de 2026 não foi lido e o instrutivo do celular só foi visto pelo título na busca. A Lei 026 foi lida em consolidação não oficial (reformas até 2019). Papel com anotações: nenhuma regra oficial encontrada. Na eleição geral há uma marca na faixa de cima (presidente, vice, senadores e deputados plurinominais juntos) e outra na de baixo (deputado uninominal ou, em sete circunscrições, especial indígena). Cargos subnacionais mudam por departamento: alguns elegem também vice-governador, subgovernador, executivo regional ou assembleias indígenas por normas próprias. A lei prevê segundo turno de governador com a regra do presidente. Na eleição judicial de 2024 parte dos cargos não foi votada em todos os departamentos. Há 36 línguas indígenas oficiais; termos não procurados."
+}

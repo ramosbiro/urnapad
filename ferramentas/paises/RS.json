@@ -1,0 +1,144 @@
+{
+ "c": "RS",
+ "idiomas": [
+  "sr"
+ ],
+ "tipos": [
+  {
+   "id": "parlamento",
+   "nome": {
+    "en": "Parliamentary election",
+    "sr": "Избори за народне посланике"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "deputado",
+     "oficio": "camara",
+     "nome": {
+      "en": "Members of the National Assembly",
+      "sr": "Народни посланици"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "presidente",
+   "nome": {
+    "en": "Presidential election",
+    "sr": "Избори за председника Републике"
+   },
+   "turnos": 2,
+   "cargos": [
+    {
+     "id": "presidente",
+     "oficio": "presidente",
+     "nome": {
+      "en": "President of the Republic",
+      "sr": "Председник Републике"
+     },
+     "voto": "nome",
+     "segundo": true
+    }
+   ]
+  },
+  {
+   "id": "provincial",
+   "nome": {
+    "en": "Vojvodina Assembly election",
+    "sr": "Покрајински избори (Војводина)"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "assembleia",
+     "oficio": "assembleia",
+     "nome": {
+      "en": "Assembly of Vojvodina",
+      "sr": "Скупштина АП Војводине"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "local",
+   "nome": {
+    "en": "Local election",
+    "sr": "Локални избори"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "conselho",
+     "oficio": "vereador",
+     "nome": {
+      "en": "Municipal or city assembly",
+      "sr": "Скупштина општине или града"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "distrito",
+     "oficio": "distrito",
+     "nome": {
+      "en": "City municipality assembly",
+      "sr": "Скупштина градске општине"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "referendo",
+   "nome": {
+    "en": "Referendum",
+    "sr": "Референдум"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "pergunta",
+     "oficio": "referendo",
+     "nome": {
+      "en": "Referendum question",
+      "sr": "Референдумско питање"
+     },
+     "voto": "sim"
+    }
+   ]
+  }
+ ],
+ "varia": true,
+ "celular": "nao_definido",
+ "anotacao": "nao_definido",
+ "regra": "Vota-se atrás do biombo, circulando o número impresso de uma lista; a lei trata como irregularidade gravar ou fotografar sem autorização o que se passa na seção e usar o celular para informar sobre ela, mas não fala da consulta do eleitor ao próprio celular nem de papel.",
+ "fontes": [
+  {
+   "o": "autoridade eleitoral nacional: Republička izborna komisija",
+   "url": "https://www.rik.parlament.gov.rs/"
+  },
+  {
+   "o": "parlamento, uma lista: lei da eleição dos deputados",
+   "url": "https://www.paragraf.rs/propisi/zakon_o_izboru_narodnih_poslanika.html"
+  },
+  {
+   "o": "presidente, repetição com dois candidatos (texto com mudança de 2026)",
+   "url": "https://www.paragraf.rs/propisi/zakon_o_izboru_predsednika_republike.html"
+  },
+  {
+   "o": "eleições locais: lei",
+   "url": "https://www.paragraf.rs/propisi/zakon_o_lokalnim_izborima.html"
+  },
+  {
+   "o": "Voivodina: decisão provincial sobre a eleição",
+   "url": "https://www.rik.parlament.gov.rs/extfile/sr/350/Pokrajinska%20odluka%20o%20izboru%20poslanika%20-%20nezvanicno%20preciscen%20tekst%20sa%20dopunom.pdf"
+  },
+  {
+   "o": "referendo, за/против ou да/не: lei",
+   "url": "https://www.paragraf.rs/propisi/zakon_o_referendumu_i_narodnoj_inicijativi.html"
+  }
+ ],
+ "duvidas": "Celular na cabine e anotação: sem regra expressa para o eleitor. As leis foram lidas no portal privado Paragraf, que reproduz o diário oficial. As listas são fechadas: circula-se só o número da lista. Prefeitos não aparecem na lei como eleição direta. A eleição de Voivodina só existe lá, e a de município urbano só em cidades divididas. Para a Voivodina foi lido um texto consolidado não oficial. Conselhos de minorias nacionais têm eleição própria, não incluída. A ordem das cédulas não foi conferida."
+}

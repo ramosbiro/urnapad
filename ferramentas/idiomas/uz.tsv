@@ -1,0 +1,146 @@
+minhas	Mening tanlovlarim
+na_ordem	Ovoz berish tartibida
+pronto	Ovoz berishga tayyormisiz?
+pronto_sub	Saylov turini tanlang va tanlovlaringizni ovoz beradigan tartibda yozib qoʻying.
+criar	Yangi roʻyxat
+criar_abrir	Yaratish va ochish
+nome_lista	Roʻyxat nomi
+lista_n	{0}-roʻyxat
+pais	Ovoz beriladigan mamlakat
+pais_buscar	Mamlakatni qidirish
+conferido	Foydalanishga tayyor
+idioma	Til
+idioma_aparelho	Qurilmadagi kabi
+tipo	Saylov turi
+propria	Oʻzim tuzaman
+propria_sub	Ovozlarni oʻzingiz qoʻshasiz
+turno	Tur
+turno_n	{0}-tur
+votos_ordem	Ovozlar, berish tartibida
+votos_n	Ovozlar: {0}
+mudar_votos	Ovozlarni oʻzgartirish, olib tashlash yoki qoʻshish
+add_voto	+ Ovoz qoʻshish
+voto_ph	Mas.: Maktab kengashi
+voto_nome	{0}-ovoz nomi
+voto_n	{0}-ovoz
+tirar	Olib tashlash
+menos	Kamaytirish
+mais	Koʻpaytirish
+como_marca	Qanday ovoz berasiz
+f_num	Raqam kiritaman
+f_nome	Bittasini tanlayman
+f_varios	Bir nechtasini tanlayman
+f_ordem	Afzalligiga qarab tartiblayman
+f_lista	Partiya va afzalliklar
+f_sim	Ha yoki yoʻq
+q_digitos	Raqamlar: {0}
+q_max	Koʻpi bilan {0}
+ph_nome	Nomzod, partiya yoki roʻyxat
+ph_lista	Partiya yoki roʻyxat
+ph_pref	{0}-afzallik
+ph_escolha	{0}-tanlov
+sim	Ha
+nao	Yoʻq
+subir	Yuqoriga surish
+descer	Pastga surish
+a_votar	{0}-ovoz
+limpar	Tozalash
+ajustar	Ovozlar va saylov turini sozlash
+ajustar_t	Roʻyxatni sozlash
+ajustar_sub	Ovozlarni va ovoz berish usulini oʻzgartiring. Yozganlaringiz saqlanib qoladi.
+salvar_ajustes	Oʻzgarishlarni saqlash
+cancelar	Bekor qilish
+compartilhar	Ulashish
+salvar	Saqlash
+imprimir	Chop etish
+excluir	Oʻchirish
+fechar	Yopish
+voltar	Orqaga
+entendi	Tushunarli
+menu	Menyuni ochish
+tema	Yorugʻ yoki qorongʻi rejim
+r_cel_nao	Ovoz berish kabinasida telefondan foydalanib boʻlmaydi.
+r_cel_sim	Kabinada telefondan foydalanish mumkin, lekin byulletenni suratga olmang.
+r_nota_sim	Qogʻozdagi yozuvingizni olib kelishingiz mumkin.
+r_nota_nao	Yozuv olib kelish mumkin emas: Urnapad ilovasidan faqat uyda tayyorlanish uchun foydalaning.
+r_confira	Telefondan foydalanish yoki yozuv olib kelish mumkinligini saylov komissiyasidan aniqlang.
+r_varia	Byulleten joyga qarab farq qiladi. Ovozlarni oʻz byulleteningizga moslang.
+r_sem_ficha	Bu mamlakat saylovlarini hali tekshirmadik. Ovozlarni oʻzingizga mos qilib qoʻshing.
+r_fonte	Rasmiy manba
+confira	Ovozingizni tasdiqlashdan oldin doim tekshiring.
+pessoal	Shaxsiy yozuv, ovoz berish tartibida
+impresso	Chop etilgan sana: {0}
+falta_nome	Ovozning nomi yoʻq
+falta_nome_m	Har bir ovozga nom yozing yoki boʻshlarini olib tashlang.
+nenhum_voto	Roʻyxat yaratish uchun kamida bitta ovoz qoʻshing.
+renomear	Roʻyxat nomini oʻzgartirish
+toque_renomear	Nomini oʻzgartirish uchun bosing
+limpar_t	Roʻyxatni tozalash
+limpar_m	Bu roʻyxatga yozilgan hamma narsa oʻchirilsinmi? Ovozlar qoladi.
+salva	Roʻyxat saqlandi
+salva_m	"{0}" shu qurilmada saqlandi.
+listas	Saqlangan roʻyxatlar
+so_aqui	Faqat shu qurilmada saqlanadi
+exportar	Nusxani eksport qilish
+importar	Nusxani import qilish
+nenhuma	Saqlangan roʻyxat yoʻq. Birinchisini yaratish uchun yuqoridagi tugmani bosing.
+vazia	Hali toʻldirilmagan
+em_uso	ISHLATILMOQDA
+abrir	Ochish
+editando	Tahrirda
+selecionar	Hammasini tanlash
+excluir_m	"{0}" oʻchirilsinmi? Buni ortga qaytarib boʻlmaydi.
+excluir_n	Tanlangan roʻyxatlar ({0}) oʻchirilsinmi? Buni ortga qaytarib boʻlmaydi.
+comp_como	Ulashish formati
+comp_texto	Matn
+comp_pdf	PDF fayl
+listas_n	Roʻyxatlar: {0}
+copiar	Matndan nusxa olish
+copiado	Matndan nusxa olindi
+erro_pdf	PDF yaratib boʻlmadi.
+erro	Xatolik yuz berdi
+nada_exportar	Eksport qilinadigan roʻyxat yoʻq.
+erro_ler	Bu fayl Urnapad nusxasi emas.
+importar_m	Fayldagi roʻyxatlar: {0}. Shu qurilmadagi roʻyxatlar: {1}. Nima qilmoqchisiz?
+juntar	Borlariga qoʻshish
+substituir	Hammasini almashtirish
+importado	Nusxa import qilindi
+recuperadas	Roʻyxatlar zaxira nusxadan tiklandi.
+sobre	Ilova haqida
+frase	Ovoz berishdagi tanlovlaringiz saqlangan va toʻgʻri tartibda.
+o_que_faz	Urnapad nima qiladi
+faz_1	Mamlakatingiz saylovlari tayyor turadi, oʻzingiz ham qoʻsha olasiz.
+faz_2	Qogʻozda olib yurishingiz uchun A4 formatida chop etadi, PDF yoki matn koʻrinishida ulashadi.
+faz_3	Har bir tanlovni darhol, faqat qurilmangizda saqlaydi.
+atualizacao	Yangilanish
+atu_sozinho	Avtomatik yangilash
+atu_sozinho_m	Yangi versiyani yuklab oladi va ilovadan chiqqaningizda oʻrnatadi
+atu_procurar	Yangilanishni tekshirish
+atu_procurando	Yangi versiya qidirilmoqda…
+atu_baixando	{0} versiyasi yuklab olinmoqda: {1}%
+atu_instalando	{0} versiyasi oʻrnatilmoqda. Ilova yopiladi, keyin uni qayta ochish mumkin.
+atu_pronta	{0} versiyasi tayyor. U ilovadan chiqqaningizda oʻrnatiladi.
+atu_permitir	{0} versiyasi yuklab olindi. Urnapad ilovasiga yangilanishlarni oʻrnatishga ruxsat bering.
+atu_em_dia	Sizda eng soʻnggi versiya oʻrnatilgan.
+atu_sem_rede	Hozir internet aloqasi yoʻq. Ilova ishlashda davom etadi.
+atu_falhou	Oʻrnatish yakunlanmadi. Qayta urining.
+atu_ligada	Urnapad yangi versiya bor-yoʻqligini oʻzi tekshiradi.
+atu_desligada	Avtomatik yangilash oʻchirilgan.
+instalar	Oʻrnatish
+permitir	Ruxsat berish
+atu_feita	Urnapad {0} versiyasiga yangilandi.
+ver_mudou	Nima oʻzgarganini koʻrish
+historico	Versiyalar tarixi
+atual	Joriy
+versao	{0} versiyasi
+privacidade	Maxfiylik va eslatma
+priv_1	Urnapad yozganlaringizni yigʻmaydi va hech qayerga yubormaydi. Roʻyxatlar qurilmada qoladi; Android ularni Google hisobingizning zaxira nusxasiga qoʻshishi mumkin.
+priv_pais	Mamlakat mobil tarmoq yoki qurilma mintaqasiga qarab taklif qilinadi, joylashuvingizdan foydalanilmaydi. Uni oʻzgartirishingiz mumkin.
+priv_rede	Internetga yagona soʻrov yangi versiyani tekshirish uchun GitHub saytiga yuboriladi. Uni yuqorida oʻchirib qoʻyish mumkin.
+priv_2	Bu mustaqil ilova boʻlib, saylov organlari, hukumatlar, partiyalar yoki nomzodlar bilan bogʻliq emas. Har bir mamlakatning rasmiy manbasi roʻyxatda koʻrsatiladi.
+l_site	Urnapad sayti
+l_priv	Maxfiylik siyosati
+l_sugestao	Taklif yoki muammo yuborish
+l_codigo	GitHub’dagi kod
+tecnicos	Texnik tafsilotlar
+feito	{0} tomonidan yaratilgan

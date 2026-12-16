@@ -1,0 +1,136 @@
+{
+ "c": "UA",
+ "idiomas": [
+  "uk"
+ ],
+ "tipos": [
+  {
+   "id": "parlamento",
+   "nome": {
+    "en": "Parliamentary election",
+    "uk": "Вибори народних депутатів України"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "deputado",
+     "oficio": "camara",
+     "nome": {
+      "en": "Member of Parliament",
+      "uk": "Народний депутат України"
+     },
+     "voto": "lista",
+     "max": 1
+    }
+   ]
+  },
+  {
+   "id": "presidente",
+   "nome": {
+    "en": "Presidential election",
+    "uk": "Вибори Президента України"
+   },
+   "turnos": 2,
+   "cargos": [
+    {
+     "id": "presidente",
+     "oficio": "presidente",
+     "nome": {
+      "en": "President of Ukraine",
+      "uk": "Президент України"
+     },
+     "voto": "nome",
+     "segundo": true
+    }
+   ]
+  },
+  {
+   "id": "local",
+   "nome": {
+    "en": "Local election",
+    "uk": "Місцеві вибори"
+   },
+   "turnos": 2,
+   "cargos": [
+    {
+     "id": "conselho_oblast",
+     "oficio": "assembleia",
+     "nome": {
+      "en": "Oblast council",
+      "uk": "Обласна рада"
+     },
+     "voto": "lista",
+     "max": 1
+    },
+    {
+     "id": "conselho_raion",
+     "oficio": "distrito",
+     "nome": {
+      "en": "Raion council",
+      "uk": "Районна рада"
+     },
+     "voto": "lista",
+     "max": 1
+    },
+    {
+     "id": "conselho_local",
+     "oficio": "vereador",
+     "nome": {
+      "en": "City, town or village council",
+      "uk": "Міська, селищна, сільська рада"
+     },
+     "voto": "lista",
+     "max": 1
+    },
+    {
+     "id": "prefeito",
+     "oficio": "prefeito",
+     "nome": {
+      "en": "City, town or village head",
+      "uk": "Міський, селищний, сільський голова"
+     },
+     "voto": "nome",
+     "segundo": true
+    }
+   ]
+  },
+  {
+   "id": "referendo",
+   "nome": {
+    "en": "National referendum",
+    "uk": "Всеукраїнський референдум"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "pergunta",
+     "oficio": "referendo",
+     "nome": {
+      "en": "Referendum question",
+      "uk": "Питання референдуму"
+     },
+     "voto": "sim"
+    }
+   ]
+  }
+ ],
+ "varia": true,
+ "celular": "nao_definido",
+ "anotacao": "nao_definido",
+ "regra": "O Código Eleitoral proíbe fotografar ou filmar de qualquer modo enquanto se preenche a cédula na cabine; não cita o simples porte do celular nem papel de anotação.",
+ "fontes": [
+  {
+   "o": "autoridade eleitoral nacional: Центральна виборча комісія",
+   "url": "https://www.cvk.gov.ua/"
+  },
+  {
+   "o": "parlamento, presidente, locais e cabine: Código Eleitoral, Lei 396-IX",
+   "url": "https://zakon.rada.gov.ua/laws/show/396-20/print"
+  },
+  {
+   "o": "referendo, так ou ні: Lei 1135-IX",
+   "url": "https://zakon.rada.gov.ua/laws/show/1135-20/print"
+  }
+ ],
+ "duvidas": "No parlamento e nos conselhos a pessoa marca um partido e pode ESCREVER o número de 1 candidato dele; por isso o tipo é lista com 1 preferência, e vale anotar os dois números. Em comunidades com menos de 10 mil eleitores o conselho local é escolhido marcando 1 nome, sem lista. Segundo turno de prefeito só em cidades com 75 mil eleitores ou mais. Em Kiev e em cidades com conselho de bairro os cargos mudam; Crimeia não incluída. Referendo local não conferido. O calendário das próximas eleições não foi pesquisado. Celular sem foto e anotação: nada encontrado."
+}

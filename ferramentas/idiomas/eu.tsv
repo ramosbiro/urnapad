@@ -1,0 +1,146 @@
+minhas	Nire aukerak
+na_ordem	Bozkatzeko ordenan
+pronto	Botoa emateko prest?
+pronto_sub	Aukeratu hauteskunde mota eta idatzi zure aukerak, bozkatuko duzun ordenan.
+criar	Zerrenda berria
+criar_abrir	Sortu eta ireki
+nome_lista	Zerrendaren izena
+lista_n	{0}. zerrenda
+pais	Bozketaren herrialdea
+pais_buscar	Bilatu herrialdea
+conferido	Erabiltzeko prest
+idioma	Hizkuntza
+idioma_aparelho	Gailuaren berdina
+tipo	Hauteskunde mota
+propria	Pertsonalizatua
+propria_sub	Zuk sortzen dituzu botoak
+turno	Itzulia
+turno_n	{0}. itzulia
+votos_ordem	Botoak, bozkatzeko ordenan
+votos_n	Botoak: {0}
+mudar_votos	Aldatu, kendu edo gehitu botoak
+add_voto	+ Gehitu botoa
+voto_ph	Adib.: eskola-kontseilua
+voto_nome	{0}. botoaren izena
+voto_n	{0}. botoa
+tirar	Kendu
+menos	Gutxiago
+mais	Gehiago
+como_marca	Nola bozkatzen duzun
+f_num	Zenbaki bat idazten dut
+f_nome	Bat aukeratzen dut
+f_varios	Batzuk aukeratzen ditut
+f_ordem	Lehentasunaren arabera ordenatzen dut
+f_lista	Alderdia eta lehentasunak
+f_sim	Bai ala ez
+q_digitos	Digituak: {0}
+q_max	Gehienez {0}
+ph_nome	Hautagaia, alderdia edo zerrenda
+ph_lista	Alderdia edo zerrenda
+ph_pref	{0}. lehentasuna
+ph_escolha	{0}. aukera
+sim	Bai
+nao	Ez
+subir	Eraman gora
+descer	Eraman behera
+a_votar	{0}. botoa
+limpar	Garbitu
+ajustar	Doitu botoak eta hauteskunde mota
+ajustar_t	Doitu zerrenda
+ajustar_sub	Aldatu botoak eta bozkatzeko modua. Idatzitakoa gorde egingo da.
+salvar_ajustes	Gorde aldaketak
+cancelar	Utzi
+compartilhar	Partekatu
+salvar	Gorde
+imprimir	Inprimatu
+excluir	Ezabatu
+fechar	Itxi
+voltar	Atzera
+entendi	Ados
+menu	Ireki menua
+tema	Modu argia edo iluna
+r_cel_nao	Ezin da mugikorra erabili boto-kabinan.
+r_cel_sim	Mugikorra erabil daiteke boto-kabinan, baina ez atera argazkirik botoari.
+r_nota_sim	Zure oharra paperean eraman dezakezu.
+r_nota_nao	Ezin da oharrik eraman: erabili Urnapad etxean prestatzeko soilik.
+r_confira	Galdetu hauteskunde-agintaritzari mugikorra edo oharrak onartzen diren.
+r_varia	Boto-papera aldatu egiten da lekuaren arabera. Egokitu botoak zurera.
+r_sem_ficha	Oraindik ez ditugu egiaztatu herrialde honetako hauteskundeak. Sortu botoak zure erara.
+r_fonte	Iturri ofiziala
+confira	Egiaztatu beti botoa berretsi aurretik.
+pessoal	Ohar pertsonala, bozkatzeko ordenan
+impresso	Inprimatze-data: {0}
+falta_nome	Boto batek ez du izenik
+falta_nome_m	Idatzi boto bakoitzaren izena edo kendu hutsik daudenak.
+nenhum_voto	Gehitu gutxienez boto bat zerrenda sortzeko.
+renomear	Aldatu zerrendaren izena
+toque_renomear	Sakatu izena aldatzeko
+limpar_t	Garbitu zerrenda
+limpar_m	Zerrenda honetan idatzitako guztia ezabatu nahi duzu? Botoak ez dira kenduko.
+salva	Gorde da zerrenda
+salva_m	"{0}" gailu honetan gordeta dago.
+listas	Gordetako zerrendak
+so_aqui	Gailu honetan bakarrik gordeta
+exportar	Esportatu kopia
+importar	Inportatu kopia
+nenhuma	Ez dago gordetako zerrendarik. Sakatu goiko botoia lehenengoa sortzeko.
+vazia	Oraindik bete gabe
+em_uso	ERABILTZEN
+abrir	Ireki
+editando	Editatzen
+selecionar	Hautatu guztiak
+excluir_m	"{0}" ezabatu nahi duzu? Ezin da desegin.
+excluir_n	Hautatutako zerrendak ({0}) ezabatu nahi dituzu? Ezin da desegin.
+comp_como	Partekatu honela
+comp_texto	Testua
+comp_pdf	PDF fitxategia
+listas_n	Zerrendak: {0}
+copiar	Kopiatu testua
+copiado	Kopiatu da testua
+erro_pdf	Ezin izan da sortu PDFa.
+erro	Arazoren bat izan da
+nada_exportar	Ez dago esportatzeko zerrendarik.
+erro_ler	Fitxategi hau ez da Urnapad-en kopia bat.
+importar_m	Fitxategiko zerrendak: {0}. Gailu honetako zerrendak: {1}. Zer egin nahi duzu?
+juntar	Batu oraingoekin
+substituir	Ordeztu guztia
+importado	Inportatu da kopia
+recuperadas	Segurtasun-kopiatik berreskuratu dira zerrendak.
+sobre	Honi buruz
+frase	Bozkatzeko zure aukerak, gordeta eta orden egokian.
+o_que_faz	Zer egiten duen Urnapad-ek
+faz_1	Zure herrialdeko hauteskundeak dakartza, eta zuk sortutakoak onartzen ditu.
+faz_2	A4an inprimatzen du eta PDF edo testu gisa partekatzen du, paperean eraman dezazun.
+faz_3	Aukera bakoitza berehala gordetzen du, zure gailuan bakarrik.
+atualizacao	Eguneratzea
+atu_sozinho	Eguneratu automatikoki
+atu_sozinho_m	Bertsio berria deskargatzen du, eta aplikaziotik irteten zarenean instalatzen du
+atu_procurar	Bilatu eguneratzeak
+atu_procurando	Bertsio berria bilatzen…
+atu_baixando	{0} bertsioa deskargatzen: %{1}
+atu_instalando	{0} bertsioa instalatzen. Aplikazioa itxi egingo da, eta berriro ireki ahal izango duzu.
+atu_pronta	{0} bertsioa prest dago. Aplikaziotik irteten zarenean instalatuko da.
+atu_permitir	Deskargatu da {0} bertsioa. Eman Urnapad-i eguneratzeak instalatzeko baimena.
+atu_em_dia	Azken bertsioa daukazu.
+atu_sem_rede	Une honetan ez dago Interneteko konexiorik. Aplikazioak funtzionatzen jarraitzen du.
+atu_falhou	Ez da amaitu instalazioa. Saiatu berriro.
+atu_ligada	Urnapad-ek berak egiaztatzen du bertsio berririk dagoen.
+atu_desligada	Eguneratze automatikoa desaktibatuta dago.
+instalar	Instalatu
+permitir	Baimendu
+atu_feita	Urnapad {0} bertsiora eguneratu da.
+ver_mudou	Ikusi zer aldatu den
+historico	Bertsioen historia
+atual	Oraingoa
+versao	{0} bertsioa
+privacidade	Pribatutasuna eta oharra
+priv_1	Urnapad-ek ez du idazten duzuna biltzen edo bidaltzen. Zerrendak gailuan geratzen dira; Android-ek zure Google-ko kontuaren babeskopian sar ditzake.
+priv_pais	Herrialdea sare mugikorraren edo gailuaren eskualdearen arabera iradokitzen da, kokapena erabili gabe. Alda dezakezu.
+priv_rede	Interneteko eskaera bakarra GitHub-i egiten zaio, bertsio berririk dagoen jakiteko. Goian desaktiba dezakezu.
+priv_2	Aplikazio independentea da, eta ez du loturarik hauteskunde-agintaritzekin, gobernuekin, alderdiekin edo hautagaiekin. Herrialde bakoitzaren iturri ofiziala zerrendan ageri da.
+l_site	Urnapad-en webgunea
+l_priv	Pribatutasun-politika
+l_sugestao	Bidali iradokizun edo arazo bat
+l_codigo	Kodea GitHub-en
+tecnicos	Xehetasun teknikoak
+feito	Egilea: {0}

@@ -1,0 +1,159 @@
+{
+ "c": "VE",
+ "idiomas": [
+  "es"
+ ],
+ "tipos": [
+  {
+   "id": "presidencial",
+   "nome": {
+    "en": "Presidential election",
+    "es": "Elección presidencial"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "pres",
+     "oficio": "presidente",
+     "nome": {
+      "en": "President",
+      "es": "Presidente de la República"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "parlamentar",
+   "nome": {
+    "en": "National Assembly election",
+    "es": "Elecciones parlamentarias"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "anl",
+     "oficio": "camara",
+     "nome": {
+      "en": "National Assembly (list vote)",
+      "es": "Asamblea Nacional: voto lista"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "ann",
+     "oficio": "camara",
+     "nome": {
+      "en": "National Assembly (nominal vote)",
+      "es": "Asamblea Nacional: voto nominal"
+     },
+     "voto": "varios",
+     "max": 3
+    }
+   ]
+  },
+  {
+   "id": "regional",
+   "nome": {
+    "en": "Regional election",
+    "es": "Elecciones regionales"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "gov",
+     "oficio": "governador",
+     "nome": {
+      "en": "State Governor",
+      "es": "Gobernador de estado"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "cll",
+     "oficio": "assembleia",
+     "nome": {
+      "en": "Legislative Council (list vote)",
+      "es": "Consejo Legislativo: voto lista"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "cln",
+     "oficio": "assembleia",
+     "nome": {
+      "en": "Legislative Council (nominal vote)",
+      "es": "Consejo Legislativo: voto nominal"
+     },
+     "voto": "varios",
+     "max": 3
+    }
+   ]
+  },
+  {
+   "id": "municipal",
+   "nome": {
+    "en": "Municipal election",
+    "es": "Elecciones municipales"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "alc",
+     "oficio": "prefeito",
+     "nome": {
+      "en": "Mayor",
+      "es": "Alcalde"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "col",
+     "oficio": "vereador",
+     "nome": {
+      "en": "Municipal Council (list vote)",
+      "es": "Concejo Municipal: voto lista"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "con",
+     "oficio": "vereador",
+     "nome": {
+      "en": "Municipal Council (nominal vote)",
+      "es": "Concejo Municipal: voto nominal"
+     },
+     "voto": "varios",
+     "max": 3
+    }
+   ]
+  }
+ ],
+ "varia": true,
+ "celular": "proibido",
+ "anotacao": "nao_definido",
+ "regra": "O Regulamento Geral da LOPRE (Gaceta Electoral 15 Extraordinária, de 2/2/2013, art. 292) proíbe ao eleitor usar no ato de votação equipamento fotográfico, celular, de vídeo ou outro eletrônico audiovisual; a proibição é de uso, não de levar o aparelho.",
+ "fontes": [
+  {
+   "o": "autoridade eleitoral",
+   "url": "https://www.cne.gob.ve/"
+  },
+  {
+   "o": "autoridade eleitoral nacional (CNE)",
+   "url": "http://www.cne.gob.ve/"
+  },
+  {
+   "o": "cargos e forma de voto: Lei Orgânica de Processos Eleitorais (arts. 7, 8, 14 a 16)",
+   "url": "https://ceu.uc.edu.ve/wp-content/uploads/2023/07/Ley_Organica_de_los_Procesos_Electorales.pdf"
+  },
+  {
+   "o": "regulamento geral da LOPRE (art. 292), endereço oficial",
+   "url": "http://www.cne.gob.ve/web/normativa_electoral/reglamentos/Reglamento_General_LOPRE.pdf"
+  },
+  {
+   "o": "transcrição do art. 292 (Acceso a la Justicia)",
+   "url": "https://accesoalajusticia.org/es-legal-fotografiar-el-comprobante-del-voto/"
+  }
+ ],
+ "duvidas": "O site do CNE não respondeu: o art. 292 foi lido em transcrição literal de uma organização jurídica, não no original. O máximo 3 do voto nominal é só espaço para anotar: a lei diz que a pessoa vota em tantos nomes quantos cargos nominais houver na sua circunscrição. A LOPRE é de 2009; em 2020 o CNE mudou a proporção entre lista e nominal na Assembleia Nacional, e em 2026 se discutia reforma da lei, sem texto novo confirmado até dezembro de 2026. Papel com anotações: nenhuma regra oficial encontrada. Voto em máquina. Votos separados de representação indígena e Distrito Capital ou distritos metropolitanos não detalhados. Referendo ficou fora: cédula sim/não não confirmada em fonte oficial. Línguas indígenas são oficiais para seus povos; termos não procurados."
+}

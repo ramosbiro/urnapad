@@ -1,0 +1,146 @@
+minhas	Seçimlərim
+na_ordem	Səsvermə ardıcıllığı ilə
+pronto	Səs verməyə hazırsınız?
+pronto_sub	Seçki növünü seçin və seçimlərinizi səs verəcəyiniz ardıcıllıqla qeyd edin.
+criar	Yeni siyahı
+criar_abrir	Yaradın və açın
+nome_lista	Siyahının adı
+lista_n	Siyahı {0}
+pais	Səsvermə ölkəsi
+pais_buscar	Ölkə axtarın
+conferido	İstifadəyə hazırdır
+idioma	Dil
+idioma_aparelho	Cihazdakı kimi
+tipo	Seçki növü
+propria	Fərdi
+propria_sub	Səsvermələri özünüz yaradırsınız
+turno	Tur
+turno_n	{0}-ci tur
+votos_ordem	Səsvermələr, ardıcıllıqla
+votos_n	Səsvermələr: {0}
+mudar_votos	Səsvermələri dəyişin, silin və ya əlavə edin
+add_voto	+ Səsvermə əlavə edin
+voto_ph	Məs.: məktəb şurası
+voto_nome	Səsvermə {0} üçün ad
+voto_n	Səsvermə {0}
+tirar	Çıxarın
+menos	Az
+mais	Çox
+como_marca	Necə səs verirsiniz
+f_num	Nömrə daxil edirəm
+f_nome	Birini seçirəm
+f_varios	Bir neçəsini seçirəm
+f_ordem	Üstünlük sırası ilə düzürəm
+f_lista	Partiya və üstünlüklər
+f_sim	Hə və ya yox
+q_digitos	Rəqəmlər: {0}
+q_max	Ən çoxu {0}
+ph_nome	Namizəd, partiya və ya siyahı
+ph_lista	Partiya və ya siyahı
+ph_pref	Üstünlük {0}
+ph_escolha	Seçim {0}
+sim	Hə
+nao	Yox
+subir	Yuxarı
+descer	Aşağı
+a_votar	Sıra: {0}
+limpar	Təmizləyin
+ajustar	Səsvermələri və seçki növünü tənzimləyin
+ajustar_t	Siyahını tənzimləyin
+ajustar_sub	Səsvermələri və səs vermə üsulunu dəyişin. Qeyd etdikləriniz qalır.
+salvar_ajustes	Dəyişiklikləri saxlayın
+cancelar	Ləğv edin
+compartilhar	Paylaşın
+salvar	Saxlayın
+imprimir	Çap edin
+excluir	Silin
+fechar	Bağlayın
+voltar	Geri
+entendi	Anladım
+menu	Menyunu açın
+tema	İşıqlı və ya qaranlıq rejim
+r_cel_nao	Səsvermə kabinəsində telefondan istifadə etmək olmaz.
+r_cel_sim	Səsvermə kabinəsində telefona icazə verilir, lakin səsinizin şəklini çəkməyin.
+r_nota_sim	Qeydinizi kağızda özünüzlə apara bilərsiniz.
+r_nota_nao	Qeyd aparmağa icazə verilmir: Urnapad-dan yalnız evdə hazırlaşmaq üçün istifadə edin.
+r_confira	Telefona və ya qeydlərə icazə verilib-verilmədiyini seçki komissiyasından öyrənin.
+r_varia	Seçki bülleteni yerə görə dəyişir. Səsvermələri öz bülleteninizə uyğunlaşdırın.
+r_sem_ficha	Bu ölkənin seçkilərini hələ yoxlamamışıq. Səsvermələri istədiyiniz kimi yaradın.
+r_fonte	Rəsmi mənbə
+confira	Səsinizi təsdiqləməzdən əvvəl həmişə yoxlayın.
+pessoal	Şəxsi qeyd, səsvermə ardıcıllığı ilə
+impresso	Çap tarixi: {0}
+falta_nome	Səsvermənin adı yoxdur
+falta_nome_m	Hər səsvermənin adını yazın və ya boş olanları çıxarın.
+nenhum_voto	Siyahı yaratmaq üçün ən azı bir səsvermə əlavə edin.
+renomear	Siyahının adını dəyişin
+toque_renomear	Adı dəyişmək üçün toxunun
+limpar_t	Siyahını təmizləyin
+limpar_m	Bu siyahıda yazılan hər şey silinsin? Səsvermələr qalır.
+salva	Siyahı yadda saxlanıldı
+salva_m	"{0}" bu cihazda saxlanılır.
+listas	Yadda saxlanan siyahılar
+so_aqui	Yalnız bu cihazda saxlanılır
+exportar	Nüsxəni ixrac edin
+importar	Nüsxəni idxal edin
+nenhuma	Yadda saxlanan siyahı yoxdur. Birincisini yaratmaq üçün yuxarıdakı düyməyə toxunun.
+vazia	Hələ doldurulmayıb
+em_uso	İSTİFADƏDƏ
+abrir	Açın
+editando	Redaktə edilir
+selecionar	Hamısını seçin
+excluir_m	"{0}" silinsin? Bunu geri qaytarmaq olmaz.
+excluir_n	Seçilmiş siyahılar ({0}) silinsin? Bunu geri qaytarmaq olmaz.
+comp_como	Paylaşma formatı
+comp_texto	Mətn
+comp_pdf	PDF faylı
+listas_n	Siyahılar: {0}
+copiar	Mətni kopyalayın
+copiado	Mətn kopyalandı
+erro_pdf	PDF yaratmaq mümkün olmadı.
+erro	Xəta baş verdi
+nada_exportar	İxrac ediləcək siyahı yoxdur.
+erro_ler	Bu fayl Urnapad nüsxəsi deyil.
+importar_m	Fayldakı siyahılar: {0}. Bu cihazdakı siyahılar: {1}. Nə etmək istəyirsiniz?
+juntar	Mövcud olanlarla birləşdirin
+substituir	Hamısını əvəz edin
+importado	Nüsxə idxal edildi
+recuperadas	Siyahılar ehtiyat nüsxədən bərpa edildi.
+sobre	Haqqında
+frase	Səsvermə üçün seçimləriniz, yadda saxlanılıb və düzgün ardıcıllıqla.
+o_que_faz	Urnapad nə edir
+faz_1	Ölkənizin seçkiləri ilə gəlir və yaratdıqlarınızı da qəbul edir.
+faz_2	A4 formatında çap edir, PDF və ya mətn kimi paylaşır ki, kağızda özünüzlə aparasınız.
+faz_3	Hər seçimi dərhal, yalnız cihazınızda saxlayır.
+atualizacao	Güncəlləmə
+atu_sozinho	Avtomatik güncəlləyin
+atu_sozinho_m	Yeni versiyanı endirir və tətbiqdən çıxanda quraşdırır
+atu_procurar	Güncəlləmə axtarın
+atu_procurando	Yeni versiya axtarılır…
+atu_baixando	{0} versiyası endirilir: {1}%
+atu_instalando	{0} versiyası quraşdırılır. Tətbiq bağlanacaq və onu yenidən aça bilərsiniz.
+atu_pronta	{0} versiyası hazırdır. Tətbiqdən çıxanda quraşdırılacaq.
+atu_permitir	{0} versiyası endirildi. Urnapad tətbiqinə güncəlləmələri quraşdırmağa icazə verin.
+atu_em_dia	Sizdə ən son versiyadır.
+atu_sem_rede	Hazırda internet bağlantısı yoxdur. Tətbiq işləməyə davam edir.
+atu_falhou	Quraşdırma tamamlanmadı. Yenidən cəhd edin.
+atu_ligada	Urnapad yeni versiyanı özü yoxlayır.
+atu_desligada	Avtomatik güncəlləmə söndürülüb.
+instalar	Quraşdırın
+permitir	İcazə verin
+atu_feita	Urnapad {0} versiyasına güncəlləndi.
+ver_mudou	Nəyin dəyişdiyinə baxın
+historico	Versiya tarixçəsi
+atual	Cari
+versao	Versiya {0}
+privacidade	Məxfilik və bildiriş
+priv_1	Urnapad qeyd etdiklərinizi toplamır və göndərmir. Siyahılar cihazda qalır; Android onları Google hesabınızın ehtiyat nüsxəsinə daxil edə bilər.
+priv_pais	Ölkə məkandan istifadə edilmədən, mobil şəbəkəyə və ya cihazın regionuna əsasən təklif olunur. Onu dəyişə bilərsiniz.
+priv_rede	İnternetə yeganə sorğu yeni versiyanın olub-olmadığını bilmək üçün GitHub-a göndərilir. Onu yuxarıda söndürə bilərsiniz.
+priv_2	Bu, müstəqil tətbiqdir və seçki orqanları, hökumətlər, partiyalar və ya namizədlərlə əlaqəsi yoxdur. Hər ölkənin rəsmi mənbəyi siyahıda göstərilir.
+l_site	Urnapad veb-saytı
+l_priv	Məxfilik siyasəti
+l_sugestao	Təklif və ya problem göndərin
+l_codigo	GitHub-da kod
+tecnicos	Texniki detallar
+feito	Hazırlayan: {0}

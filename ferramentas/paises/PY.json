@@ -1,0 +1,147 @@
+{
+ "c": "PY",
+ "idiomas": [
+  "es"
+ ],
+ "tipos": [
+  {
+   "id": "geral",
+   "nome": {
+    "en": "General election",
+    "es": "Elecciones generales"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "pres",
+     "oficio": "presidente",
+     "nome": {
+      "en": "President and Vice President",
+      "es": "Presidente y Vicepresidente"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "sen",
+     "oficio": "senado",
+     "nome": {
+      "en": "Senators",
+      "es": "Senadores"
+     },
+     "voto": "lista",
+     "max": 1
+    },
+    {
+     "id": "dip",
+     "oficio": "camara",
+     "nome": {
+      "en": "Deputies",
+      "es": "Diputados"
+     },
+     "voto": "lista",
+     "max": 1
+    },
+    {
+     "id": "gov",
+     "oficio": "governador",
+     "nome": {
+      "en": "Governor",
+      "es": "Gobernador"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "jd",
+     "oficio": "assembleia",
+     "nome": {
+      "en": "Departmental Board",
+      "es": "Junta Departamental"
+     },
+     "voto": "lista",
+     "max": 1
+    },
+    {
+     "id": "pm",
+     "oficio": "outro",
+     "nome": {
+      "en": "Mercosur Parliament",
+      "es": "Parlamentarios del Mercosur"
+     },
+     "voto": "lista",
+     "max": 1
+    }
+   ]
+  },
+  {
+   "id": "municipal",
+   "nome": {
+    "en": "Municipal election",
+    "es": "Elecciones municipales"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "int",
+     "oficio": "prefeito",
+     "nome": {
+      "en": "Mayor",
+      "es": "Intendente Municipal"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "jm",
+     "oficio": "vereador",
+     "nome": {
+      "en": "Municipal Board",
+      "es": "Junta Municipal"
+     },
+     "voto": "lista",
+     "max": 1
+    }
+   ]
+  },
+  {
+   "id": "referendo",
+   "nome": {
+    "en": "Referendum",
+    "es": "Referéndum"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "ref",
+     "oficio": "referendo",
+     "nome": {
+      "en": "Referendum question",
+      "es": "Pregunta del referéndum"
+     },
+     "voto": "sim"
+    }
+   ]
+  }
+ ],
+ "varia": true,
+ "celular": "proibido",
+ "anotacao": "nao_definido",
+ "regra": "É proibido entrar no cuarto oscuro com celular, câmera, filmadora ou qualquer aparelho que capte ou transmita imagens (Código Eleitoral, art. 195, letra f, na redação da Lei 4260); não foi achada regra sobre papel com anotações.",
+ "fontes": [
+  {
+   "o": "autoridade eleitoral nacional (TSJE)",
+   "url": "https://www.tsje.gov.py/"
+  },
+  {
+   "o": "voto preferencial: Lei 6318/2019 (arts. 247, 249, 250 e 258 do Código)",
+   "url": "https://www.bacn.gov.py/leyes-paraguayas/8850/ley-n-6318-modifica-la-ley-n-83496-que-establece-el-co"
+  },
+  {
+   "o": "celular no cuarto oscuro: Lei 4260 (art. 195)",
+   "url": "https://www.bacn.gov.py/leyes-paraguayas/2898/modifica-el-articulo-195-de-la-ley-n-83496-que-establece-el-codigo-electoral-paraguayo"
+  },
+  {
+   "o": "cargos e referendo sim/não: Código Eleitoral, Lei 834/96 (arts. 249 e 261)",
+   "url": "https://aceproject.org/ero-en/regions/americas/PY/paraguay-codigo-electoral-2014/at_download/file"
+  }
+ ],
+ "duvidas": "Papel com anotações: nenhuma regra oficial encontrada. Nas listas o eleitor escolhe o partido e UM candidato dentro dele. O voto é em máquina que imprime o boletim (usada em 2021, 2023 e 2026); a ordem das telas não foi confirmada, a daqui é do geral ao local. A Lei 6918 alterou depois os arts. 170, 246, 247, 248 e 258 e o texto dela não abriu: pode ter mudado detalhes. Em Assunção não se vota para governador nem junta departamental (não relido). Guarani também é oficial; termos não procurados."
+}

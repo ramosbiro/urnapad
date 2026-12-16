@@ -1,0 +1,87 @@
+{
+ "c": "GT",
+ "idiomas": [
+  "es"
+ ],
+ "tipos": [
+  {
+   "id": "geral",
+   "nome": {
+    "en": "General election",
+    "es": "Elecciones generales"
+   },
+   "turnos": 2,
+   "cargos": [
+    {
+     "id": "pres",
+     "oficio": "presidente",
+     "nome": {
+      "en": "President and Vice President",
+      "es": "Presidente y Vicepresidente"
+     },
+     "voto": "nome",
+     "segundo": true
+    },
+    {
+     "id": "dln",
+     "oficio": "camara",
+     "nome": {
+      "en": "Deputies (national list)",
+      "es": "Diputados por Lista Nacional"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "dis",
+     "oficio": "camara",
+     "nome": {
+      "en": "Deputies (district)",
+      "es": "Diputados por Distrito Electoral"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "mun",
+     "oficio": "prefeito",
+     "nome": {
+      "en": "Municipal government",
+      "es": "Corporación Municipal"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "parl",
+     "oficio": "outro",
+     "nome": {
+      "en": "Central American Parliament",
+      "es": "Parlamento Centroamericano"
+     },
+     "voto": "nome"
+    }
+   ]
+  }
+ ],
+ "varia": true,
+ "celular": "nao_definido",
+ "anotacao": "nao_definido",
+ "regra": "Não foi lida regra oficial para o eleitor: a imprensa de 2023 noticiou que o TSE proíbe usar celular ou câmera para registrar o voto, sem citar a norma; sobre papel com anotações nada foi encontrado.",
+ "fontes": [
+  {
+   "o": "autoridade eleitoral nacional (TSE)",
+   "url": "https://www.tse.org.gt/"
+  },
+  {
+   "o": "cinco cédulas e cargos: instrutivo do TSE para as mesas (2023)",
+   "url": "https://www.tse.org.gt/images/eg23/INSTRUCTIVO%20JRV-M1.pdf"
+  },
+  {
+   "o": "Lei Eleitoral, edição de 2026 do TSE",
+   "url": "https://tse.org.gt/images/LEPP2026.pdf"
+  },
+  {
+   "o": "segundo turno e listas (arts. 201 a 203), cópia antiga da lei",
+   "url": "https://pdba.georgetown.edu/Parties/Guate/Leyes/LeyPartidos.pdf"
+  }
+ ],
+ "duvidas": "O site do TSE recusou a leitura direta: as cinco cédulas (branca, verde, celeste, rosada, amarela) foram lidas nos trechos da busca do instrutivo de 2023, e a lei, em cópia antiga. Regras próprias para as eleições de 2027 não conferidas. Em todas marca-se uma só opção (lista fechada); a cédula municipal elege juntos prefeito, síndicos e concejales. Consulta popular existe na lei, mas a cédula sim/não só apareceu na imprensa (2018) e ficou fora. No exterior a votação é diferente. Há 22 línguas maias, xinca e garífuna reconhecidas; termos não procurados."
+}

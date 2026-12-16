@@ -1,0 +1,157 @@
+{
+ "c": "BE",
+ "idiomas": [
+  "nl",
+  "fr",
+  "de"
+ ],
+ "tipos": [
+  {
+   "id": "federal",
+   "nome": {
+    "en": "Federal election",
+    "nl": "Federale verkiezing",
+    "fr": "Élections fédérales",
+    "de": "Föderalwahl"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "camara",
+     "oficio": "camara",
+     "nome": {
+      "en": "House of Representatives",
+      "nl": "Kamer van Volksvertegenwoordigers",
+      "fr": "Chambre des représentants",
+      "de": "Abgeordnetenkammer"
+     },
+     "voto": "lista",
+     "max": 12
+    }
+   ]
+  },
+  {
+   "id": "regional",
+   "nome": {
+    "en": "Regional and community election",
+    "nl": "Verkiezing van de deelstaatparlementen",
+    "fr": "Élections régionales et communautaires",
+    "de": "Regional- und Gemeinschaftswahl"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "parlamento_regional",
+     "oficio": "assembleia",
+     "nome": {
+      "en": "Regional or Community Parliament",
+      "nl": "Gewest- of gemeenschapsparlement",
+      "fr": "Parlement de région ou de communauté",
+      "de": "Regional- oder Gemeinschaftsparlament"
+     },
+     "voto": "lista",
+     "max": 12
+    }
+   ]
+  },
+  {
+   "id": "europeia",
+   "nome": {
+    "en": "European Parliament election",
+    "nl": "Europese verkiezingen",
+    "fr": "Élections européennes",
+    "de": "Europawahl"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "eurodeputado",
+     "oficio": "parlamento_europeu",
+     "nome": {
+      "en": "European Parliament",
+      "nl": "Europees Parlement",
+      "fr": "Parlement européen",
+      "de": "Europäisches Parlament"
+     },
+     "voto": "lista",
+     "max": 12
+    }
+   ]
+  },
+  {
+   "id": "local",
+   "nome": {
+    "en": "Municipal and provincial election",
+    "nl": "Lokale en provinciale verkiezingen",
+    "fr": "Élections communales et provinciales",
+    "de": "Gemeinde- und Provinzialwahlen"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "municipio",
+     "oficio": "vereador",
+     "nome": {
+      "en": "Municipal council",
+      "nl": "Gemeenteraad",
+      "fr": "Conseil communal",
+      "de": "Gemeinderat"
+     },
+     "voto": "lista",
+     "max": 12
+    },
+    {
+     "id": "provincia",
+     "oficio": "distrito",
+     "nome": {
+      "en": "Provincial council",
+      "nl": "Provincieraad",
+      "fr": "Conseil provincial",
+      "de": "Provinzialrat"
+     },
+     "voto": "lista",
+     "max": 12
+    }
+   ]
+  }
+ ],
+ "varia": true,
+ "celular": "nao_definido",
+ "anotacao": "nao_definido",
+ "regra": "Vota-se sozinho na cabine (isoloir), no papel ou no computador; dentro de uma única lista marca-se o topo da lista ou um ou mais nomes. As páginas oficiais lidas não tratam de celular nem de papel de anotação do eleitor.",
+ "fontes": [
+  {
+   "o": "autoridade eleitoral nacional: SPF Intérieur, Elections",
+   "url": "https://elections.fgov.be/"
+  },
+  {
+   "o": "voto de lista ou votos nominais, sempre na mesma lista",
+   "url": "https://elections.fgov.be/electeurs/comment-voter"
+  },
+  {
+   "o": "voto em papel",
+   "url": "https://elections.fgov.be/electeurs-comment-voter/vote-papier"
+  },
+  {
+   "o": "voto eletrônico",
+   "url": "https://elections.fgov.be/electeurs-comment-voter/le-vote-electronique"
+  },
+  {
+   "o": "Câmara, Senado indireto, parlamentos regionais e Parlamento Europeu",
+   "url": "https://elections.fgov.be/informations-generales/structure-et-fonctionnement-electoral-et-parlementaire-belges"
+  },
+  {
+   "o": "eleições locais na Valônia: cédula municipal e cédula provincial",
+   "url": "https://electionslocales.wallonie.be/je-suis-electeur/voter/comment-voter-valablement.html"
+  },
+  {
+   "o": "eleições locais em Flandres",
+   "url": "https://www.vlaanderenkiest.be/"
+  },
+  {
+   "o": "eleições locais em Bruxelas",
+   "url": "https://elections.brussels/faq"
+  }
+ ],
+ "duvidas": "Celular e anotação: nada encontrado sobre o eleitor. Não há máximo legal de votos nominais dentro da lista; 12 é só um limite prático do app. Os sites eleitorais da Valônia e de Flandres não abriram direto (lidos pelo resumo do buscador). Em Bruxelas não há eleição provincial; em Antuérpia há também conselhos de distrito, não incluídos por não terem sido conferidos. Os eleitores de língua alemã votam em um parlamento a mais, o da Comunidade Germanófona. A ordem dos votos não foi conferida. Não há referendo nacional com cédula sim/não confirmado em fonte oficial."
+}

@@ -1,0 +1,170 @@
+{
+ "c": "HR",
+ "idiomas": [
+  "hr"
+ ],
+ "tipos": [
+  {
+   "id": "parlamento",
+   "nome": {
+    "en": "Parliamentary election",
+    "hr": "Izbori za Hrvatski sabor"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "deputado",
+     "oficio": "camara",
+     "nome": {
+      "en": "Member of Parliament",
+      "hr": "Zastupnik u Hrvatskom saboru"
+     },
+     "voto": "lista",
+     "max": 1
+    }
+   ]
+  },
+  {
+   "id": "presidente",
+   "nome": {
+    "en": "Presidential election",
+    "hr": "Izbori za predsjednika Republike"
+   },
+   "turnos": 2,
+   "cargos": [
+    {
+     "id": "presidente",
+     "oficio": "presidente",
+     "nome": {
+      "en": "President of the Republic",
+      "hr": "Predsjednik Republike Hrvatske"
+     },
+     "voto": "nome",
+     "segundo": true
+    }
+   ]
+  },
+  {
+   "id": "local",
+   "nome": {
+    "en": "Local election",
+    "hr": "Lokalni izbori"
+   },
+   "turnos": 2,
+   "cargos": [
+    {
+     "id": "conselho",
+     "oficio": "vereador",
+     "nome": {
+      "en": "Municipal or city council",
+      "hr": "Općinsko ili gradsko vijeće"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "prefeito",
+     "oficio": "prefeito",
+     "nome": {
+      "en": "Mayor",
+      "hr": "Općinski načelnik / gradonačelnik"
+     },
+     "voto": "nome",
+     "segundo": true
+    },
+    {
+     "id": "assembleia_condado",
+     "oficio": "assembleia",
+     "nome": {
+      "en": "County assembly",
+      "hr": "Županijska skupština"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "zupan",
+     "oficio": "governador",
+     "nome": {
+      "en": "County prefect",
+      "hr": "Župan"
+     },
+     "voto": "nome",
+     "segundo": true
+    }
+   ]
+  },
+  {
+   "id": "europeia",
+   "nome": {
+    "en": "European Parliament election",
+    "hr": "Izbori za Europski parlament"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "eurodeputado",
+     "oficio": "parlamento_europeu",
+     "nome": {
+      "en": "Member of the European Parliament",
+      "hr": "Član Europskog parlamenta"
+     },
+     "voto": "lista",
+     "max": 1
+    }
+   ]
+  },
+  {
+   "id": "referendo",
+   "nome": {
+    "en": "Referendum",
+    "hr": "Referendum"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "pergunta",
+     "oficio": "referendo",
+     "nome": {
+      "en": "Referendum question",
+      "hr": "Referendumsko pitanje"
+     },
+     "voto": "sim"
+    }
+   ]
+  }
+ ],
+ "varia": true,
+ "celular": "nao_definido",
+ "anotacao": "nao_definido",
+ "regra": "Vota-se circulando o número impresso antes da lista ou do candidato; as leis eleitorais só proíbem gravar som ou vídeo aos observadores e não citam celular nem papel de anotação do eleitor.",
+ "fontes": [
+  {
+   "o": "autoridade eleitoral nacional: Državno izborno povjerenstvo",
+   "url": "https://www.izbori.hr/"
+  },
+  {
+   "o": "Sabor: lista e 1 voto preferencial",
+   "url": "https://www.zakon.hr/z/355/zakon-o-izborima-zastupnika-u-hrvatski-sabor"
+  },
+  {
+   "o": "presidente, repetição após 14 dias",
+   "url": "https://www.zakon.hr/z/358/zakon-o-izboru-predsjednika-republike-hrvatske"
+  },
+  {
+   "o": "eleições locais: lista fechada, executivo em dois turnos",
+   "url": "https://www.zakon.hr/z/559/zakon-o-lokalnim-izborima"
+  },
+  {
+   "o": "Parlamento Europeu: lista e 1 voto preferencial",
+   "url": "https://www.zakon.hr/z/568/zakon-o-izboru-clanova-u-europski-parlament-iz-republike-hrvatske"
+  },
+  {
+   "o": "referendo, ZA ou PROTIV",
+   "url": "https://www.zakon.hr/z/359/zakon-o-referendumu-i-drugim-oblicima-osobnog-sudjelovanja-u-obavljanju-drzavne-vlasti-i-lokalne-i-podrucne-%28regionalne%29-samouprave"
+  },
+  {
+   "o": "perguntas dos eleitores à comissão",
+   "url": "https://www.izbori.hr/site/UserDocsImages/4087"
+  }
+ ],
+ "duvidas": "Celular e anotação: nada encontrado. As leis foram lidas no portal Zakon.hr, que consolida o diário oficial. No Sabor e no Parlamento Europeu circula-se o número da lista e, se quiser, o de 1 candidato dela: o número já vem impresso, não se escreve. Minorias nacionais votam em cédula própria por nomes no Sabor e elegem vice-prefeitos e conselhos próprios, não incluídos. Em Zagreb a cidade é também condado, sem voto de condado separado (não conferido). Um referendo pode, em vez de ZA/PROTIV, pedir a escolha de uma entre várias propostas. A ordem das cédulas locais não é oficial."
+}

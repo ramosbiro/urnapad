@@ -1,0 +1,166 @@
+{
+ "c": "BG",
+ "idiomas": [
+  "bg"
+ ],
+ "tipos": [
+  {
+   "id": "parlamento",
+   "nome": {
+    "en": "Parliamentary election",
+    "bg": "Избори за народни представители"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "deputado",
+     "oficio": "camara",
+     "nome": {
+      "en": "Member of the National Assembly",
+      "bg": "Народен представител"
+     },
+     "voto": "lista",
+     "max": 1
+    }
+   ]
+  },
+  {
+   "id": "presidente",
+   "nome": {
+    "en": "Presidential election",
+    "bg": "Избори за президент и вицепрезидент"
+   },
+   "turnos": 2,
+   "cargos": [
+    {
+     "id": "presidente",
+     "oficio": "presidente",
+     "nome": {
+      "en": "President and Vice President",
+      "bg": "Президент и вицепрезидент"
+     },
+     "voto": "nome",
+     "segundo": true
+    }
+   ]
+  },
+  {
+   "id": "local",
+   "nome": {
+    "en": "Local election",
+    "bg": "Местни избори"
+   },
+   "turnos": 2,
+   "cargos": [
+    {
+     "id": "conselho",
+     "oficio": "vereador",
+     "nome": {
+      "en": "Municipal councillor",
+      "bg": "Общински съветник"
+     },
+     "voto": "lista",
+     "max": 1
+    },
+    {
+     "id": "prefeito",
+     "oficio": "prefeito",
+     "nome": {
+      "en": "Mayor of the municipality",
+      "bg": "Кмет на община"
+     },
+     "voto": "nome",
+     "segundo": true
+    },
+    {
+     "id": "distrito",
+     "oficio": "distrito",
+     "nome": {
+      "en": "Mayor of the district or village",
+      "bg": "Кмет на район или кметство"
+     },
+     "voto": "nome",
+     "segundo": true
+    }
+   ]
+  },
+  {
+   "id": "europeia",
+   "nome": {
+    "en": "European Parliament election",
+    "bg": "Избори за Европейски парламент"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "eurodeputado",
+     "oficio": "parlamento_europeu",
+     "nome": {
+      "en": "Member of the European Parliament",
+      "bg": "Член на Европейския парламент"
+     },
+     "voto": "lista",
+     "max": 1
+    }
+   ]
+  },
+  {
+   "id": "referendo",
+   "nome": {
+    "en": "Referendum",
+    "bg": "Референдум"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "pergunta",
+     "oficio": "referendo",
+     "nome": {
+      "en": "Referendum question",
+      "bg": "Въпрос на референдума"
+     },
+     "voto": "sim"
+    }
+   ]
+  }
+ ],
+ "varia": true,
+ "celular": "nao_definido",
+ "anotacao": "nao_definido",
+ "regra": "É proibido fotografar a cédula preenchida antes de pô-la na urna: o voto é anulado e a pessoa não vota de novo (art. 227 do Código Eleitoral, nas instruções da comissão de 2026); as instruções não citam o simples porte do celular nem papel de anotação.",
+ "fontes": [
+  {
+   "o": "autoridade eleitoral nacional: Централна избирателна комисия",
+   "url": "https://www.cik.bg/"
+  },
+  {
+   "o": "instruções de 2026 para as mesas: X ou V, preferência e foto do voto",
+   "url": "https://rik12.cik.bg/upload/277467/%D0%9F%D1%80%D0%B5%D0%B7%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F+19.04.2026+%D0%B3..pdf"
+  },
+  {
+   "o": "instruções completas de 2026, Decisão 4623-НС",
+   "url": "https://svishtov.bg/upload/images/docs/676b010e2985703f9bacfbc89b11e710.pdf"
+  },
+  {
+   "o": "eleição presidencial de 2026, instruções para a votação em máquina",
+   "url": "https://rik29.cik.bg/upload/285783/%D0%A3%D0%BA%D0%B0%D0%B7%D0%B0%D0%BD%D0%B8%D1%8F_%D0%A1%D0%98%D0%9A_%D0%BC%D0%B0%D1%88%D0%B8%D0%BD%D0%BD%D0%BE_%D0%B3%D0%BB%D0%B0%D1%81%D1%83%D0%B2%D0%B0%D0%BD%D0%B521102026.pdf"
+  },
+  {
+   "o": "eleições locais de 2023: cédulas por cargo",
+   "url": "https://www.cik.bg/bg/decisions/2654/2023-10-12"
+  },
+  {
+   "o": "Parlamento Europeu 2024, voto com preferência",
+   "url": "https://www.cik.bg/bg/epns2024/documents"
+  },
+  {
+   "o": "referendo, cédula да/не",
+   "url": "https://referendum.cik.bg/documents/zpugdvms.pdf"
+  },
+  {
+   "o": "presidente, segundo turno: Constituição art. 93, decisão do Tribunal Constitucional",
+   "url": "https://www.constcourt.bg/bg/act-1826"
+  }
+ ],
+ "duvidas": "O número aparece, mas não se escreve: a pessoa põe X ou V no quadrado do partido e, se quiser, no círculo com o número de um candidato da mesma lista; por isso o tipo é lista com 1 preferência, e anotar os dois números ajuda. Parte das seções vota em máquina. O site principal da comissão recusou a leitura automática: locais, europeia e referendo vêm de instruções de 2021 e de trechos das páginas oficiais mostrados pelo buscador. A preferência local usa cédula própria para cada cargo. Cargo de distrito ou aldeia só onde existe. Há a opção de não apoiar ninguém na cédula. Celular sem foto e anotação: nada encontrado."
+}

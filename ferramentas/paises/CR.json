@@ -1,0 +1,137 @@
+{
+ "c": "CR",
+ "idiomas": [
+  "es"
+ ],
+ "tipos": [
+  {
+   "id": "nacional",
+   "nome": {
+    "en": "National election",
+    "es": "Elecciones nacionales"
+   },
+   "turnos": 2,
+   "cargos": [
+    {
+     "id": "pres",
+     "oficio": "presidente",
+     "nome": {
+      "en": "President and Vice Presidents",
+      "es": "Presidencia y vicepresidencias"
+     },
+     "voto": "nome",
+     "segundo": true
+    },
+    {
+     "id": "dip",
+     "oficio": "camara",
+     "nome": {
+      "en": "Legislative Assembly deputies",
+      "es": "Diputaciones"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "municipal",
+   "nome": {
+    "en": "Municipal election",
+    "es": "Elecciones municipales"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "alc",
+     "oficio": "prefeito",
+     "nome": {
+      "en": "Mayor and Vice Mayors",
+      "es": "Alcaldía y vicealcaldías"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "reg",
+     "oficio": "vereador",
+     "nome": {
+      "en": "Municipal Councillor",
+      "es": "Regidurías"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "dis",
+     "oficio": "distrito",
+     "nome": {
+      "en": "District council and representative",
+      "es": "Sindicaturas y concejalías de distrito"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "inte",
+     "oficio": "distrito",
+     "nome": {
+      "en": "District Intendant",
+      "es": "Intendencia y viceintendencia"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "referendo",
+   "nome": {
+    "en": "Referendum",
+    "es": "Referéndum"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "ref",
+     "oficio": "referendo",
+     "nome": {
+      "en": "Referendum question",
+      "es": "Pregunta del referéndum"
+     },
+     "voto": "sim"
+    }
+   ]
+  }
+ ],
+ "varia": true,
+ "celular": "proibido",
+ "anotacao": "nao_definido",
+ "regra": "O TSE proíbe usar celular, câmera ou qualquer aparelho que grave imagens no recinto secreto; se a mesa perceber, recolhe e anula as cédulas (regra repetida no regulamento de cada eleição; em 2026, Decreto 13-2025).",
+ "fontes": [
+  {
+   "o": "autoridade eleitoral nacional (TSE)",
+   "url": "https://www.tse.go.cr/"
+  },
+  {
+   "o": "cargos e segunda votação: Código Eleitoral (arts. 150, 169 e 209)",
+   "url": "https://www.tse.go.cr/pdf/normativa/codigoelectoral.pdf"
+  },
+  {
+   "o": "cédulas por cargo e cor (TSE, 2024)",
+   "url": "https://www.tse.go.cr/pdf/concursos/externos/2025/materiales/Diccionario_de_conceptos_claves07.pdf"
+  },
+  {
+   "o": "marcar com X e proibição de celular: regulamento das eleições nacionais de 2022",
+   "url": "https://ride.tse.go.cr/xmlui/bitstream/handle/123456789/12901/Reglamento-ejercicio-Sufragio-Elecc-Nac-6-feb-2022.pdf?sequence=1"
+  },
+  {
+   "o": "celular no recinto secreto: manual do TSE",
+   "url": "https://www.tse.go.cr/pdf/ifed/procesos_electorales.pdf"
+  },
+  {
+   "o": "regulamento das eleições nacionais de 2026 (Decreto 13-2025)",
+   "url": "https://ride.tse.go.cr/xmlui/handle/123456789/17670"
+  },
+  {
+   "o": "referendo sim/não: Lei 8492 (art. 24)",
+   "url": "https://www.tse.go.cr/pdf/normativa/leyderegulaciondelreferendum.pdf"
+  }
+ ],
+ "duvidas": "O PDF do Decreto 13-2025 não abriu: a regra de 2026 foi vista no trecho da busca e conferida no texto igual de 2022. Papel com anotações: nenhuma regra oficial encontrada. Para deputados, regidores e distrito marca-se só o partido (lista fechada). A intendência só existe nos poucos distritos com conselho municipal próprio; nos demais lugares há três cédulas municipais. A próxima eleição municipal (2028) terá regulamento próprio. Ordem dos cargos: a do material do TSE, não uma ordem de entrega."
+}

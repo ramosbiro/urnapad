@@ -1,0 +1,88 @@
+{
+ "c": "HN",
+ "idiomas": [
+  "es"
+ ],
+ "tipos": [
+  {
+   "id": "geral",
+   "nome": {
+    "en": "General election",
+    "es": "Elecciones generales"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "pres",
+     "oficio": "presidente",
+     "nome": {
+      "en": "President and Designates",
+      "es": "Presidente y Designados"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "dip",
+     "oficio": "camara",
+     "nome": {
+      "en": "National Congress deputies",
+      "es": "Diputados al Congreso Nacional"
+     },
+     "voto": "varios",
+     "max": 23
+    },
+    {
+     "id": "mun",
+     "oficio": "prefeito",
+     "nome": {
+      "en": "Municipal government",
+      "es": "Corporación Municipal"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "consulta",
+   "nome": {
+    "en": "Referendum or plebiscite",
+    "es": "Referéndum o plebiscito"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "ref",
+     "oficio": "referendo",
+     "nome": {
+      "en": "Consultation question",
+      "es": "Pregunta de la consulta"
+     },
+     "voto": "sim"
+    }
+   ]
+  }
+ ],
+ "varia": true,
+ "celular": "proibido",
+ "anotacao": "nao_definido",
+ "regra": "A Lei Eleitoral manda o secretário da mesa reter qualquer aparelho digital ou fotográfico pelo tempo que o eleitor usar para votar (Decreto 35-2021, art. 263, item 2); não foi achada regra sobre papel com anotações.",
+ "fontes": [
+  {
+   "o": "autoridade eleitoral nacional (CNE)",
+   "url": "https://www.cne.hn/"
+  },
+  {
+   "o": "cargos, cédulas, marcas e aparelhos: Lei Eleitoral, Decreto 35-2021 (arts. 254, 255, 263 e 275)",
+   "url": "https://www.tsc.gob.hn/web/leyes/Decreto-35-2021.pdf"
+  },
+  {
+   "o": "voto SI ou NO: Decreto 190-2012 (La Gaceta, 13/3/2013)",
+   "url": "https://faolex.fao.org/docs/pdf/hon128084.pdf"
+  },
+  {
+   "o": "23 marcas em Francisco Morazán (imprensa, 2025)",
+   "url": "https://www.tunota.com/politica/que-pasa-si-marcas-mas-de-23-casillas-en-diputados-por-francisco-morazan-2025-11-24"
+  }
+ ],
+ "duvidas": "Deputados: pode-se marcar até o número de vagas do departamento (23 é o maior, Francisco Morazán; dado da imprensa); marcar a mais anula. Presidente e município: uma marca; a cédula municipal elege juntos prefeito, vice e regedores. Os deputados ao Parlamento Centro-Americano vêm na mesma chapa do presidente. Papel com anotações: nenhuma regra oficial encontrada. A lei teve reformas (Decreto 62-2021 e outras); só a de 2026 sobre a composição do CNE foi vista, e ela não trata da cédula. Ordem dos cargos: a da lei, não uma ordem de entrega."
+}

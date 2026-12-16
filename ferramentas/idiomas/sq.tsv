@@ -1,0 +1,146 @@
+minhas	Zgjedhjet e mia
+na_ordem	Sipas radhës së votimit
+pronto	Gati për të votuar?
+pronto_sub	Zgjidh llojin e votimit dhe shëno zgjedhjet e tua sipas radhës në të cilën do të votosh.
+criar	Listë e re
+criar_abrir	Krijo dhe hap
+nome_lista	Emri i listës
+lista_n	Lista {0}
+pais	Shteti i votimit
+pais_buscar	Kërko shtetin
+conferido	Gati për përdorim
+idioma	Gjuha
+idioma_aparelho	Si në pajisje
+tipo	Lloji i votimit
+propria	I personalizuar
+propria_sub	Votat i krijon ti
+turno	Raundi
+turno_n	Raundi {0}
+votos_ordem	Votat, sipas radhës së votimit
+votos_n	Vota: {0}
+mudar_votos	Ndrysho, hiq ose shto vota
+add_voto	+ Shto votë
+voto_ph	P.sh.: bordi i shkollës
+voto_nome	Emri i votës {0}
+voto_n	Vota {0}
+tirar	Hiq
+menos	Më pak
+mais	Më shumë
+como_marca	Si voton
+f_num	Shkruaj një numër
+f_nome	Zgjedh një
+f_varios	Zgjedh disa
+f_ordem	Rendit sipas preferencës
+f_lista	Partia dhe preferencat
+f_sim	Po ose jo
+q_digitos	Shifra: {0}
+q_max	Deri në {0}
+ph_nome	Kandidati, partia ose lista
+ph_lista	Partia ose lista
+ph_pref	Preferenca {0}
+ph_escolha	Zgjedhja {0}
+sim	Po
+nao	Jo
+subir	Lëviz lart
+descer	Lëviz poshtë
+a_votar	Vota {0}
+limpar	Pastro
+ajustar	Përshtat votat dhe llojin e votimit
+ajustar_t	Përshtat listën
+ajustar_sub	Ndrysho votat dhe mënyrën e votimit. Ajo që ke shënuar ruhet.
+salvar_ajustes	Ruaj ndryshimet
+cancelar	Anulo
+compartilhar	Ndaj
+salvar	Ruaj
+imprimir	Printo
+excluir	Fshi
+fechar	Mbyll
+voltar	Kthehu
+entendi	E kuptova
+menu	Hap menynë
+tema	Modaliteti i çelur ose i errët
+r_cel_nao	Telefoni nuk mund të përdoret në dhomën e fshehtë të votimit.
+r_cel_sim	Telefoni lejohet në dhomën e votimit, por mos e fotografo votën.
+r_nota_sim	Mund t'i marrësh shënimet me vete në letër.
+r_nota_nao	Nuk lejohet të marrësh shënime: përdore Urnapad vetëm për t'u përgatitur në shtëpi.
+r_confira	Pyet autoritetin zgjedhor nëse lejohen telefoni ose shënimet.
+r_varia	Fleta e votimit ndryshon sipas vendit. Përshtati votat me tënden.
+r_sem_ficha	Ende nuk i kemi verifikuar votimet e këtij shteti. Krijoji votat si të duash.
+r_fonte	Burimi zyrtar
+confira	Kontrollo gjithmonë para se ta konfirmosh votën.
+pessoal	Shënim personal, sipas radhës së votimit
+impresso	Printuar më {0}
+falta_nome	Mungon emri i votës
+falta_nome_m	Shkruaj emrin e çdo vote ose hiqi ato bosh.
+nenhum_voto	Shto të paktën një votë për të krijuar listën.
+renomear	Riemërto listën
+toque_renomear	Prek për ta riemërtuar
+limpar_t	Pastro listën
+limpar_m	Të fshihet gjithçka e shënuar në këtë listë? Votat mbeten.
+salva	Lista u ruajt
+salva_m	"{0}" është ruajtur në këtë pajisje.
+listas	Listat e ruajtura
+so_aqui	Të ruajtura vetëm në këtë pajisje
+exportar	Eksporto një kopje
+importar	Importo një kopje
+nenhuma	Nuk ka lista të ruajtura. Prek butonin më sipër për të krijuar të parën.
+vazia	Ende e paplotësuar
+em_uso	NË PËRDORIM
+abrir	Hap
+editando	Në redaktim
+selecionar	Zgjidhi të gjitha
+excluir_m	Të fshihet "{0}"? Ky veprim nuk mund të zhbëhet.
+excluir_n	Të fshihen listat e zgjedhura ({0})? Ky veprim nuk mund të zhbëhet.
+comp_como	Ndaj si
+comp_texto	Tekst
+comp_pdf	Skedar PDF
+listas_n	Lista: {0}
+copiar	Kopjo tekstin
+copiado	Teksti u kopjua
+erro_pdf	PDF-ja nuk mund të krijohej.
+erro	Diçka shkoi keq
+nada_exportar	Nuk ka lista për të eksportuar.
+erro_ler	Ky skedar nuk është kopje e Urnapad.
+importar_m	Lista në skedar: {0}. Lista në këtë pajisje: {1}. Çfarë dëshiron të bësh?
+juntar	Bashko me aktualet
+substituir	Zëvendëso gjithçka
+importado	Kopja u importua
+recuperadas	Listat u rikuperuan nga kopja rezervë.
+sobre	Rreth aplikacionit
+frase	Zgjedhjet e tua për votim, të ruajtura dhe sipas radhës së duhur.
+o_que_faz	Çfarë bën Urnapad
+faz_1	Vjen me votimet e shtetit tënd dhe pranon ato që krijon ti.
+faz_2	Printon në A4 dhe ndan si PDF ose tekst, që ta marrësh me vete në letër.
+faz_3	Ruan çdo zgjedhje menjëherë, vetëm në pajisjen tënde.
+atualizacao	Përditësimi
+atu_sozinho	Përditëso automatikisht
+atu_sozinho_m	Shkarkon versionin e ri dhe e instalon kur del nga aplikacioni
+atu_procurar	Kërko për përditësime
+atu_procurando	Po kërkohet një version i ri…
+atu_baixando	Po shkarkohet versioni {0}: {1}%
+atu_instalando	Po instalohet versioni {0}. Aplikacioni do të mbyllet dhe mund të hapet përsëri.
+atu_pronta	Versioni {0} është gati. Do të instalohet kur të dalësh nga aplikacioni.
+atu_permitir	Versioni {0} u shkarkua. Lejo që Urnapad të instalojë përditësime.
+atu_em_dia	Ke versionin më të fundit.
+atu_sem_rede	Nuk ka lidhje me internetin tani. Aplikacioni vazhdon të funksionojë.
+atu_falhou	Instalimi nuk përfundoi. Provo përsëri.
+atu_ligada	Urnapad kontrollon vetë nëse ka version të ri.
+atu_desligada	Përditësimi automatik është i çaktivizuar.
+instalar	Instalo
+permitir	Lejo
+atu_feita	Urnapad u përditësua në versionin {0}.
+ver_mudou	Shiko çfarë ndryshoi
+historico	Historiku i versioneve
+atual	Aktual
+versao	Versioni {0}
+privacidade	Privatësia dhe njoftim
+priv_1	Urnapad nuk mbledh dhe nuk dërgon atë që shënon. Listat mbeten në pajisje; Android mund t'i përfshijë në kopjen rezervë të llogarisë sate të Google.
+priv_pais	Shteti sugjerohet sipas rrjetit celular ose rajonit të pajisjes, pa përdorur vendndodhjen. Mund ta ndryshosh.
+priv_rede	E vetmja kërkesë në internet i dërgohet GitHub, për të parë nëse ka version të ri. Mund ta çaktivizosh më sipër.
+priv_2	Ky është një aplikacion i pavarur, pa lidhje me autoritete zgjedhore, qeveri, parti ose kandidatë. Burimi zyrtar i çdo shteti shfaqet në listë.
+l_site	Faqja e Urnapad
+l_priv	Politika e privatësisë
+l_sugestao	Dërgo një sugjerim ose problem
+l_codigo	Kodi në GitHub
+tecnicos	Detaje teknike
+feito	Krijuar nga {0}

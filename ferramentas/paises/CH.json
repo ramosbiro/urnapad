@@ -1,0 +1,142 @@
+{
+ "c": "CH",
+ "idiomas": [
+  "de",
+  "fr",
+  "it"
+ ],
+ "tipos": [
+  {
+   "id": "federal",
+   "nome": {
+    "en": "Federal election",
+    "de": "Eidgenössische Wahlen",
+    "fr": "Élections fédérales",
+    "it": "Elezioni federali"
+   },
+   "turnos": 2,
+   "cargos": [
+    {
+     "id": "nationalrat",
+     "oficio": "camara",
+     "nome": {
+      "en": "National Council",
+      "de": "Nationalrat",
+      "fr": "Conseil national",
+      "it": "Consiglio nazionale"
+     },
+     "voto": "varios",
+     "max": 25
+    },
+    {
+     "id": "staenderat",
+     "oficio": "senado",
+     "nome": {
+      "en": "Council of States",
+      "de": "Ständerat",
+      "fr": "Conseil des États",
+      "it": "Consiglio degli Stati"
+     },
+     "voto": "varios",
+     "max": 2,
+     "segundo": true
+    }
+   ]
+  },
+  {
+   "id": "cantonal",
+   "nome": {
+    "en": "Cantonal election",
+    "de": "Kantonale Wahlen",
+    "fr": "Élections cantonales",
+    "it": "Elezioni cantonali"
+   },
+   "turnos": 2,
+   "cargos": [
+    {
+     "id": "parlamento_cantonal",
+     "oficio": "assembleia",
+     "nome": {
+      "en": "Cantonal parliament",
+      "de": "Kantonsrat / Grosser Rat",
+      "fr": "Grand Conseil",
+      "it": "Gran Consiglio"
+     },
+     "voto": "varios",
+     "max": 25
+    },
+    {
+     "id": "governo_cantonal",
+     "oficio": "governador",
+     "nome": {
+      "en": "Cantonal government",
+      "de": "Regierungsrat",
+      "fr": "Conseil d’État",
+      "it": "Consiglio di Stato"
+     },
+     "voto": "varios",
+     "max": 7,
+     "segundo": true
+    }
+   ]
+  },
+  {
+   "id": "votacao",
+   "nome": {
+    "en": "Popular vote",
+    "de": "Volksabstimmung",
+    "fr": "Votation populaire",
+    "it": "Votazione popolare"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "pergunta",
+     "oficio": "referendo",
+     "nome": {
+      "en": "Question put to the vote",
+      "de": "Abstimmungsfrage",
+      "fr": "Question soumise au vote",
+      "it": "Domanda in votazione"
+     },
+     "voto": "sim"
+    }
+   ]
+  }
+ ],
+ "varia": true,
+ "celular": "nao_definido",
+ "anotacao": "nao_definido",
+ "regra": "A cédula chega em casa umas três semanas antes e pode ser preenchida ali, para o voto pelo correio ou na urna; as páginas oficiais lidas não tratam de celular nem de anotação no local de votação.",
+ "fontes": [
+  {
+   "o": "autoridade eleitoral nacional: Chancelaria Federal, direitos políticos",
+   "url": "https://www.bk.admin.ch/de/politische-rechte"
+  },
+  {
+   "o": "Conselho Nacional: candidatos de várias listas, até 2 votos por pessoa; Conselho dos Estados em dois turnos",
+   "url": "https://www.ch.ch/en/elections2027/election-glossary/"
+  },
+  {
+   "o": "cadeiras por cantão: 1 a 36 no Conselho Nacional, 1 ou 2 no Conselho dos Estados",
+   "url": "https://www.ch.ch/en/elections2027/parliament/number-of-seats-in-parliament/"
+  },
+  {
+   "o": "votação popular: sim ou não e como preencher",
+   "url": "https://www.ch.ch/en/votes-and-elections/votes/how-to-complete-a-ballot-paper-correctly/"
+  },
+  {
+   "o": "correio, urna e cédula recebida em casa",
+   "url": "https://www.ch.ch/en/votes-and-elections/elections/where-and-when-to-vote/"
+  },
+  {
+   "o": "exemplo cantonal, Lucerna: parlamento proporcional e governo",
+   "url": "https://newsletter.lu.ch/files/SK/Mitteilungen%202023/03_Mar/20230309_Wahlanleitung_Kanton_2023.pdf"
+  },
+  {
+   "o": "exemplo cantonal, Argóvia",
+   "url": "https://www.ag.ch/media/kanton-aargau/portal/aktuell/wahlen-abstimmungen/wahlen/grossratswahlen/2024-10-20/wahlen-2024-wahlanleitung-gr-barrierefrei.pdf"
+  }
+ ],
+ "duvidas": "Celular e anotação no local de votação: nada encontrado. Os máximos são os do maior cantão (36 cadeiras em 2023; a redistribuição para 2027 não foi conferida cadeira a cadeira); na prática vale o número de cadeiras do cantão ou distrito. A pessoa também pode entregar a lista de um partido sem mudar nada. O Conselho dos Estados e os cargos cantonais seguem a lei de cada cantão; 7 para o governo cantonal e 36 para o parlamento cantonal são limites práticos, não conferidos cantão a cantão; alguns cantões chamam esses órgãos por outros nomes. Eleições municipais existem, mas variam por cantão e município e não foram conferidas. Votação com contraprojeto pode ter pergunta de desempate, não conferida. Romanche fora dos nomes."
+}

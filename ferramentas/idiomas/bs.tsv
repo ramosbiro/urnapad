@@ -1,0 +1,146 @@
+minhas	Moj izbor
+na_ordem	Redoslijedom glasanja
+pronto	Spremni za glasanje?
+pronto_sub	Odaberite vrstu izbora i zapišite svoj izbor redoslijedom kojim ćete glasati.
+criar	Nova lista
+criar_abrir	Kreiraj i otvori
+nome_lista	Naziv liste
+lista_n	Lista {0}
+pais	Država glasanja
+pais_buscar	Pretražite države
+conferido	Spremno za upotrebu
+idioma	Jezik
+idioma_aparelho	Kao na uređaju
+tipo	Vrsta izbora
+propria	Prilagođeno
+propria_sub	Vi kreirate glasanja
+turno	Krug
+turno_n	{0}. krug
+votos_ordem	Glasanja, po redoslijedu
+votos_n	Glasanja: {0}
+mudar_votos	Promijenite, uklonite ili dodajte glasanja
+add_voto	+ Dodaj glasanje
+voto_ph	Npr.: školski odbor
+voto_nome	Naziv glasanja {0}
+voto_n	Glasanje {0}
+tirar	Ukloni
+menos	Manje
+mais	Više
+como_marca	Kako glasate
+f_num	Unosim broj
+f_nome	Biram jednu opciju
+f_varios	Biram više opcija
+f_ordem	Redam po prioritetu
+f_lista	Stranka i preferencije
+f_sim	Da ili ne
+q_digitos	Cifre: {0}
+q_max	Najviše {0}
+ph_nome	Kandidat, stranka ili lista
+ph_lista	Stranka ili lista
+ph_pref	Preferencija {0}
+ph_escolha	Izbor {0}
+sim	Da
+nao	Ne
+subir	Pomjeri gore
+descer	Pomjeri dolje
+a_votar	{0}. po redu
+limpar	Očisti
+ajustar	Prilagodite glasanja i vrstu izbora
+ajustar_t	Prilagodite listu
+ajustar_sub	Promijenite glasanja i način glasanja. Ono što ste zapisali ostaje.
+salvar_ajustes	Sačuvaj promjene
+cancelar	Otkaži
+compartilhar	Podijeli
+salvar	Sačuvaj
+imprimir	Štampaj
+excluir	Izbriši
+fechar	Zatvori
+voltar	Nazad
+entendi	Razumijem
+menu	Otvori meni
+tema	Svijetli ili tamni način rada
+r_cel_nao	Telefon se ne smije koristiti u glasačkoj kabini.
+r_cel_sim	Telefon je dozvoljen u glasačkoj kabini, ali nemojte fotografisati svoj glas.
+r_nota_sim	Možete ponijeti bilješku na papiru.
+r_nota_nao	Bilješke nisu dozvoljene: koristite Urnapad samo za pripremu kod kuće.
+r_confira	Provjerite kod izborne komisije da li su dozvoljeni telefon ili bilješke.
+r_varia	Glasački listić se razlikuje od mjesta do mjesta. Prilagodite glasanja svom listiću.
+r_sem_ficha	Još nismo provjerili izbore u ovoj državi. Kreirajte glasanja na svoj način.
+r_fonte	Zvanični izvor
+confira	Uvijek provjerite prije nego što potvrdite svoj glas.
+pessoal	Lična bilješka, redoslijedom glasanja
+impresso	Odštampano: {0}
+falta_nome	Nedostaje naziv glasanja
+falta_nome_m	Upišite naziv svakog glasanja ili uklonite prazna.
+nenhum_voto	Dodajte barem jedno glasanje da kreirate listu.
+renomear	Preimenuj listu
+toque_renomear	Dodirnite za preimenovanje
+limpar_t	Očisti listu
+limpar_m	Izbrisati sve što je zapisano na ovoj listi? Glasanja ostaju.
+salva	Lista je sačuvana
+salva_m	"{0}" je sačuvana na ovom uređaju.
+listas	Sačuvane liste
+so_aqui	Sačuvane samo na ovom uređaju
+exportar	Izvezi kopiju
+importar	Uvezi kopiju
+nenhuma	Nema sačuvanih lista. Dodirnite dugme iznad da kreirate prvu.
+vazia	Još nije popunjena
+em_uso	U UPOTREBI
+abrir	Otvori
+editando	Uređuje se
+selecionar	Odaberi sve
+excluir_m	Izbrisati "{0}"? Ovo se ne može poništiti.
+excluir_n	Izbrisati odabrane liste ({0})? Ovo se ne može poništiti.
+comp_como	Podijeli kao
+comp_texto	Tekst
+comp_pdf	PDF fajl
+listas_n	Liste: {0}
+copiar	Kopiraj tekst
+copiado	Tekst je kopiran
+erro_pdf	Nije moguće kreirati PDF.
+erro	Nešto nije u redu
+nada_exportar	Nema lista za izvoz.
+erro_ler	Ovaj fajl nije kopija iz Urnapada.
+importar_m	Liste u fajlu: {0}. Liste na ovom uređaju: {1}. Šta želite uraditi?
+juntar	Spoji s trenutnim
+substituir	Zamijeni sve
+importado	Kopija je uvezena
+recuperadas	Liste su vraćene iz sigurnosne kopije.
+sobre	O aplikaciji
+frase	Vaš izbor za glasanje, sačuvan i pravim redoslijedom.
+o_que_faz	Šta radi Urnapad
+faz_1	Dolazi s izborima vaše države i prihvata one koje sami kreirate.
+faz_2	Štampa na A4 i dijeli kao PDF ili tekst, da ga ponesete na papiru.
+faz_3	Svaki izbor čuva odmah, samo na vašem uređaju.
+atualizacao	Ažuriranje
+atu_sozinho	Ažuriraj automatski
+atu_sozinho_m	Preuzima novu verziju i instalira je kada izađete iz aplikacije
+atu_procurar	Provjeri ažuriranja
+atu_procurando	Traženje nove verzije…
+atu_baixando	Preuzimanje verzije {0}: {1}%
+atu_instalando	Instaliranje verzije {0}. Aplikacija će se zatvoriti i moći ćete je ponovo otvoriti.
+atu_pronta	Verzija {0} je spremna. Instalirat će se kada izađete iz aplikacije.
+atu_permitir	Verzija {0} je preuzeta. Dozvolite Urnapadu da instalira ažuriranja.
+atu_em_dia	Imate najnoviju verziju.
+atu_sem_rede	Trenutno nema internetske veze. Aplikacija i dalje radi.
+atu_falhou	Instalacija nije završena. Pokušajte ponovo.
+atu_ligada	Urnapad sam provjerava ima li novih verzija.
+atu_desligada	Automatsko ažuriranje je isključeno.
+instalar	Instaliraj
+permitir	Dozvoli
+atu_feita	Urnapad je ažuriran na verziju {0}.
+ver_mudou	Pogledajte šta je promijenjeno
+historico	Historija verzija
+atual	Trenutna
+versao	Verzija {0}
+privacidade	Privatnost i napomena
+priv_1	Urnapad ne prikuplja niti šalje ono što zapišete. Liste ostaju na uređaju; Android ih može uključiti u sigurnosnu kopiju vašeg Google računa.
+priv_pais	Država se predlaže prema mobilnoj mreži ili regiji uređaja, bez korištenja lokacije. Možete je promijeniti.
+priv_rede	Jedini upit prema internetu ide na GitHub, da se provjeri ima li nove verzije. Možete ga isključiti iznad.
+priv_2	Ovo je nezavisna aplikacija, nije povezana s izbornim organima, vladama, strankama ili kandidatima. Zvanični izvor za svaku državu prikazan je na listi.
+l_site	Web stranica Urnapada
+l_priv	Politika privatnosti
+l_sugestao	Pošaljite prijedlog ili prijavite problem
+l_codigo	Kod na GitHubu
+tecnicos	Tehnički detalji
+feito	Autor: {0}

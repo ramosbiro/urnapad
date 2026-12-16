@@ -1,0 +1,70 @@
+{
+ "c": "DO",
+ "idiomas": [
+  "es"
+ ],
+ "tipos": [
+  {
+   "id": "geral",
+   "nome": {
+    "en": "Presidential and congressional election",
+    "es": "Presidenciales y congresuales"
+   },
+   "turnos": 2,
+   "cargos": [
+    {
+     "id": "pres",
+     "oficio": "presidente",
+     "nome": {
+      "en": "President and Vice President",
+      "es": "Presidente y Vicepresidente"
+     },
+     "voto": "nome",
+     "segundo": true
+    },
+    {
+     "id": "sen",
+     "oficio": "senado",
+     "nome": {
+      "en": "Senator",
+      "es": "Senador"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "dip",
+     "oficio": "camara",
+     "nome": {
+      "en": "Deputy",
+      "es": "Diputado"
+     },
+     "voto": "lista",
+     "max": 1
+    }
+   ]
+  }
+ ],
+ "varia": true,
+ "celular": "nao_definido",
+ "anotacao": "nao_definido",
+ "regra": "Não foi achado texto oficial vigente para o eleitor: em 2016 e 2019 a imprensa noticiou que a JCE proibia celular na votação, sem norma atual confirmada; sobre papel com anotações nada foi encontrado.",
+ "fontes": [
+  {
+   "o": "autoridade eleitoral nacional (JCE)",
+   "url": "https://jce.gob.do/"
+  },
+  {
+   "o": "três cédulas e como marcar: cédulas educativas da JCE (2024)",
+   "url": "https://elecciones2024.jce.gob.do/boletas-educativas"
+  },
+  {
+   "o": "voto preferencial de deputados, regidores e vocales: projeto da Lei 15-19 no Senado (art. 267)",
+   "url": "https://memoriahistorica.senadord.gob.do/bitstreams/1291ecd8-9b86-49fd-bbb9-67c8bd20f3ef/download"
+  },
+  {
+   "o": "duas cédulas municipais em 2024 (imprensa, citando a JCE)",
+   "url": "https://eldinero.com.do/?p=266866"
+  }
+ ],
+ "duvidas": "Deputado: conferido no cartaz da JCE de 2024 (uma foto = voto preferencial; mais de uma foto vale só para o partido). Eleição municipal: voto preferencial para regidor lido na imprensa e na lei anterior (15-19); a lei vigente, 20-23, não abriu. Nos distritos municipais as cédulas são de diretor e vocales, em lugar de prefeito e regidor. Segundo turno presidencial conferido só na lei anterior. Deputados nacionais por acumulação e Parlamento Centro-Americano saem dos votos dados nos outros níveis (não relido). No exterior há deputados próprios. Referendo não confirmado."
+}

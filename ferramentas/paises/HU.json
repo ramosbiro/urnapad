@@ -1,0 +1,152 @@
+{
+ "c": "HU",
+ "idiomas": [
+  "hu"
+ ],
+ "tipos": [
+  {
+   "id": "parlamento",
+   "nome": {
+    "en": "Parliamentary election",
+    "hu": "Országgyűlési választás"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "distrito_unico",
+     "oficio": "camara",
+     "nome": {
+      "en": "Constituency candidate",
+      "hu": "Egyéni választókerületi jelölt"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "lista_nacional",
+     "oficio": "camara",
+     "nome": {
+      "en": "National list",
+      "hu": "Országos lista"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "local",
+   "nome": {
+    "en": "Local election",
+    "hu": "Helyi önkormányzati választás"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "vereador",
+     "oficio": "vereador",
+     "nome": {
+      "en": "Local councillor",
+      "hu": "Önkormányzati képviselő"
+     },
+     "voto": "varios",
+     "max": 8
+    },
+    {
+     "id": "prefeito",
+     "oficio": "prefeito",
+     "nome": {
+      "en": "Mayor",
+      "hu": "Polgármester"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "assembleia",
+     "oficio": "assembleia",
+     "nome": {
+      "en": "County or Budapest assembly",
+      "hu": "Megyei vagy fővárosi közgyűlés"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "prefeito_budapeste",
+     "oficio": "prefeito",
+     "nome": {
+      "en": "Mayor of Budapest",
+      "hu": "Főpolgármester"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "europeia",
+   "nome": {
+    "en": "European Parliament election",
+    "hu": "Európai parlamenti választás"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "eurodeputado",
+     "oficio": "parlamento_europeu",
+     "nome": {
+      "en": "European Parliament",
+      "hu": "Európai Parlament"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "referendo",
+   "nome": {
+    "en": "Referendum",
+    "hu": "Népszavazás"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "pergunta",
+     "oficio": "referendo",
+     "nome": {
+      "en": "Referendum question",
+      "hu": "Népszavazási kérdés"
+     },
+     "voto": "sim"
+    }
+   ]
+  }
+ ],
+ "varia": true,
+ "celular": "nao_definido",
+ "anotacao": "nao_definido",
+ "regra": "Só o eleitor que vota pode ficar na cabine enquanto preenche a cédula, marcada com duas linhas cruzadas no círculo (Lei XXXVI de 2013, art. 180 e 186); a lei não cita celular nem papel de anotação do eleitor.",
+ "fontes": [
+  {
+   "o": "autoridade eleitoral nacional: Nemzeti Választási Iroda",
+   "url": "https://www.valasztas.hu/"
+  },
+  {
+   "o": "parlamento, um voto no distrito e um em lista: Lei CCIII de 2011",
+   "url": "https://net.jogtar.hu/jogszabaly?docid=a1100203.tv"
+  },
+  {
+   "o": "cabine, marcação e cédulas separadas: Lei XXXVI de 2013",
+   "url": "https://net.jogtar.hu/jogszabaly?docid=a1300036.tv"
+  },
+  {
+   "o": "conselho, prefeito, condado e Budapeste: Lei L de 2010",
+   "url": "https://net.jogtar.hu/jogszabaly?docid=a1000050.tv"
+  },
+  {
+   "o": "Parlamento Europeu, uma lista: Lei CXIII de 2003",
+   "url": "https://net.jogtar.hu/jogszabaly?docid=a0300113.tv"
+  },
+  {
+   "o": "referendo, respostas igen e nem: Lei CCXXXVIII de 2013",
+   "url": "https://net.jogtar.hu/jogszabaly?docid=a1300238.tv"
+  }
+ ],
+ "duvidas": "Celular e anotação: nada na lei. As leis foram lidas no portal Jogtár, que reproduz o texto oficial consolidado. Conselho municipal: até 8 nomes (tantos quantas as cadeiras) em lugares de até 10 mil habitantes; nos maiores e nos distritos de Budapeste marca-se 1 candidato. Em Budapeste há também o prefeito do distrito. Quem está inscrito como eleitor de minoria pode votar na lista da minoria no lugar da lista de partido, e há eleição própria de conselhos de minorias, não incluída. A ordem das cédulas não é oficial."
+}

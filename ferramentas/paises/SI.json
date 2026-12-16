@@ -1,0 +1,147 @@
+{
+ "c": "SI",
+ "idiomas": [
+  "sl"
+ ],
+ "tipos": [
+  {
+   "id": "parlamento",
+   "nome": {
+    "en": "National Assembly election",
+    "sl": "Volitve v državni zbor"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "deputado",
+     "oficio": "camara",
+     "nome": {
+      "en": "Member of the National Assembly",
+      "sl": "Poslanec državnega zbora"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "presidente",
+   "nome": {
+    "en": "Presidential election",
+    "sl": "Volitve predsednika republike"
+   },
+   "turnos": 2,
+   "cargos": [
+    {
+     "id": "presidente",
+     "oficio": "presidente",
+     "nome": {
+      "en": "President of the Republic",
+      "sl": "Predsednik republike"
+     },
+     "voto": "nome",
+     "segundo": true
+    }
+   ]
+  },
+  {
+   "id": "local",
+   "nome": {
+    "en": "Local election",
+    "sl": "Lokalne volitve"
+   },
+   "turnos": 2,
+   "cargos": [
+    {
+     "id": "prefeito",
+     "oficio": "prefeito",
+     "nome": {
+      "en": "Mayor",
+      "sl": "Župan"
+     },
+     "voto": "nome",
+     "segundo": true
+    },
+    {
+     "id": "conselho",
+     "oficio": "vereador",
+     "nome": {
+      "en": "Municipal council",
+      "sl": "Občinski svet"
+     },
+     "voto": "lista",
+     "max": 1
+    }
+   ]
+  },
+  {
+   "id": "europeia",
+   "nome": {
+    "en": "European Parliament election",
+    "sl": "Volitve v Evropski parlament"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "eurodeputado",
+     "oficio": "parlamento_europeu",
+     "nome": {
+      "en": "Member of the European Parliament",
+      "sl": "Poslanec v Evropskem parlamentu"
+     },
+     "voto": "lista",
+     "max": 1
+    }
+   ]
+  },
+  {
+   "id": "referendo",
+   "nome": {
+    "en": "Referendum",
+    "sl": "Referendum"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "pergunta",
+     "oficio": "referendo",
+     "nome": {
+      "en": "Referendum question",
+      "sl": "Referendumsko vprašanje"
+     },
+     "voto": "sim"
+    }
+   ]
+  }
+ ],
+ "varia": true,
+ "celular": "nao_definido",
+ "anotacao": "nao_definido",
+ "regra": "A comissão eleitoral diz que o eleitor pode fotografar a própria cédula, mas não considera adequado publicar a foto, e o sigilo dos outros deve ser respeitado; não há menção a papel de anotação.",
+ "fontes": [
+  {
+   "o": "autoridade eleitoral nacional: Državna volilna komisija",
+   "url": "https://www.dvk-rs.si/"
+  },
+  {
+   "o": "foto da própria cédula e marcação para parlamento e presidente",
+   "url": "https://www.dvk-rs.si/pogosta-vprasanja/"
+  },
+  {
+   "o": "eleições locais: sistemas e tamanho dos conselhos",
+   "url": "https://www.gov.si/teme/lokalne-volitve/"
+  },
+  {
+   "o": "eleições locais de 2026: segundo turno de prefeito e voto preferencial",
+   "url": "https://www.gov.si/novice/2026-11-13-pred-nedeljskimi-lokalnimi-volitvami/"
+  },
+  {
+   "o": "Parlamento Europeu, 1 voto preferencial, e referendo ZA/PROTI",
+   "url": "https://www.dvk-rs.si/fileadmin/user_upload/Novinarska_konferenca_3.6.2024_VEP_in_REF_junij_2024_gradivo_za_novinarje.doc"
+  },
+  {
+   "o": "eleição presidencial de 2022, com segundo turno",
+   "url": "https://www.dvk-rs.si/volitve-in-referendumi/predsednik-republike/volitve-predsednika-rs/volitve-predsednika-rs-leto-2022/"
+  }
+ ],
+ "duvidas": "O celular aparece como permitido porque a comissão aceita a foto da própria cédula; consultar anotação no celular não é citado. Anotação em papel: nada encontrado. Conselho municipal: com 12 ou mais membros marca-se uma lista e, se quiser, 1 candidato; com 7 a 11 membros a eleição é majoritária, por nomes (máximo não conferido na lei). Conselhos de bairro ou aldeia existem em parte dos municípios, mas a forma de voto não foi conferida e ficaram fora. Minorias italiana, húngara e roma têm cédula própria. O Conselho Nacional não é eleito por voto direto geral."
+}

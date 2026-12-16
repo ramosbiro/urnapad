@@ -1,0 +1,180 @@
+{
+ "c": "EC",
+ "idiomas": [
+  "es"
+ ],
+ "tipos": [
+  {
+   "id": "geral",
+   "nome": {
+    "en": "General election",
+    "es": "Elecciones generales"
+   },
+   "turnos": 2,
+   "cargos": [
+    {
+     "id": "pres",
+     "oficio": "presidente",
+     "nome": {
+      "en": "President and Vice President",
+      "es": "Presidente y Vicepresidente"
+     },
+     "voto": "nome",
+     "segundo": true
+    },
+    {
+     "id": "asn",
+     "oficio": "camara",
+     "nome": {
+      "en": "National Assembly members (national)",
+      "es": "Asambleístas nacionales"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "asp",
+     "oficio": "camara",
+     "nome": {
+      "en": "National Assembly members (provincial)",
+      "es": "Asambleístas provinciales"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "pa",
+     "oficio": "outro",
+     "nome": {
+      "en": "Andean Parliament",
+      "es": "Parlamento Andino"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "seccional",
+   "nome": {
+    "en": "Local elections and CPCCS",
+    "es": "Elecciones seccionales y CPCCS"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "pref",
+     "oficio": "governador",
+     "nome": {
+      "en": "Prefect and Vice Prefect",
+      "es": "Prefecto y Viceprefecto"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "alc",
+     "oficio": "prefeito",
+     "nome": {
+      "en": "Mayor",
+      "es": "Alcalde"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "con",
+     "oficio": "vereador",
+     "nome": {
+      "en": "Municipal Councillor",
+      "es": "Concejales"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "jp",
+     "oficio": "distrito",
+     "nome": {
+      "en": "Rural parish board members",
+      "es": "Vocales de juntas parroquiales"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "cpm",
+     "oficio": "outro",
+     "nome": {
+      "en": "CPCCS councillors (women)",
+      "es": "CPCCS: consejeras mujeres"
+     },
+     "voto": "varios",
+     "max": 3
+    },
+    {
+     "id": "cph",
+     "oficio": "outro",
+     "nome": {
+      "en": "CPCCS councillors (men)",
+      "es": "CPCCS: consejeros hombres"
+     },
+     "voto": "varios",
+     "max": 3
+    },
+    {
+     "id": "cpp",
+     "oficio": "outro",
+     "nome": {
+      "en": "CPCCS councillor (peoples and abroad)",
+      "es": "CPCCS: pueblos y nacionalidades"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "referendo",
+   "nome": {
+    "en": "Referendum and popular consultation",
+    "es": "Referéndum y consulta popular"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "ref",
+     "oficio": "referendo",
+     "nome": {
+      "en": "Referendum question",
+      "es": "Pregunta de la consulta"
+     },
+     "voto": "sim"
+    }
+   ]
+  }
+ ],
+ "varia": true,
+ "celular": "proibido",
+ "anotacao": "nao_definido",
+ "regra": "O CNE proíbe ao eleitor usar celular e outros aparelhos eletrônicos durante o ato de votar (Resolução PLE-CNE-2-13-3-2025); pode entrar no local com o celular, mas ele fica guardado até receber o certificado de votação.",
+ "fontes": [
+  {
+   "o": "autoridade eleitoral nacional (CNE)",
+   "url": "https://www.cne.gob.ec/"
+  },
+  {
+   "o": "cargos e forma de voto: Código de la Democracia (arts. 89, 90, 119, 120, 160, 161)",
+   "url": "https://votoenelexterior.cne.gob.ec/wp-content/uploads/2026/01/CODIGO-DE-LA-DEMOCRACIA.pdf"
+  },
+  {
+   "o": "celular: aviso do CNE",
+   "url": "https://www.cne.gob.ec/el-cne-resolvio-prohibir-el-uso-del-dispositivo-movil-durante-el-acto-de-sufragio/"
+  },
+  {
+   "o": "celular: protocolo do CNE (2025)",
+   "url": "https://www.cne.gob.ec/wp-content/uploads/2025/11/CNC-DG-OE-SU-02-PROTOCOLO-DISPOSITIVOS-ELECTRONICOS-SV-NC.pdf"
+  },
+  {
+   "o": "cédula sim/não: instrutivo do CNE (2025)",
+   "url": "https://www.cne.gob.ec/wp-content/uploads/2025/10/INSTRUCTIVO-PARA-MJRV-2025.pdf"
+  },
+  {
+   "o": "cédulas locais e do CPCCS de 29/11/2026 (imprensa, com modelos do CNE)",
+   "url": "https://www.primicias.ec/politica/elecciones/seccionales-adelantadas-2027/guia-votar-ocho-papeletas-29noviembre2026-138214/"
+  }
+ ],
+ "duvidas": "As páginas e PDFs de www.cne.gob.ec recusaram a leitura direta: a regra do celular e a cédula sim/não foram lidas nos trechos mostrados pela busca; o Código foi lido inteiro. O limite de 3 marcas no CPCCS veio da imprensa. Papel com anotações: nenhuma regra oficial encontrada. Voto em lista fechada: marca-se só a lista. Vereador urbano ou rural: cada eleitor recebe só uma das cédulas; juntas paroquiais só em área rural; em Quito há alcalde e concejales distritais. No exterior as cédulas são outras. A ordem dos cargos é a das guias, não uma ordem oficial de entrega. Quíchua e shuar são oficiais na relação intercultural; termos não procurados. Revogação de mandato não foi incluída."
+}

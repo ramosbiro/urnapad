@@ -1,0 +1,158 @@
+{
+ "c": "SK",
+ "idiomas": [
+  "sk"
+ ],
+ "tipos": [
+  {
+   "id": "parlamento",
+   "nome": {
+    "en": "National Council election",
+    "sk": "Voľby do Národnej rady"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "deputado",
+     "oficio": "camara",
+     "nome": {
+      "en": "Member of the National Council",
+      "sk": "Poslanec Národnej rady"
+     },
+     "voto": "lista",
+     "max": 4
+    }
+   ]
+  },
+  {
+   "id": "presidente",
+   "nome": {
+    "en": "Presidential election",
+    "sk": "Voľby prezidenta"
+   },
+   "turnos": 2,
+   "cargos": [
+    {
+     "id": "presidente",
+     "oficio": "presidente",
+     "nome": {
+      "en": "President of the Slovak Republic",
+      "sk": "Prezident Slovenskej republiky"
+     },
+     "voto": "nome",
+     "segundo": true
+    }
+   ]
+  },
+  {
+   "id": "local",
+   "nome": {
+    "en": "Municipal and regional election",
+    "sk": "Voľby do orgánov územnej samosprávy"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "conselho",
+     "oficio": "vereador",
+     "nome": {
+      "en": "Municipal council",
+      "sk": "Obecné zastupiteľstvo"
+     },
+     "voto": "varios",
+     "max": 12
+    },
+    {
+     "id": "prefeito",
+     "oficio": "prefeito",
+     "nome": {
+      "en": "Mayor",
+      "sk": "Starosta obce / primátor"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "assembleia_regional",
+     "oficio": "assembleia",
+     "nome": {
+      "en": "Regional assembly",
+      "sk": "Zastupiteľstvo samosprávneho kraja"
+     },
+     "voto": "varios",
+     "max": 12
+    },
+    {
+     "id": "governador",
+     "oficio": "governador",
+     "nome": {
+      "en": "Chair of the region",
+      "sk": "Predseda samosprávneho kraja"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "europeia",
+   "nome": {
+    "en": "European Parliament election",
+    "sk": "Voľby do Európskeho parlamentu"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "eurodeputado",
+     "oficio": "parlamento_europeu",
+     "nome": {
+      "en": "Member of the European Parliament",
+      "sk": "Poslanec Európskeho parlamentu"
+     },
+     "voto": "lista",
+     "max": 2
+    }
+   ]
+  },
+  {
+   "id": "referendo",
+   "nome": {
+    "en": "Referendum",
+    "sk": "Referendum"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "pergunta",
+     "oficio": "referendo",
+     "nome": {
+      "en": "Referendum question",
+      "sk": "Otázka v referende"
+     },
+     "voto": "sim"
+    }
+   ]
+  }
+ ],
+ "varia": true,
+ "celular": "nao_definido",
+ "anotacao": "nao_definido",
+ "regra": "O eleitor prepara a cédula sozinho no espaço reservado e circula números impressos (Lei 180/2014); a lei não menciona celular, fotografia nem anotação pessoal nesse espaço.",
+ "fontes": [
+  {
+   "o": "autoridade eleitoral nacional: Ministério do Interior e Comissão Estatal, eleições",
+   "url": "https://www.minv.sk/?volby-a-referendum"
+  },
+  {
+   "o": "todas as eleições, versão em vigor em 2026: Lei 180/2014",
+   "url": "https://static.slov-lex.sk/static/SK/ZZ/2014/180/20260601.print.html"
+  },
+  {
+   "o": "versão da mesma lei a partir de 01/01/2027",
+   "url": "https://static.slov-lex.sk/static/SK/ZZ/2014/180/20270101.print.html"
+  },
+  {
+   "o": "eleições municipais e regionais juntas em 24/10/2026",
+   "url": "https://www.minv.sk/?volby-samosprava26"
+  }
+ ],
+ "duvidas": "Celular e anotação: nada na lei. Na Câmara e na europeia a pessoa escolhe a folha de um partido e pode circular até 4 (ou 2) números de candidatos; a partir de 01/01/2027 a lei muda, mas o limite de 4 continua. Conselho municipal: tantos nomes quantas as cadeiras do distrito, no máximo 12; na região vale o número de cadeiras do distrito, e 12 é só um limite prático. Bratislava e Košice têm também conselho e prefeito de bairro, não conferidos. A ordem das cédulas não é oficial."
+}

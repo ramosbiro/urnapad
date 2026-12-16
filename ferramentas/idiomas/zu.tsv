@@ -1,0 +1,146 @@
+minhas	Engikukhethile
+na_ordem	Ngokulandelana kokuvota
+pronto	Usulungele ukuvota?
+pronto_sub	Khetha uhlobo lokhetho bese ubhala okukhethayo ngokulandelana ozovota ngakho.
+criar	Uhlu olusha
+criar_abrir	Dala uphinde uvule
+nome_lista	Igama lohlu
+lista_n	Uhlu {0}
+pais	Izwe ovotela kulo
+pais_buscar	Sesha izwe
+conferido	Ilungele ukusetshenziswa
+idioma	Ulimi
+idioma_aparelho	Njengakudivayisi
+tipo	Uhlobo lokhetho
+propria	Okwenziwe ngendlela oyifisayo
+propria_sub	Amavoti uwadala wena
+turno	Umzuliswano
+turno_n	Umzuliswano {0}
+votos_ordem	Amavoti, ngokulandelana kokuvota
+votos_n	Amavoti: {0}
+mudar_votos	Shintsha, susa noma engeza amavoti
+add_voto	+ Engeza ivoti
+voto_ph	Isb.: ibhodi yesikole
+voto_nome	Igama levoti {0}
+voto_n	Ivoti {0}
+tirar	Khipha
+menos	Nciphisa
+mais	Khuphula
+como_marca	Indlela ovota ngayo
+f_num	Ngifaka inombolo
+f_nome	Ngikhetha okukodwa
+f_varios	Ngikhetha okuningi
+f_ordem	Ngihlela ngokuncamelayo
+f_lista	Iqembu nokuncamelayo
+f_sim	Yebo noma cha
+q_digitos	Amadijithi: {0}
+q_max	Kufika ku-{0}
+ph_nome	Ikhandidethi, iqembu noma uhlu
+ph_lista	Iqembu noma uhlu
+ph_pref	Okuncamelayo {0}
+ph_escolha	Okukhethiwe {0}
+sim	Yebo
+nao	Cha
+subir	Yisa phezulu
+descer	Yisa phansi
+a_votar	Ivoti {0}
+limpar	Sula
+ajustar	Lungisa amavoti nohlobo lokhetho
+ajustar_t	Lungisa uhlu
+ajustar_sub	Shintsha amavoti nendlela ovota ngayo. Okubhalile kuyasala.
+salvar_ajustes	Londoloza izinguquko
+cancelar	Khansela
+compartilhar	Yabelana
+salvar	Londoloza
+imprimir	Phrinta
+excluir	Susa
+fechar	Vala
+voltar	Emuva
+entendi	Ngiyezwa
+menu	Vula imenyu
+tema	Imodi ekhanyayo noma emnyama
+r_cel_nao	Ifoni ayivunyelwe ukusetshenziswa egunjini lokuvotela.
+r_cel_sim	Ifoni ivunyelwe egunjini lokuvotela, kodwa ungasithathi isithombe sevoti lakho.
+r_nota_sim	Ungaphatha amanothi akho asephepheni.
+r_nota_nao	Amanothi awavunyelwe: sebenzisa i-Urnapad ukuze uzilungiselele ekhaya kuphela.
+r_confira	Buza kwabasemagunyeni bezokhetho ukuthi ifoni noma amanothi avunyelwe yini.
+r_varia	Iphepha lokuvota liyahluka ngendawo. Lungisa amavoti afane nephepha lakho.
+r_sem_ficha	Asikaluhloli ukhetho lwaleli zwe. Dala amavoti ngendlela yakho.
+r_fonte	Umthombo osemthethweni
+confira	Hlola njalo ngaphambi kokuqinisekisa ivoti lakho.
+pessoal	Inothi lomuntu siqu, ngokulandelana kokuvota
+impresso	Kuphrintwe ngo-{0}
+falta_nome	Kukhona ivoti elingenagama
+falta_nome_m	Bhala igama levoti ngalinye noma ukhiphe angenalutho.
+nenhum_voto	Engeza okungenani ivoti elilodwa ukuze udale uhlu.
+renomear	Qamba uhlu kabusha
+toque_renomear	Thepha ukuze uqambe kabusha
+limpar_t	Sula uhlu
+limpar_m	Sula konke okubhalwe kulolu hlu? Amavoti ayasala.
+salva	Uhlu lulondoloziwe
+salva_m	"{0}" kulondolozwe kule divayisi.
+listas	Izinhlu ezilondoloziwe
+so_aqui	Zigcinwe kule divayisi kuphela
+exportar	Thekelisa ikhophi
+importar	Ngenisa ikhophi
+nenhuma	Azikho izinhlu ezilondoloziwe. Thepha inkinobho engenhla ukuze udale olokuqala.
+vazia	Akukagcwaliswa
+em_uso	LUVULIWE
+abrir	Vula
+editando	Kuyahlelwa
+selecionar	Khetha zonke
+excluir_m	Susa "{0}"? Lokhu ngeke kuhlehliswe.
+excluir_n	Susa izinhlu ezikhethiwe ({0})? Lokhu ngeke kuhlehliswe.
+comp_como	Indlela yokwabelana
+comp_texto	Umbhalo
+comp_pdf	Ifayela le-PDF
+listas_n	Izinhlu: {0}
+copiar	Kopisha umbhalo
+copiado	Umbhalo ukopishiwe
+erro_pdf	Ayikwazanga ukudala i-PDF.
+erro	Kukhona okungahambanga kahle
+nada_exportar	Azikho izinhlu ongazithekelisa.
+erro_ler	Leli fayela akuyona ikhophi ye-Urnapad.
+importar_m	Izinhlu ezisefayeleni: {0}. Izinhlu ezikule divayisi: {1}. Ufuna ukwenzani?
+juntar	Hlanganisa nezikhona
+substituir	Shintsha konke
+importado	Ikhophi ingenisiwe
+recuperadas	Izinhlu zibuyiswe kusuka kukhophi yasenqolobaneni.
+sobre	Mayelana
+frase	Okukhethayo kokuvota, kulondoloziwe futhi kulandelana kahle.
+o_que_faz	Okwenziwa yi-Urnapad
+faz_1	Iza nokhetho lwezwe lakho futhi yamukela nolwakhiwe nguwe.
+faz_2	Iphrinta ku-A4 futhi yabelana nge-PDF noma ngombhalo, ukuze ukuphathe kusephepheni.
+faz_3	Ilondoloza konke okukhethayo ngaso leso sikhathi, kudivayisi yakho kuphela.
+atualizacao	Isibuyekezo
+atu_sozinho	Buyekeza ngokuzenzakalela
+atu_sozinho_m	Idawuniloda inguqulo entsha bese iyifaka lapho uphuma kuhlelo lokusebenza
+atu_procurar	Hlola izibuyekezo
+atu_procurando	Isesha inguqulo entsha…
+atu_baixando	Idawuniloda inguqulo {0}: {1}%
+atu_instalando	Ifaka inguqulo {0}. Uhlelo lokusebenza luzovaleka futhi ungaluvula futhi.
+atu_pronta	Inguqulo {0} isilungile. Izofakwa lapho uphuma kuhlelo lokusebenza.
+atu_permitir	Inguqulo {0} idawunilodiwe. Vumela i-Urnapad ifake izibuyekezo.
+atu_em_dia	Unenguqulo yakamuva.
+atu_sem_rede	Alukho uxhumano lwe-inthanethi okwamanje. Uhlelo lokusebenza luyaqhubeka nokusebenza.
+atu_falhou	Ukufaka akuqediwe. Zama futhi.
+atu_ligada	I-Urnapad izihlolela yona uma kukhona inguqulo entsha.
+atu_desligada	Ukubuyekeza okuzenzakalelayo kuvaliwe.
+instalar	Faka
+permitir	Vumela
+atu_feita	I-Urnapad ibuyekezelwe ku-{0}.
+ver_mudou	Bona okushintshile
+historico	Umlando wezinguqulo
+atual	Yamanje
+versao	Inguqulo {0}
+privacidade	Ubumfihlo nesaziso
+priv_1	I-Urnapad ayiqoqi futhi ayithumeli okubhalayo. Izinhlu zihlala kudivayisi; i-Android ingazifaka kukhophi yasenqolobaneni ye-akhawunti yakho ye-Google.
+priv_pais	Izwe liphakanyiswa ngokwenethiwekhi yeselula noma isifunda sedivayisi, ngaphandle kokusebenzisa indawo okuyo. Ungalishintsha.
+priv_rede	Isicelo esisodwa kuphela se-inthanethi siya ku-GitHub, ukuze kuhlolwe uma kukhona inguqulo entsha. Ungasivala ngenhla.
+priv_2	Lolu wuhlelo lokusebenza oluzimele, olungaxhumene nabasemagunyeni bezokhetho, ohulumeni, amaqembu noma amakhandidethi. Umthombo osemthethweni wezwe ngalinye uboniswa ohlwini.
+l_site	Iwebhusayithi ye-Urnapad
+l_priv	Inqubomgomo yobumfihlo
+l_sugestao	Thumela isiphakamiso noma inkinga
+l_codigo	Ikhodi ku-GitHub
+tecnicos	Imininingwane yobuchwepheshe
+feito	Yenziwe ngu-{0}

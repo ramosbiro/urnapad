@@ -1,0 +1,186 @@
+{
+ "c": "AT",
+ "idiomas": [
+  "de"
+ ],
+ "tipos": [
+  {
+   "id": "nationalrat",
+   "nome": {
+    "en": "National Council election",
+    "de": "Nationalratswahl"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "nationalrat",
+     "oficio": "camara",
+     "nome": {
+      "en": "National Council",
+      "de": "Nationalrat"
+     },
+     "voto": "lista",
+     "max": 3
+    }
+   ]
+  },
+  {
+   "id": "bundespraesident",
+   "nome": {
+    "en": "Presidential election",
+    "de": "Bundespräsidentenwahl"
+   },
+   "turnos": 2,
+   "cargos": [
+    {
+     "id": "presidente",
+     "oficio": "presidente",
+     "nome": {
+      "en": "Federal President",
+      "de": "Bundespräsident"
+     },
+     "voto": "nome",
+     "segundo": true
+    }
+   ]
+  },
+  {
+   "id": "landtag",
+   "nome": {
+    "en": "Provincial parliament election",
+    "de": "Landtagswahl"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "landtag",
+     "oficio": "assembleia",
+     "nome": {
+      "en": "Provincial parliament",
+      "de": "Landtag"
+     },
+     "voto": "lista",
+     "max": 3
+    }
+   ]
+  },
+  {
+   "id": "gemeinde",
+   "nome": {
+    "en": "Municipal election",
+    "de": "Gemeinderats- und Bürgermeisterwahl"
+   },
+   "turnos": 2,
+   "cargos": [
+    {
+     "id": "gemeinderat",
+     "oficio": "vereador",
+     "nome": {
+      "en": "Municipal council",
+      "de": "Gemeinderat"
+     },
+     "voto": "lista",
+     "max": 3
+    },
+    {
+     "id": "buergermeister",
+     "oficio": "prefeito",
+     "nome": {
+      "en": "Mayor",
+      "de": "Bürgermeister"
+     },
+     "voto": "nome",
+     "segundo": true
+    },
+    {
+     "id": "bezirksvertretung",
+     "oficio": "distrito",
+     "nome": {
+      "en": "District council (Vienna)",
+      "de": "Bezirksvertretung (Wien)"
+     },
+     "voto": "lista",
+     "max": 1
+    }
+   ]
+  },
+  {
+   "id": "europa",
+   "nome": {
+    "en": "European Parliament election",
+    "de": "Europawahl"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "eurodeputado",
+     "oficio": "parlamento_europeu",
+     "nome": {
+      "en": "European Parliament",
+      "de": "Europäisches Parlament"
+     },
+     "voto": "lista",
+     "max": 1
+    }
+   ]
+  },
+  {
+   "id": "referendo",
+   "nome": {
+    "en": "Referendum",
+    "de": "Volksabstimmung"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "pergunta",
+     "oficio": "referendo",
+     "nome": {
+      "en": "Referendum question",
+      "de": "Abstimmungsfrage"
+     },
+     "voto": "sim"
+    }
+   ]
+  }
+ ],
+ "varia": true,
+ "celular": "nao_definido",
+ "anotacao": "nao_definido",
+ "regra": "O voto é preenchido sozinho na cabine (Wahlzelle) e posto no envelope oficial; as páginas oficiais lidas não dizem nada sobre celular nem sobre papel de anotação.",
+ "fontes": [
+  {
+   "o": "autoridade eleitoral nacional: Ministério do Interior, eleições",
+   "url": "https://www.bmi.gv.at/412/start.html"
+  },
+  {
+   "o": "Conselho Nacional: lista e até 3 votos de preferência (federal, estadual e regional)",
+   "url": "https://www.bmi.gv.at/412/nationalratswahlen/start.html"
+  },
+  {
+   "o": "presidente em dois turnos e tipos de eleição que existem",
+   "url": "https://www.bmi.gv.at/412_english/start.html"
+  },
+  {
+   "o": "Parlamento Europeu: partido e 1 preferência por nome ou número",
+   "url": "https://www.bmi.gv.at/412/europawahlen/start.html"
+  },
+  {
+   "o": "municipal e prefeito com segundo turno",
+   "url": "https://www.oesterreich.gv.at/en/themen/transparenz_und_partizipation_in_der_demokratie/demokratie-und-wahlen/wahlen/5/Seite.320621"
+  },
+  {
+   "o": "Viena: 3 preferências no Gemeinderat e 1 na Bezirksvertretung",
+   "url": "https://www.oesterreich.gv.at/de/themen/transparenz_und_partizipation_in_der_demokratie/demokratie-und-wahlen/wahlen/4/Wien-Wahl-2025/Vorzugsstimmenvergabe-Wien-Wahl-2025"
+  },
+  {
+   "o": "referendo, cédula ja/nein: Volksabstimmungsgesetz 1972, § 9",
+   "url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000530"
+  },
+  {
+   "o": "como se vota na seção",
+   "url": "https://www.oesterreich.gv.at/de/themen/transparenz_und_partizipation_in_der_demokratie/demokratie-und-wahlen/wahlen/4/Nationalratswahl-2024/Waehlen-im-Wahllokal-Nationalratswahl-2024"
+  }
+ ],
+ "duvidas": "Celular e anotação: só a imprensa fala de foto na cabine; nada em texto oficial. O portal de leis (RIS) não abriu direto: a cédula ja/nein foi lida no trecho que o buscador mostra da lei. Estadual e municipal seguem a lei de cada estado: o número de preferências (3 é o de Viena) varia e não foi conferido estado a estado. O prefeito só é eleito direto onde a lei do estado prevê; em Viena o Gemeinderat é também o Landtag, então há um voto só. A ordem dos cargos municipais não é oficial. Também existe consulta popular (Volksbefragung), não incluída."
+}
