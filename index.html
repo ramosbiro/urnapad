@@ -189,7 +189,7 @@
       display: flex;
       flex-direction: column;
       gap: 14px;
-      text-align: left;
+      text-align: start;
     }
 
     [data-theme="light"] .create-card-box {
@@ -315,9 +315,9 @@
 
     button.turno-pill { font-family: inherit; min-width: 0; }
     .tipos { flex-direction: column; }
-    .tipos .turno-pill { flex-direction: row; justify-content: space-between; align-items: center; gap: 10px; min-height: 46px; padding: 9px 13px; text-align: left; }
+    .tipos .turno-pill { flex-direction: row; justify-content: space-between; align-items: center; gap: 10px; min-height: 46px; padding: 9px 13px; text-align: start; }
     .tipos .turno-title { font-size: 0.9rem; }
-    .tipos .turno-sub { font-size: 0.74rem; text-align: right; }
+    .tipos .turno-sub { font-size: 0.74rem; text-align: end; }
     .cargos-editor { display: flex; flex-direction: column; gap: 8px; }
     .cargo-linha { display: grid; grid-template-columns: 22px minmax(0, 1fr) 44px; align-items: center; gap: 6px; padding-bottom: 8px; border-bottom: 1px solid var(--card-border); }
     .cargo-linha .cargo-digitos { grid-column: 2; justify-self: start; }
@@ -381,14 +381,13 @@
 
 
     /* Botão limpar do card: aparece quando o card está em edição */
-    .boxes { position: relative; }
+    .card { position: relative; }
     .btn-limpar-card {
       position: absolute;
-      right: 0;
-      top: 50%;
-      transform: translateY(-50%);
-      width: 30px;
-      height: 30px;
+      inset-inline-end: 8px;
+      bottom: 14px;
+      width: 34px;
+      height: 34px;
       border-radius: 8px;
       border: 1px solid var(--card-border);
       background: var(--btn-sec-bg);
@@ -594,7 +593,7 @@
       gap: 10px;
       padding-top: 14px;
       padding-bottom: 10px;
-      padding-right: 4px;
+      padding-inline-end: 4px;
     }
 
     .saved-card {
@@ -629,7 +628,7 @@
     .badge-in-use {
       position: absolute;
       top: -10px;
-      left: 12px;
+      inset-inline-start: 12px;
       background: var(--btn-share);
       color: #ffffff;
       font-size: 0.6rem;
@@ -671,7 +670,7 @@
       font-size: 0.68rem;
       color: var(--text-muted);
       margin-top: -3px;
-      margin-left: 28px;
+      margin-inline-start: 28px;
     }
 
     .saved-grid {
@@ -792,14 +791,14 @@
     .sobre-botao { width: 100%; min-height: 44px; margin-bottom: 14px; }
     .sobre-hist summary, .sobre-tec summary { list-style: none; cursor: pointer; display: flex; align-items: center; gap: 10px; min-height: 48px; font-size: .88rem; }
     .sobre-hist summary::-webkit-details-marker, .sobre-tec summary::-webkit-details-marker { display: none; }
-    .sobre-hist summary b { font-size: .98rem; } .sobre-hist summary time { margin-left: auto; color: var(--text-muted); font-size: .8rem; }
+    .sobre-hist summary b { font-size: .98rem; } .sobre-hist summary time { margin-inline-start: auto; color: var(--text-muted); font-size: .8rem; }
     .sobre-hist summary::after, .sobre-tec summary::after { content: ""; width: 8px; height: 8px; border-right: 2px solid var(--text-muted); border-bottom: 2px solid var(--text-muted); transform: rotate(45deg) translate(-2px, -2px); flex: none; }
-    .sobre-tec summary::after { margin-left: auto; } details[open] > summary::after { transform: rotate(-135deg) translate(-2px, -2px) !important; }
+    .sobre-tec summary::after { margin-inline-start: auto; } details[open] > summary::after { transform: rotate(-135deg) translate(-2px, -2px) !important; }
     .sobre-atual { background: var(--btn-share); color: #fff; font-size: .7rem; font-weight: 700; border-radius: 99px; padding: 3px 9px; }
-    .sobre-hist ul { margin: 0 0 14px; padding-left: 18px; display: grid; gap: 7px; font-size: .87rem; line-height: 1.42; } .sobre-hist li::marker { color: var(--box-focus); }
+    .sobre-hist ul { margin: 0 0 14px; padding-inline-start: 18px; display: grid; gap: 7px; font-size: .87rem; line-height: 1.42; } .sobre-hist li::marker { color: var(--box-focus); }
     .sobre-texto { padding-block: 13px; display: grid; gap: 9px; font-size: .85rem; line-height: 1.48; color: var(--text-muted); } .sobre-texto p[hidden] { display: none; }
-    .sobre-links { margin-top: 22px; } .sobre-links a { display: flex; align-items: center; min-height: 48px; font-size: .9rem; font-weight: 600; text-decoration: none; color: var(--text-main); } .sobre-links a::after { content: "›"; margin-left: auto; color: var(--text-muted); font-size: 1.2rem; }
-    .sobre-tec { margin-top: 12px; } .about-row { display: flex; justify-content: space-between; gap: 12px; padding: 9px 0; font-size: .8rem; border-top: 1px solid var(--card-border); } .about-row span:first-child { color: var(--text-muted); } .about-row span:last-child { text-align: right; font-weight: 600; word-break: break-word; }
+    .sobre-links { margin-top: 22px; } .sobre-links a { display: flex; align-items: center; min-height: 48px; font-size: .9rem; font-weight: 600; text-decoration: none; color: var(--text-main); } .sobre-links a::after { content: "›"; margin-inline-start: auto; color: var(--text-muted); font-size: 1.2rem; }
+    .sobre-tec { margin-top: 12px; } .about-row { display: flex; justify-content: space-between; gap: 12px; padding: 9px 0; font-size: .8rem; border-top: 1px solid var(--card-border); } .about-row span:first-child { color: var(--text-muted); } .about-row span:last-child { text-align: end; font-weight: 600; word-break: break-word; }
     .sobre-fim { text-align: center; font-size: .8rem; color: var(--text-muted); margin-top: 20px; }
     .faixa-atu { display: flex; align-items: center; gap: 10px; background: var(--badge-bg); border: 1px solid var(--box-focus); border-radius: 12px; padding: 8px 8px 8px 14px; font-size: .84rem; line-height: 1.35; } .faixa-atu[hidden] { display: none; } .faixa-atu span { flex: 1; } .faixa-atu button { min-height: 40px; }
 
@@ -876,7 +875,40 @@
 
     @page { size: A4; margin: 10mm; }
 
-    @media print {
+    
+    /* formas de votar */
+    .voto-dica { margin: -3px 0 0; font-size: .78rem; color: var(--text-muted); }
+    .voto-nomes { display: flex; flex-direction: column; gap: 7px; }
+    .voto-linha { display: flex; align-items: center; gap: 8px; }
+    .voto-linha > b { flex: none; width: 24px; text-align: center; font-size: .95rem; font-weight: 800; color: var(--badge-txt); }
+    .campo-nome { flex: 1; min-width: 0; min-height: 46px; padding: 10px 12px; font-size: 1rem; }
+    .voto-sobe { flex: none; width: 42px; height: 44px; border: 1px solid var(--card-border); border-radius: 10px; background: transparent; color: var(--text-muted); font-size: .8rem; cursor: pointer; }
+    .voto-sim { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; }
+    .voto-sim button { min-height: 50px; border: 1.5px solid var(--box-border); border-radius: 11px; background: var(--box-bg); color: var(--text-main); font: inherit; font-size: 1.05rem; font-weight: 800; cursor: pointer; }
+    .voto-sim [aria-pressed=true] { background: var(--btn-share); border-color: var(--btn-share); color: #fff; }
+    .card:not(.forma-num) .btn-limpar-card { display: none; }
+    .grid-cell-val.de-texto { font-size: .82rem; line-height: 1.3; letter-spacing: 0; overflow-wrap: anywhere; }
+    .grid-vazia, .saved-vazio { grid-column: 1 / -1; font-size: .76rem; color: var(--text-muted); } .saved-vazio { text-align: center; padding: 30px 14px; line-height: 1.5; }
+    .aviso-cabine a { color: var(--badge-txt); font-weight: 700; white-space: nowrap; }
+    /* país e idioma */
+    .btn-pais { display: flex; align-items: center; gap: 11px; width: 100%; min-height: 52px; padding: 8px 14px; border: 1.5px solid var(--box-border); border-radius: 11px; background: var(--box-bg); color: var(--text-main); font: inherit; font-size: 1rem; font-weight: 700; text-align: start; cursor: pointer; }
+    .btn-pais span:nth-child(2) { flex: 1; } .btn-pais i { font-style: normal; font-size: 1.4rem; color: var(--text-muted); } [dir=rtl] .btn-pais i { transform: scaleX(-1); }
+    .pais-band { font-size: 1.45rem; line-height: 1; } .pais-nota { font-size: .82rem; line-height: 1.45; color: var(--text-muted); }
+    .cargos-resumo { list-style: none; counter-reset: v; display: grid; gap: 1px; margin: 0; padding: 0; }
+    .cargos-resumo li { counter-increment: v; display: grid; grid-template-columns: 26px 1fr; column-gap: 8px; padding: 8px 0; border-bottom: 1px solid var(--card-border); } .cargos-resumo li:last-child { border: 0; }
+    .cargos-resumo li::before { content: counter(v); grid-row: span 2; align-self: center; text-align: center; font-weight: 800; color: var(--badge-txt); }
+    .cargos-resumo b { font-size: .95rem; line-height: 1.3; } .cargos-resumo small { font-size: .78rem; color: var(--text-muted); }
+    .cargo-forma { grid-column: 2 / -1; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; } .cargo-forma select { flex: 1 1 170px; width: auto !important; appearance: auto; }
+    .cargo-linha .cargo-digitos { grid-column: auto; } .cargo-digitos span { min-width: 92px; padding: 0 4px; }
+    .form-input option { background: var(--card-bg); color: var(--text-main); }
+    .modal-box.escolha { max-width: 420px; height: min(680px, 88vh); padding: 16px; text-align: start; gap: 10px; }
+    .escolha-topo { display: flex; align-items: center; justify-content: space-between; } .escolha-topo h3 { font-size: 1.1rem; font-weight: 800; }
+    .escolha-lista { flex: 1; overflow-y: auto; overscroll-behavior: contain; }
+    .escolha-lista button { display: flex; align-items: center; gap: 12px; width: 100%; min-height: 52px; padding: 8px 10px; border: 0; border-bottom: 1px solid var(--card-border); background: transparent; color: var(--text-main); font: inherit; font-size: .97rem; text-align: start; cursor: pointer; }
+    .escolha-lista button > span:not(.pais-band) { flex: 1; } .escolha-lista small { font-size: .74rem; font-weight: 700; color: var(--badge-txt); } .escolha-lista [aria-selected=true] { background: var(--badge-bg); font-weight: 800; border-radius: 9px; }
+    :lang(ar) *, :lang(fa) *, :lang(ur) *, :lang(hi) *, :lang(bn) *, :lang(ta) *, :lang(te) * { letter-spacing: 0 !important; }
+
+@media print {
       * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
       html, body { background: #fff !important; color: #0f172a !important; }
       body { display: block !important; padding: 0 !important; min-height: 0 !important; }
@@ -889,12 +921,12 @@
       .ps-head { display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 0.6mm solid #0f172a; padding-bottom: 4mm; margin-bottom: 7mm; }
       .ps-brand { font-size: 8.5pt; letter-spacing: 0.2em; text-transform: uppercase; color: #475569; font-weight: 700; }
       .ps-title { font-size: 22pt; font-weight: 800; line-height: 1.1; margin-top: 1.5mm; }
-      .ps-meta { text-align: right; font-size: 9pt; color: #334155; line-height: 1.5; }
+      .ps-meta { text-align: end; font-size: 9pt; color: #334155; line-height: 1.5; }
       .ps-turno { display: inline-block; border: 0.4mm solid #0f172a; border-radius: 99px; padding: 0.8mm 3.5mm; font-weight: 800; font-size: 9pt; color: #0f172a; margin-bottom: 1.5mm; }
 
       .ps-row { display: flex; align-items: center; border: 0.4mm solid #0f172a; border-radius: 3mm; padding: 5mm 6mm; margin-bottom: 6mm; break-inside: avoid; page-break-inside: avoid; }
       .ps-order { flex: 0 0 9.5mm; height: 9.5mm; border-radius: 50%; background: #0f172a; color: #fff; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 11pt; }
-      .ps-cargo { flex: 1; margin-left: 5mm; font-size: 15pt; font-weight: 700; }
+      .ps-cargo { flex: 1; margin-inline-start: 5mm; font-size: 15pt; font-weight: 700; }
       .ps-sub { display: block; font-size: 8.5pt; font-weight: 500; color: #64748b; margin-top: 0.5mm; }
       .ps-digits { display: flex; gap: 2.5mm; }
       .ps-d { width: 14mm; height: 18mm; border: 0.5mm solid #0f172a; border-radius: 2mm; display: flex; align-items: center; justify-content: center; font-size: 25pt; font-weight: 800; font-family: ui-monospace, Menlo, Consolas, monospace; background: #f1f5f9; }
@@ -916,6 +948,10 @@
       .ps-mini .ps-muitos .ps-d { width: 4.6mm; height: 7mm; font-size: 10pt; }
       .ps-mini .ps-muitos { gap: 0.8mm; }
       .ps-mini-date { font-size: 7pt; color: #64748b; margin-top: 1.5mm; }
+      .ps-alto { align-items: flex-start !important; flex-wrap: wrap; }
+      .ps-texto { flex: 1 1 100%; margin-top: 2mm; padding-inline-start: 15mm; font-size: 13pt; font-weight: 700; line-height: 1.65; }
+      .ps-texto i { display: inline-block; width: 95mm; border-bottom: 0.3mm solid #94a3b8; margin-inline-start: 2mm; }
+      .ps-mini .ps-texto { font-size: 9pt; line-height: 1.4; padding-inline-start: 3mm; margin-top: 0; } .ps-mini .ps-texto i { width: 55mm; }
     }
   </style>
 </head>
@@ -927,24 +963,24 @@
   <aside class="drawer" id="drawer">
     <div class="drawer-header">
       <div>
-        <h2>Listas Salvas</h2>
-        <span>Guardadas só neste aparelho</span>
+        <h2 data-t="listas"></h2>
+        <span data-t="so_aqui"></span>
       </div>
-      <button class="icon-btn" onclick="fecharDrawer()">✕</button>
+      <button class="icon-btn" onclick="fecharDrawer()" data-t-nome="fechar">✕</button>
     </div>
 
     <button class="btn btn-main btn-drawer-create" onclick="mostrarTelaCriacao()">
-      + Criar Nova Lista
+      +&nbsp;<span data-t="criar"></span>
     </button>
 
     <div class="backup-row">
       <button class="btn-backup" onclick="exportarBackup()">
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-        Exportar Backup
+        <span data-t="exportar"></span>
       </button>
       <button class="btn-backup" onclick="acionarImportarArquivo()">
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
-        Importar Backup
+        <span data-t="importar"></span>
       </button>
       <input type="file" id="importFileInput" accept=".json,application/json" style="display:none;" onchange="processarArquivoImportado(event)" />
     </div>
@@ -952,20 +988,20 @@
     <!-- Barra de Ações em Massa (invisível por padrão) -->
     <div class="batch-bar hidden" id="batchBar">
       <label class="batch-left">
-        <input type="checkbox" id="chkSelectAll" onchange="alternarSelecionarTodas(this.checked)" style="width:16px; height:16px; cursor:pointer;" />
-        <span id="batchCount">0 sel.</span>
+        <input type="checkbox" id="chkSelectAll" data-t-nome="selecionar" onchange="alternarSelecionarTodas(this.checked)" style="width:16px; height:16px; cursor:pointer;" />
+        <span id="batchCount">0</span>
       </label>
       <div class="batch-actions-right">
-        <button class="btn-batch btn-batch-share" onclick="compartilharSelecionadas()" title="Compartilhar Selecionadas">
+        <button class="btn-batch btn-batch-share" onclick="compartilharSelecionadas()">
           <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
-          Compartilhar
+          <span data-t="compartilhar"></span>
         </button>
-        <button class="btn-batch btn-batch-print" onclick="imprimirSelecionadas()" title="Imprimir Selecionadas">
+        <button class="btn-batch btn-batch-print" onclick="imprimirSelecionadas()">
           <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
-          Imprimir
+          <span data-t="imprimir"></span>
         </button>
-        <button class="btn-batch btn-batch-del" onclick="confirmarExclusaoSelecionadas()" title="Excluir Selecionadas">
-          ✕ Excluir
+        <button class="btn-batch btn-batch-del" onclick="confirmarExclusaoSelecionadas()">
+          ✕ <span data-t="excluir"></span>
         </button>
       </div>
     </div>
@@ -973,9 +1009,13 @@
     <!-- Lista de Listas Salvas -->
     <div class="saved-list" id="savedList"></div>
 
+    <button class="btn-about" onclick="escolherIdioma()">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2c-5 6-5 14 0 20c5-6 5-14 0-20"/></svg>
+      <span data-t="idioma"></span> · <span id="drawerIdioma"></span>
+    </button>
     <button class="btn-about" onclick="abrirSobre()">
       <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
-      Sobre o app · <span id="drawerVer">v—</span>
+      <span data-t="sobre"></span> · <span id="drawerVer">v—</span>
     </button>
   </aside>
 
@@ -987,7 +1027,7 @@
       </div>
       <h3 style="font-size: 1rem; font-weight:800;" id="customAlertTitle">Sucesso</h3>
       <p style="font-size: 0.8rem; color:var(--text-muted); line-height: 1.4;" id="customAlertMsg"></p>
-      <button class="btn btn-main" onclick="fecharCustomAlert()" style="margin-top: 4px;">OK, Entendi</button>
+      <button class="btn btn-main" onclick="fecharCustomAlert()" style="margin-top: 4px;" data-t="entendi"></button>
     </div>
   </div>
 
@@ -997,11 +1037,11 @@
       <div class="modal-icon-circle modal-icon-blue">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
       </div>
-      <h3 style="font-size: 0.95rem; font-weight:800;">Renomear Lista</h3>
+      <h3 style="font-size: 0.95rem; font-weight:800;" data-t="renomear"></h3>
       <input type="text" class="form-input" id="customPromptInput" style="margin-top: 4px;" />
       <div style="display:flex; gap:8px; margin-top:4px;">
-        <button class="btn btn-sec" onclick="fecharCustomPrompt()">Cancelar</button>
-        <button class="btn btn-main" id="btnCustomPromptConfirm">Salvar</button>
+        <button class="btn btn-sec" onclick="fecharCustomPrompt()" data-t="cancelar"></button>
+        <button class="btn btn-main" id="btnCustomPromptConfirm" data-t="salvar"></button>
       </div>
     </div>
   </div>
@@ -1012,11 +1052,11 @@
       <div class="modal-icon-circle modal-icon-red">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="3 6 5 6 21 6"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg>
       </div>
-      <h3 style="font-size: 0.95rem; font-weight:800; color:#ef4444;" id="deleteModalTitle">Confirmar Exclusão</h3>
-      <p style="font-size: 0.8rem; color:var(--text-muted);" id="deleteModalMsg">Deseja realmente apagar esta lista?</p>
+      <h3 style="font-size: 0.95rem; font-weight:800; color:#ef4444;" id="deleteModalTitle"></h3>
+      <p style="font-size: 0.8rem; color:var(--text-muted);" id="deleteModalMsg"></p>
       <div style="display:flex; gap:8px; margin-top:4px;">
-        <button class="btn btn-sec" onclick="fecharModalDelete()">Cancelar</button>
-        <button class="btn" style="background:#dc2626; color:#fff;" id="btnConfirmDeleteAction">Sim, Excluir</button>
+        <button class="btn btn-sec" onclick="fecharModalDelete()" data-t="cancelar"></button>
+        <button class="btn" style="background:#dc2626; color:#fff;" id="btnConfirmDeleteAction"></button>
       </div>
     </div>
   </div>
@@ -1027,62 +1067,63 @@
       <div class="modal-icon-circle modal-icon-blue">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
       </div>
-      <h3 style="font-size: 0.95rem; font-weight:800;">Importar Backup</h3>
+      <h3 style="font-size: 0.95rem; font-weight:800;" data-t="importar"></h3>
       <p style="font-size: 0.8rem; color:var(--text-muted);" id="importModalMsg"></p>
       <div style="display:flex; flex-direction:column; gap:8px; margin-top:4px;">
-        <button class="btn btn-main" onclick="confirmarImportacao('mesclar')">Mesclar com as atuais</button>
-        <button class="btn" style="background:#dc2626; color:#fff;" onclick="confirmarImportacao('substituir')">Substituir tudo</button>
-        <button class="btn btn-sec" onclick="fecharModalImport()">Cancelar</button>
+        <button class="btn btn-main" onclick="confirmarImportacao('mesclar')" data-t="juntar"></button>
+        <button class="btn" style="background:#dc2626; color:#fff;" onclick="confirmarImportacao('substituir')" data-t="substituir"></button>
+        <button class="btn btn-sec" onclick="fecharModalImport()" data-t="cancelar"></button>
       </div>
     </div>
   </div>
 
   <!-- Sobre -->
-  <section class="sobre" id="aboutModal" aria-label="Sobre o Urnapad">
+  <section class="sobre" id="aboutModal" >
     <div class="sobre-miolo">
-      <div class="sobre-topo"><button class="icon-btn" onclick="fecharSobre()" aria-label="Voltar"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button><h2>Sobre</h2></div>
+      <div class="sobre-topo"><button class="icon-btn" onclick="fecharSobre()" data-t-nome="voltar"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button><h2 data-t="sobre"></h2></div>
 
       <div class="sobre-marca">
         <svg viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="24" fill="#09665b"/><path d="M28 17h31l14 14v46a6 6 0 0 1-6 6H28a6 6 0 0 1-6-6V23a6 6 0 0 1 6-6z" fill="#fff" transform="translate(2 0)"/><path d="M61 17v14h14z" fill="#9fdcd2"/><g fill="#0b7a6d"><rect x="33" y="38" width="9" height="12" rx="2.500"/><rect x="45" y="38" width="9" height="12" rx="2.500"/><rect x="33" y="57" width="9" height="12" rx="2.500"/><rect x="45" y="57" width="9" height="12" rx="2.500"/><rect x="57" y="57" width="9" height="12" rx="2.500"/></g></svg>
         <b>Urnapad</b><span id="sobreVersao"></span>
       </div>
-      <p class="sobre-frase">Seus números para votar, guardados e na ordem certa.</p>
+      <p class="sobre-frase" data-t="frase"></p>
 
-      <h3>O que o Urnapad faz</h3>
+      <h3 data-t="o_que_faz"></h3>
       <ul class="sobre-cartao sobre-faz">
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h4"/></svg>Eleição geral, municipal ou personalizada, com os cargos e os dígitos que você quiser.</li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V3h12v6M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="7"/></svg>Imprime em A4 e compartilha em PDF ou texto, para você levar no papel.</li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.500 8-8 9-4.500-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg>Guarda cada número na hora, só no seu aparelho.</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h4"/></svg><span data-t="faz_1"></span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V3h12v6M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="7"/></svg><span data-t="faz_2"></span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.500 8-8 9-4.500-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg><span data-t="faz_3"></span></li>
       </ul>
 
       <div id="sobreAtualizar" hidden>
-        <h3>Atualização</h3>
+        <h3 data-t="atualizacao"></h3>
         <div class="sobre-cartao">
-          <label class="sobre-liga"><span><b>Atualizar sozinho</b><small>Baixa a versão nova e instala quando você sai do app</small></span><input type="checkbox" role="switch" id="atuLigada" onchange="ligarAtualizacao(this.checked)" /><i aria-hidden="true"></i></label>
+          <label class="sobre-liga"><span><b data-t="atu_sozinho"></b><small data-t="atu_sozinho_m"></small></span><input type="checkbox" role="switch" id="atuLigada" onchange="ligarAtualizacao(this.checked)" /><i aria-hidden="true"></i></label>
           <div class="sobre-estado"><span id="atuTexto" role="status"></span><div class="atu-barra" id="atuBarra" hidden><i></i></div></div>
-          <button class="btn btn-sec sobre-botao" id="atuBotao" onclick="procurarAtualizacao()">Procurar atualização</button>
+          <button class="btn btn-sec sobre-botao" id="atuBotao" onclick="procurarAtualizacao()" data-t="atu_procurar"></button>
         </div>
       </div>
 
-      <h3>Histórico de versões</h3>
+      <h3 data-t="historico"></h3>
       <div class="sobre-cartao sobre-hist" id="aboutChangelog"></div>
 
-      <h3>Privacidade e aviso</h3>
+      <h3 data-t="privacidade"></h3>
       <div class="sobre-cartao sobre-texto">
-        <p>O Urnapad não coleta nem envia o que você anota. As listas ficam no aparelho; o Android pode incluí-las no backup da sua conta Google, conforme a configuração do sistema.</p>
-        <p id="sobreRede" hidden>A única consulta à internet é ao GitHub, para saber se há versão nova. Dá para desligar acima.</p>
-        <p>É um aplicativo independente, sem vínculo com a Justiça Eleitoral, o TSE, partidos ou candidatos. Confira sempre o número na urna antes de confirmar.</p>
+        <p data-t="priv_1"></p>
+        <p data-t="priv_pais"></p>
+        <p id="sobreRede" data-t="priv_rede" hidden></p>
+        <p data-t="priv_2"></p>
       </div>
 
       <div class="sobre-cartao sobre-links">
-        <a href="https://ramosbiro.github.io/urnapad/" target="_blank" rel="noopener">Site do Urnapad</a>
-        <a href="https://ramosbiro.github.io/urnapad/privacidade.html" target="_blank" rel="noopener">Política de privacidade</a>
-        <a href="https://github.com/ramosbiro/urnapad/issues/new" target="_blank" rel="noopener">Enviar sugestão ou problema</a>
-        <a href="https://github.com/ramosbiro/urnapad" target="_blank" rel="noopener">Código no GitHub</a>
+        <a href="https://ramosbiro.github.io/urnapad/" target="_blank" rel="noopener" data-t="l_site"></a>
+        <a href="https://ramosbiro.github.io/urnapad/privacidade.html" target="_blank" rel="noopener" data-t="l_priv"></a>
+        <a href="https://github.com/ramosbiro/urnapad/issues/new" target="_blank" rel="noopener" data-t="l_sugestao"></a>
+        <a href="https://github.com/ramosbiro/urnapad" target="_blank" rel="noopener" data-t="l_codigo"></a>
       </div>
 
-      <details class="sobre-cartao sobre-tec"><summary>Detalhes técnicos</summary><div id="sobreTec"></div></details>
-      <p class="sobre-fim">Feito por Leandro Ramos · © 2026</p>
+      <details class="sobre-cartao sobre-tec"><summary data-t="tecnicos"></summary><div id="sobreTec"></div></details>
+      <p class="sobre-fim" id="feito"></p>
     </div>
   </section>
 
@@ -1092,41 +1133,38 @@
       <div class="modal-icon-circle modal-icon-blue">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
       </div>
-      <h3 style="font-size: 0.95rem; font-weight:800;">Compartilhar como</h3>
+      <h3 style="font-size: 0.95rem; font-weight:800;" data-t="comp_como"></h3>
       <p style="font-size: 0.8rem; color:var(--text-muted);" id="formatoModalMsg"></p>
       <div style="display:flex; flex-direction:column; gap:8px; margin-top:4px;">
-        <button class="btn btn-main" onclick="escolherFormato('texto')">Texto (WhatsApp e redes)</button>
-        <button class="btn btn-main" onclick="escolherFormato('pdf')">Arquivo PDF</button>
-        <button class="btn btn-sec" onclick="fecharModalFormato()">Cancelar</button>
+        <button class="btn btn-main" onclick="escolherFormato('texto')" data-t="comp_texto"></button>
+        <button class="btn btn-main" onclick="escolherFormato('pdf')" data-t="comp_pdf"></button>
+        <button class="btn btn-sec" onclick="fecharModalFormato()" data-t="cancelar"></button>
       </div>
     </div>
   </div>
 
-  <!-- Modal de Compartilhamento -->
-  <div class="modal" id="shareModal">
-    <div class="modal-box">
-      <h3 style="font-size: 0.95rem; font-weight:800;">Compartilhar Lista</h3>
-      <div style="display:flex; flex-direction:column; gap:8px;">
-        <a id="btnWhatsApp" class="btn-wa" target="_blank">Enviar pelo WhatsApp</a>
-        <button class="btn btn-sec" onclick="copiarTextoCompartilhar()">Copiar Texto Completo</button>
-      </div>
-      <button class="btn btn-sec" onclick="fecharModalShare()">Fechar</button>
+  <!-- Escolher país ou idioma -->
+  <div class="modal" id="escolhaModal">
+    <div class="modal-box escolha">
+      <div class="escolha-topo"><h3 id="escTitulo"></h3><button class="icon-btn" onclick="fecharEscolha()" data-t-nome="fechar">✕</button></div>
+      <input type="search" class="form-input" id="escBusca" autocomplete="off" />
+      <div class="escolha-lista" id="escLista" role="listbox"></div>
     </div>
   </div>
 
   <div class="app">
     <!-- Topo -->
     <div class="top-nav">
-      <button class="icon-btn" onclick="abrirDrawer()" title="Abrir Menu">
+      <button class="icon-btn" onclick="abrirDrawer()" data-t-nome="menu">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
       </button>
 
       <div class="top-title" onclick="renomearListaAtual()">
-        <h1 id="appTitle">Meus números</h1>
-        <span id="appSubTitle">Na ordem da urna</span>
+        <h1 id="appTitle"></h1>
+        <span id="appSubTitle"></span>
       </div>
 
-      <button class="icon-btn" onclick="alternarTema()" title="Alternar Modo Escuro / Claro">
+      <button class="icon-btn" onclick="alternarTema()" data-t-nome="tema">
         <svg id="themeIcon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
       </button>
     </div>
@@ -1141,68 +1179,67 @@
         <svg viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="24" fill="#0b7a6d"/><path d="M28 17h31l14 14v46a6 6 0 0 1-6 6H28a6 6 0 0 1-6-6V23a6 6 0 0 1 6-6z" fill="#fff" transform="translate(2 0)"/><path d="M61 17v14h14z" fill="#9fdcd2"/><g fill="#0b7a6d"><rect x="33" y="38" width="9" height="12" rx="2.500"/><rect x="45" y="38" width="9" height="12" rx="2.500"/><rect x="33" y="57" width="9" height="12" rx="2.500"/><rect x="45" y="57" width="9" height="12" rx="2.500"/><rect x="57" y="57" width="9" height="12" rx="2.500"/></g></svg>
       </div>
 
-      <h2 class="welcome-title" id="welcomeTitle">Pronto para votar?</h2>
-      <p class="welcome-sub" id="welcomeSub">Escolha o tipo de votação e anote os números na ordem em que vai votar.</p>
+      <h2 class="welcome-title" id="welcomeTitle"></h2>
+      <p class="welcome-sub" id="welcomeSub"></p>
 
       <div class="create-card-box">
-        <h3 id="criarTitulo" style="font-size:1.05rem; font-weight:800; text-align:center;">Criar nova lista</h3>
+        <h3 id="criarTitulo" style="font-size:1.05rem; font-weight:800; text-align:center;"></h3>
 
         <div class="form-group">
-          <label class="form-label">Nome da Lista</label>
-          <input type="text" class="form-input" id="newListaName" placeholder="Ex: Minha Lista" />
+          <span class="form-label" data-t="pais"></span>
+          <button type="button" class="btn-pais" id="btnPais" onclick="escolherPais()"></button>
+          <p class="pais-nota" id="paisNota" hidden></p>
         </div>
 
         <div class="form-group">
-          <span class="form-label">Tipo de votação</span>
-          <div class="turno-pills tipos" role="group" aria-label="Tipo de votação">
-            <button type="button" class="turno-pill" data-tipo="geral" onclick="escolherTipo('geral')"><span class="turno-title">Geral</span><span class="turno-sub">Presidente, governador, deputados</span></button>
-            <button type="button" class="turno-pill" data-tipo="municipal" onclick="escolherTipo('municipal')"><span class="turno-title">Municipal</span><span class="turno-sub">Prefeito e vereador</span></button>
-            <button type="button" class="turno-pill" data-tipo="outra" onclick="escolherTipo('outra')"><span class="turno-title">Personalizada</span><span class="turno-sub">Você cria os cargos</span></button>
-          </div>
+          <span class="form-label" data-t="tipo"></span>
+          <div class="turno-pills tipos" id="tipos" role="group"></div>
         </div>
 
         <div class="form-group" id="grupoTurno">
-          <span class="form-label">Turno</span>
-          <div class="turno-pills" role="group" aria-label="Turno">
-            <button type="button" class="turno-pill" data-turno="1" onclick="escolherTurno(1)"><span class="turno-title">1º Turno</span><span class="turno-sub" id="subTurno1"></span></button>
-            <button type="button" class="turno-pill" data-turno="2" onclick="escolherTurno(2)"><span class="turno-title">2º Turno</span><span class="turno-sub" id="subTurno2"></span></button>
-          </div>
+          <span class="form-label" data-t="turno"></span>
+          <div class="turno-pills" id="turnos" role="group"></div>
         </div>
 
         <div class="form-group">
-          <span class="form-label">Cargos, na ordem de votar</span>
+          <span class="form-label" data-t="votos_ordem"></span>
           <div id="cargosEditor" class="cargos-editor"></div>
-          <button type="button" class="btn-add-cargo" id="btnAddCargo" onclick="adicionarCargo()">+ Adicionar cargo</button>
+          <button type="button" class="btn-add-cargo" id="btnAddCargo" onclick="adicionarCargo()"></button>
         </div>
 
-        <button class="btn-create-submit" id="btnCriar" onclick="confirmarCriacao()">Criar e abrir</button>
-        <button type="button" class="btn-cancelar-ajuste" id="btnCancelarAjuste" onclick="abrirLista(editandoId)" hidden>Cancelar</button>
+        <div class="form-group">
+          <label class="form-label" for="newListaName" data-t="nome_lista"></label>
+          <input type="text" class="form-input" id="newListaName" maxlength="60" />
+        </div>
+
+        <button class="btn-create-submit" id="btnCriar" onclick="confirmarCriacao()"></button>
+        <button type="button" class="btn-cancelar-ajuste" id="btnCancelarAjuste" onclick="abrirLista(editandoId)" data-t="cancelar" hidden></button>
       </div>
     </section>
 
     <!-- TELA 2: Interface de Votação com Cards de Dígitos -->
     <section class="screen-voting" id="screenVoting" style="display:none; flex-direction:column; gap:9px;">
       <main class="cards-container" id="cartoes"></main>
-      <p class="aviso-cabine">O celular não pode entrar na cabine de votação. Imprima a lista ou copie no papel.</p>
-      <button type="button" class="btn-ajustar" onclick="ajustarCargos()">Ajustar cargos e tipo de votação</button>
+      <p class="aviso-cabine" id="avisoCabine"></p>
+      <button type="button" class="btn-ajustar" onclick="ajustarCargos()" data-t="ajustar"></button>
 
       <!-- Botões Inferiores -->
       <div class="bottom-actions">
         <button class="btn btn-main" onclick="abrirCompartilharAtual()">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
-          Compartilhar
+          <span data-t="compartilhar"></span>
         </button>
         <button class="btn btn-sec" onclick="salvarListaAtual()">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"/><polyline points="17 21 17 13 7 13 7 21"/><polyline points="7 3 7 8 15 8"/></svg>
-          Salvar
+          <span data-t="salvar"></span>
         </button>
         <button class="btn btn-sec" onclick="imprimirListaAtual()">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
-          Imprimir
+          <span data-t="imprimir"></span>
         </button>
         <button class="btn btn-sec" onclick="limparCampos()">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><polyline points="3 6 5 6 21 6"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg>
-          Limpar
+          <span data-t="limpar"></span>
         </button>
       </div>
     </section>
@@ -1210,1383 +1247,7 @@
 
   <div id="printArea"></div>
 
-  <script>
-    if (navigator.storage && navigator.storage.persist) {
-      navigator.storage.persist().catch(() => {});
-    }
-
-    const Storage = {
-      get: (k) => {
-        try { return localStorage.getItem(k); } catch(e) { return window['__mem_' + k] || null; }
-      },
-      set: (k, v) => {
-        try { localStorage.setItem(k, v); } catch(e) { window['__mem_' + k] = v; }
-        salvarNoIndexedDB(k, v);
-      }
-    };
-
-    function salvarNoIndexedDB(key, val) {
-      try {
-        const req = indexedDB.open('UrnapadDB', 1);
-        req.onupgradeneeded = (e) => {
-          e.target.result.createObjectStore('dados');
-        };
-        req.onsuccess = (e) => {
-          const db = e.target.result;
-          const tx = db.transaction('dados', 'readwrite');
-          tx.objectStore('dados').put(val, key);
-        };
-      } catch(e) {}
-    }
-
-    // Tipos de votação. Cada lista guarda os próprios cargos, que a pessoa pode ajustar.
-    const TIPOS = {
-      geral: { nome: 'Geral', cargos: [
-        { id: 'dep_fed', nome: 'Deputado Federal',        digitos: 4 },
-        { id: 'dep_est', nome: 'Deputado Estadual',       digitos: 5 },
-        { id: 'sen_1',   nome: 'Senador (1ª Vaga)',       digitos: 3 },
-        { id: 'sen_2',   nome: 'Senador (2ª Vaga)',       digitos: 3 },
-        { id: 'gov',     nome: 'Governador',              digitos: 2, segundo: true },
-        { id: 'pres',    nome: 'Presidente da República', digitos: 2, segundo: true }
-      ] },
-      municipal: { nome: 'Municipal', cargos: [
-        { id: 'vereador', nome: 'Vereador', digitos: 5 },
-        { id: 'prefeito', nome: 'Prefeito', digitos: 2, segundo: true }
-      ] },
-      outra: { nome: 'Personalizada', cargos: [{ id: 'cargo_1', nome: '', digitos: 2 }] }
-    };
-    const MAX_CARGOS = 12, MAX_DIGITOS = 8;
-    const CURTOS = { 'Deputado Federal': 'Dep. Fed.', 'Deputado Estadual': 'Dep. Est.', 'Deputado Distrital': 'Dep. Dist.', 'Senador (1ª Vaga)': 'Senador 1', 'Senador (2ª Vaga)': 'Senador 2', 'Presidente da República': 'Presidente' };
-    const nomeCurto = (n) => CURTOS[n] || (n.length > 16 ? n.slice(0, 15) + '…' : n);
-    const cargosDoTipo = (tipo, turno) => TIPOS[tipo].cargos.filter(x => turno !== 2 || x.segundo).map(x => ({ id: x.id, nome: x.nome, digitos: x.digitos }));
-    // Posição vazia no meio fica como "_": sem isso, 1_34 viraria 134
-    const limparNumero = (v, qtd) => String(v == null ? '' : v).replace(/[^\d_]/g, '').slice(0, qtd || MAX_DIGITOS).replace(/_+$/, '');
-    const rotuloLista = (c) => TIPOS[c.tipo].nome + (c.turno ? ` · ${c.turno}º Turno` : '');
-
-    const NOME_PARA_ID = {
-      'Deputado Federal': 'dep_fed',
-      'Deputado Estadual': 'dep_est',
-      'Deputado Estadual / Distrital': 'dep_est',
-      'Senador (1ª Vaga)': 'sen_1',
-      'Senador (2ª Vaga)': 'sen_2',
-      'Governador': 'gov',
-      'Presidente da República': 'pres'
-    };
-
-    function esc(v) {
-      return String(v == null ? '' : v).replace(/[&<>"']/g, ch => (
-        { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]
-      ));
-    }
-
-    function cargosDaLista(c) {
-      return c.cargos.map(x => Object.assign({ curto: nomeCurto(x.nome) }, x));
-    }
-
-    // Normaliza uma lista (formato antigo por nome de cargo ou novo por id). Retorna null se inválida.
-    function normalizarItem(c, seq) {
-      if (!c || typeof c !== 'object') return null;
-      // Listas antigas não traziam tipo nem cargos: eram sempre da eleição geral
-      const tipo = Object.prototype.hasOwnProperty.call(TIPOS, c.tipo) ? c.tipo : 'geral';
-      const turno = tipo === 'outra' ? 0 : (c.turno === 2 ? 2 : 1);
-      const ids = new Set();
-      let cargos = (Array.isArray(c.cargos) ? c.cargos : []).slice(0, MAX_CARGOS).map((x, i) => {
-        let id = String((x && x.id) || '').replace(/[^\w-]/g, '').slice(0, 30) || 'cargo_' + (i + 1);
-        while (ids.has(id)) id += 'x';
-        ids.add(id);
-        return { id, nome: String((x && x.nome) || '').trim().slice(0, 40) || 'Cargo ' + (i + 1), digitos: Math.min(MAX_DIGITOS, Math.max(1, Math.round(Number(x && x.digitos)) || 2)) };
-      });
-      if (!cargos.length) cargos = cargosDoTipo(tipo, turno);
-      const dados = {};
-      const origem = (c.dados && typeof c.dados === 'object') ? c.dados : {};
-      for (const [k, v] of Object.entries(origem)) {
-        const cg = cargos.find(x => x.id === k || x.id === NOME_PARA_ID[k]);
-        if (cg) dados[cg.id] = limparNumero(v, cg.digitos);
-      }
-      const idNum = Number(c.id);
-      return {
-        id: Number.isFinite(idNum) && idNum > 0 ? idNum : Date.now() + (seq || 0),
-        titulo: String(c.titulo || '').trim().slice(0, 60) || 'Lista sem nome',
-        tipo, turno, cargos,
-        data: typeof c.data === 'string' ? c.data : '',
-        dados
-      };
-    }
-
-    function normalizarLista(lista) {
-      const vistos = new Set();
-      const out = [];
-      (Array.isArray(lista) ? lista : []).forEach((c, i) => {
-        const n = normalizarItem(c, i);
-        if (!n) return;
-        while (vistos.has(n.id)) n.id++;
-        vistos.add(n.id);
-        out.push(n);
-      });
-      return out;
-    }
-
-    let listas = [];
-    try {
-      listas = normalizarLista(JSON.parse(Storage.get('listas_db') || '[]'));
-    } catch(e) {
-      listas = [];
-    }
-
-    let listaAtivaId = null;
-    let criacao = { tipo: 'geral', turno: 1, cargos: [] };
-    const idsUsados = new Set();   // cargo tirado não devolve o id: o número antigo não pode reaparecer em outro cargo
-    let editandoId = null;   // lista que está tendo os cargos ajustados
-    let selecionados = new Set();
-    let draggingItemIndex = null;
-
-    function mostrarCustomAlert(titulo, mensagem, tipo = 'green') {
-      document.getElementById('customAlertTitle').textContent = titulo;
-      document.getElementById('customAlertMsg').textContent = mensagem;
-      const iconBox = document.getElementById('customAlertIconBox');
-      iconBox.className = 'modal-icon-circle ' + (tipo === 'red' ? 'modal-icon-red' : (tipo === 'blue' ? 'modal-icon-blue' : 'modal-icon-green'));
-      document.getElementById('customAlertModal').classList.add('active');
-    }
-
-    function fecharCustomAlert() {
-      document.getElementById('customAlertModal').classList.remove('active');
-    }
-
-    let callbackPrompt = null;
-    function mostrarCustomPrompt(titulo, valorInicial, callback) {
-      const inp = document.getElementById('customPromptInput');
-      inp.value = valorInicial;
-      callbackPrompt = callback;
-      document.getElementById('btnCustomPromptConfirm').onclick = () => {
-        const val = inp.value.trim();
-        if (val && callbackPrompt) callbackPrompt(val);
-        fecharCustomPrompt();
-      };
-      document.getElementById('customPromptModal').classList.add('active');
-      setTimeout(() => inp.focus(), 80);
-    }
-
-    function fecharCustomPrompt() {
-      document.getElementById('customPromptModal').classList.remove('active');
-      callbackPrompt = null;
-    }
-
-    // Monta os cartões da lista aberta; os campos são sempre os dos cargos dela
-    function montarCartoes(c) {
-      document.getElementById('cartoes').innerHTML = cargosDaLista(c).map((x, i) => `
-        <div class="card" data-cargo="${esc(x.id)}" onclick="cliqueCard(event, this)">
-          <div class="card-header"><span class="cargo-nome">${esc(x.nome)}</span><span class="cargo-tag">${i + 1}º a votar</span></div>
-          <div class="boxes${x.digitos > 5 ? ' muitos' : ''}">
-            <button type="button" class="btn-limpar-card" title="Limpar campos" aria-label="Limpar ${esc(x.nome)}" onclick="limparCard(event, this)"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
-            ${Array.from({ length: x.digitos }, (_, k) => `<input type="tel" inputmode="numeric" maxlength="1" class="digit-box" aria-label="${esc(x.nome)}, ${k + 1}º número" />`).join('')}
-          </div>
-        </div>`).join('');
-      const campos = Array.from(document.querySelectorAll('.digit-box'));
-      campos.forEach((input, index) => {
-        // Ao tocar/focar, seleciona o conteúdo: o próximo dígito digitado substitui o atual
-        const selecionar = () => setTimeout(() => { try { input.select(); } catch (err) {} }, 0);
-        input.addEventListener('focus', selecionar);
-        input.addEventListener('click', selecionar);
-        input.addEventListener('input', () => {
-          input.value = input.value.replace(/\D/g, '');
-          if (input.value && index < campos.length - 1) campos[index + 1].focus();
-          guardarAtual();
-        });
-        input.addEventListener('keydown', (e) => {
-          if (e.key === 'Backspace' && !input.value && index > 0) campos[index - 1].focus();
-        });
-      });
-    }
-
-    // Clique no card foca o primeiro campo vazio, mas nunca rouba o foco de um campo ou botão tocado
-    function cliqueCard(ev, card) {
-      if (ev.target.closest('.digit-box, .btn-limpar-card')) return;
-      focarPrimeiroVazio(card);
-    }
-
-    function limparCard(ev, btn) {
-      ev.stopPropagation();
-      const card = btn.closest('.card');
-      const inputs = Array.from(card.querySelectorAll('.digit-box'));
-      inputs.forEach(i => i.value = '');
-      guardarAtual();
-      inputs[0].focus();
-    }
-
-    function focarPrimeiroVazio(card) {
-      const inputs = Array.from(card.querySelectorAll('.digit-box'));
-      const vazio = inputs.find(i => !i.value);
-      if (vazio) vazio.focus();
-      else if (inputs.length > 0) inputs[0].focus();
-    }
-
-    /* ---------- criar lista e ajustar cargos ---------- */
-    function escolherTipo(tipo) {
-      criacao.tipo = tipo;
-      criacao.abrir = false;
-      criacao.turno = tipo === 'outra' ? 0 : (criacao.turno || 1);
-      criacao.cargos = cargosDoTipo(tipo, criacao.turno);
-      desenharCriacao();
-      if (tipo === 'outra') { const n = document.querySelector('#cargosEditor .form-input'); if (n) n.focus(); }
-    }
-
-    function escolherTurno(t) {
-      criacao.turno = t;
-      criacao.abrir = false;
-      criacao.cargos = cargosDoTipo(criacao.tipo, t);
-      desenharCriacao();
-    }
-
-    function desenharCriacao() {
-      document.querySelectorAll('[data-tipo]').forEach(b => { const on = b.dataset.tipo === criacao.tipo; b.classList.toggle('active', on); b.setAttribute('aria-pressed', on); });
-      document.querySelectorAll('.turno-pill[data-turno]').forEach(b => { const on = Number(b.dataset.turno) === criacao.turno; b.classList.toggle('active', on); b.setAttribute('aria-pressed', on); });
-      document.getElementById('grupoTurno').style.display = criacao.tipo === 'outra' ? 'none' : '';
-      if (criacao.tipo !== 'outra') {
-        document.getElementById('subTurno1').textContent = `Completo (${cargosDoTipo(criacao.tipo, 1).length} cargos)`;
-        document.getElementById('subTurno2').textContent = criacao.tipo === 'geral' ? 'Governador e presidente' : 'Só prefeito';
-      }
-      const ed = document.getElementById('cargosEditor'), add = document.getElementById('btnAddCargo');
-      // Geral e municipal já vêm prontas: mostra o resumo e só abre o editor se a pessoa quiser mudar
-      if (!criacao.abrir && criacao.tipo !== 'outra') {
-        ed.innerHTML = `<div class="cargos-resumo">${criacao.cargos.map(x => esc(x.nome)).join(' · ')}</div>`;
-        add.style.display = '';
-        add.textContent = 'Mudar, tirar ou acrescentar cargos';
-        return;
-      }
-      add.textContent = '+ Adicionar cargo';
-      ed.innerHTML = criacao.cargos.map((x, i) => `
-        <div class="cargo-linha">
-          <b>${i + 1}º</b>
-          <input type="text" class="form-input" maxlength="40" value="${esc(x.nome)}" placeholder="Ex.: Conselheiro tutelar" aria-label="Nome do ${i + 1}º cargo" oninput="criacao.cargos[${i}].nome = this.value" />
-          <button type="button" class="cargo-tirar" aria-label="Tirar ${esc(x.nome || 'cargo')}" onclick="tirarCargo(${i})">✕</button>
-          <div class="cargo-digitos">
-            <button type="button" aria-label="Menos números" onclick="mudarDigitos(${i}, -1)">−</button>
-            <span>${x.digitos} ${x.digitos === 1 ? 'dígito' : 'dígitos'}</span>
-            <button type="button" aria-label="Mais números" onclick="mudarDigitos(${i}, 1)">+</button>
-          </div>
-        </div>`).join('');
-      add.style.display = criacao.cargos.length >= MAX_CARGOS ? 'none' : '';
-    }
-
-    function mudarDigitos(i, d) {
-      const x = criacao.cargos[i];
-      x.digitos = Math.min(MAX_DIGITOS, Math.max(1, x.digitos + d));
-      desenharCriacao();
-    }
-
-    function tirarCargo(i) {
-      criacao.cargos.splice(i, 1);
-      desenharCriacao();
-    }
-
-    // Nunca repete: dois cargos com o mesmo id misturariam os números
-    function idNovo() {
-      let n = criacao.cargos.length + 1;
-      while (criacao.cargos.some(x => x.id === 'cargo_' + n) || idsUsados.has('cargo_' + n)) n++;
-      idsUsados.add('cargo_' + n);
-      return 'cargo_' + n;
-    }
-
-    function adicionarCargo() {
-      if (!criacao.abrir && criacao.tipo !== 'outra') { criacao.abrir = true; desenharCriacao(); return; }
-      if (criacao.cargos.length >= MAX_CARGOS) return;
-      criacao.cargos.push({ id: idNovo(), nome: '', digitos: 2 });
-      desenharCriacao();
-      const nomes = document.querySelectorAll('#cargosEditor .form-input');
-      nomes[nomes.length - 1].focus();
-    }
-
-    function telaCriacao(ajuste) {
-      document.getElementById('screenVoting').style.display = 'none';
-      document.getElementById('screenWelcome').style.display = 'flex';
-      document.getElementById('welcomeTitle').textContent = ajuste ? 'Ajustar a lista' : 'Pronto para votar?';
-      document.getElementById('welcomeSub').textContent = ajuste ? 'Mude os cargos e a quantidade de números. O que já foi anotado continua.' : 'Escolha o tipo de votação e anote os números na ordem em que vai votar.';
-      document.getElementById('criarTitulo').textContent = ajuste ? 'Cargos da lista' : 'Criar nova lista';
-      document.getElementById('btnCriar').textContent = ajuste ? 'Salvar ajustes' : 'Criar e abrir';
-      document.getElementById('btnCancelarAjuste').hidden = !ajuste;
-      desenharCriacao();
-      window.scrollTo(0, 0);
-    }
-
-    function mostrarTelaCriacao() {
-      guardarAtual();
-      fecharDrawer();
-      listaAtivaId = null;
-      editandoId = null;
-      document.getElementById('newListaName').value = `Lista ${listas.length + 1}`;
-      criacao = { tipo: 'geral', turno: 1, cargos: cargosDoTipo('geral', 1) };
-      document.getElementById('appTitle').textContent = 'Meus números';
-      document.getElementById('appSubTitle').textContent = 'Na ordem da urna';
-      telaCriacao(false);
-    }
-
-    function ajustarCargos() {
-      const c = listas.find(x => x.id === listaAtivaId);
-      if (!c) return;
-      guardarAtual();
-      listaAtivaId = null;
-      editandoId = c.id;
-      document.getElementById('newListaName').value = c.titulo;
-      criacao = { tipo: c.tipo, turno: c.turno, cargos: c.cargos.map(x => Object.assign({}, x)), abrir: true };
-      telaCriacao(true);
-    }
-
-    const agoraTexto = () => new Date().toLocaleDateString('pt-BR') + ' às ' + new Date().toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' });
-
-    function confirmarCriacao() {
-      const cargos = criacao.cargos.map(x => ({ id: x.id, nome: x.nome.trim(), digitos: x.digitos }));
-      if (!cargos.length || cargos.some(x => !x.nome)) {
-        mostrarCustomAlert(cargos.length ? 'Falta o nome do cargo' : 'Nenhum cargo', cargos.length ? 'Escreva o nome de cada cargo ou tire os que estão vazios.' : 'Adicione pelo menos um cargo para criar a lista.', 'blue');
-        return;
-      }
-      const titulo = document.getElementById('newListaName').value.trim() || `Lista ${listas.length + 1}`;
-      const c = listas.find(x => x.id === editandoId);
-      if (c) {
-        const dados = {};
-        cargos.forEach(x => { if (c.dados[x.id]) dados[x.id] = limparNumero(c.dados[x.id], x.digitos); });
-        Object.assign(c, { titulo, tipo: criacao.tipo, turno: criacao.turno, cargos, dados, data: agoraTexto() });
-        salvarMemoria();
-        abrirLista(c.id);
-        return;
-      }
-      const nova = { id: Date.now(), titulo, tipo: criacao.tipo, turno: criacao.turno, cargos, data: agoraTexto(), dados: {} };
-      listas.unshift(nova);
-      salvarMemoria();
-      abrirLista(nova.id);
-    }
-
-    function abrirLista(id) {
-      const c = listas.find(x => x.id === id);
-      if (!c) return;
-
-      if (listaAtivaId !== c.id) guardarAtual();
-      editandoId = null;
-      listaAtivaId = c.id;
-      fecharDrawer();
-
-      document.getElementById('screenWelcome').style.display = 'none';
-      const screenVoting = document.getElementById('screenVoting');
-      screenVoting.style.display = 'flex';
-
-      document.getElementById('appTitle').textContent = c.titulo;
-      document.getElementById('appSubTitle').textContent = `${rotuloLista(c)} • Toque para renomear`;
-
-      montarCartoes(c);
-      preencherDadosForm(c.dados || {});
-
-      setTimeout(() => {
-        const first = document.querySelector('.digit-box');
-        if (first) first.focus();
-      }, 50);
-    }
-
-    function coletarDadosForm(base) {
-      const dados = Object.assign({}, base || {});
-      document.querySelectorAll('#cartoes .card').forEach(card => {
-        dados[card.dataset.cargo] = limparNumero(Array.from(card.querySelectorAll('.digit-box')).map(i => i.value || '_').join(''));
-      });
-      return dados;
-    }
-
-    // Guarda sem perguntar o que está na tela (ao trocar de lista ou sair do app)
-    function guardarAtual() {
-      const c = listas.find(x => x.id === listaAtivaId);
-      if (!c) return;
-      const dados = coletarDadosForm(c.dados);
-      if (JSON.stringify(dados) === JSON.stringify(c.dados)) return;
-      c.dados = dados;
-      c.data = agoraTexto();
-      salvarMemoria();
-    }
-    document.addEventListener('visibilitychange', () => { if (document.hidden) guardarAtual(); });
-
-    function preencherDadosForm(dados) {
-      document.querySelectorAll('.card').forEach(card => {
-        const val = dados[card.dataset.cargo] || '';
-        card.querySelectorAll('.digit-box').forEach((input, idx) => {
-          input.value = /\d/.test(val[idx] || '') ? val[idx] : '';
-        });
-      });
-    }
-
-    function limparCampos() {
-      const campos = Array.from(document.querySelectorAll('.digit-box'));
-      if (!campos.some(i => i.value)) return;
-      document.getElementById('deleteModalTitle').textContent = 'Limpar os números';
-      document.getElementById('deleteModalMsg').textContent = 'Apagar todos os números desta lista? Os cargos continuam.';
-      acaoExclusaoConfirmada = () => {
-        campos.forEach(i => i.value = '');
-        guardarAtual();
-        fecharModalDelete();
-        campos[0].focus();
-      };
-      abrirModalDelete();
-    }
-
-    function salvarListaAtual() {
-      if (!listaAtivaId) return;
-      const c = listas.find(x => x.id === listaAtivaId);
-      if (!c) return;
-
-      c.dados = coletarDadosForm(c.dados);
-      c.data = new Date().toLocaleDateString('pt-BR') + ' às ' + new Date().toLocaleTimeString('pt-BR', { hour:'2-digit', minute:'2-digit' });
-      salvarMemoria();
-      mostrarCustomAlert('Lista Salva', `A lista "${c.titulo}" foi guardada com sucesso!`);
-    }
-
-    function renomearListaAtual() {
-      if (!listaAtivaId) return;
-      const c = listas.find(x => x.id === listaAtivaId);
-      if (!c) return;
-
-      mostrarCustomPrompt('Renomear Lista', c.titulo, (novoNome) => {
-        c.titulo = novoNome;
-        salvarMemoria();
-        document.getElementById('appTitle').textContent = c.titulo;
-      });
-    }
-
-    const nativo = () => (window.Capacitor && window.Capacitor.Plugins && window.Capacitor.Plugins.AppInfo) || null;
-
-    function salvarMemoria() {
-      const em = Date.now(), texto = JSON.stringify(listas);
-      Storage.set('listas_db', texto);
-      Storage.set('listas_salvo_em', String(em));
-      // O navegador interno demora segundos para gravar em disco; o lado nativo confirma na hora
-      const P = nativo();
-      if (P && P.guardar) P.guardar({ texto: JSON.stringify({ em, listas: texto }) }).catch(() => {});
-    }
-
-    function abrirDrawer() {
-      renderizarListaSalvas();
-      document.getElementById('overlay').classList.add('active');
-      document.getElementById('drawer').classList.add('active');
-    }
-
-    function fecharDrawer() {
-      document.getElementById('overlay').classList.remove('active');
-      document.getElementById('drawer').classList.remove('active');
-    }
-
-    function renderizarListaSalvas() {
-      const container = document.getElementById('savedList');
-      if (listas.length === 0) {
-        container.innerHTML = `
-          <div style="text-align:center; padding:30px 10px; color:var(--text-muted); font-size:0.75rem;">
-            Nenhuma lista salva na memória.<br>Toque no botão acima para criar a primeira.
-          </div>
-        `;
-        atualizarBarraSelecao();
-        return;
-      }
-
-      container.innerHTML = listas.map((c, index) => {
-        const isAtiva = c.id === listaAtivaId;
-        const isSelected = selecionados.has(c.id);
-
-        const dadosObj = c.dados || {};
-        const preenchida = Object.values(dadosObj).some(v => v);
-
-        let gridHtml = '';
-        if (preenchida) {
-          gridHtml = cargosDaLista(c).map(x => `
-            <div>
-              <div class="grid-cell-label">${esc(x.curto)}</div>
-              <div class="grid-cell-val">${esc(dadosObj[x.id]) || '—'}</div>
-            </div>
-          `).join('');
-        } else {
-          gridHtml = `<div style="grid-column:1/-1; font-size:0.7rem; color:var(--text-muted);">Campos ainda não preenchidos</div>`;
-        }
-
-        const dataTexto = esc((c.data && c.data !== 'undefined') ? c.data : 'Salvo na memória');
-
-        return `
-          <div class="saved-card ${isAtiva ? 'is-active-card' : ''}" 
-               data-id="${c.id}" 
-               data-index="${index}"
-               draggable="true"
-               ondragstart="iniciarArrasto(event, ${index})"
-               ondragover="sobrevoarArrasto(event)"
-               ondrop="soltarArrasto(event, ${index})"
-               ondragend="finalizarArrasto(event)">
-            
-            ${isAtiva ? '<span class="badge-in-use">EM USO</span>' : ''}
-
-            <div class="saved-card-top">
-              <input type="checkbox" ${isSelected ? 'checked' : ''} onchange="toggleSelecao(${c.id}, this.checked)" style="width:16px; height:16px; cursor:pointer;" />
-              <span class="drag-handle" title="Arraste para reposicionar">
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="9" cy="12" r="1"/><circle cx="9" cy="5" r="1"/><circle cx="9" cy="19" r="1"/><circle cx="15" cy="12" r="1"/><circle cx="15" cy="5" r="1"/><circle cx="15" cy="19" r="1"/></svg>
-              </span>
-              <span class="saved-title" onclick="abrirLista(${c.id})">${esc(c.titulo)}</span>
-              <span class="cargo-tag">${c.turno ? c.turno + "º Turno" : "Própria"}</span>
-            </div>
-
-            <div class="saved-date">${dataTexto}</div>
-
-            <div class="saved-grid">
-              ${gridHtml}
-            </div>
-
-            <div class="saved-card-actions">
-              <button class="btn-saved-open" onclick="abrirLista(${c.id})">
-                ${isAtiva ? 'Em Edição' : 'Abrir / Editar'}
-              </button>
-              <button class="btn-saved-icon" onclick="moverItem(${index}, -1)" title="Subir">▲</button>
-              <button class="btn-saved-icon" onclick="moverItem(${index}, 1)" title="Descer">▼</button>
-              <button class="btn-saved-icon" onclick="compartilharListaUnica(${c.id})" title="Compartilhar">
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
-              </button>
-              <button class="btn-saved-icon" onclick="imprimirListaUnica(${c.id})" title="Imprimir">
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
-              </button>
-              <button class="btn-saved-del" onclick="solicitarExclusaoUnica(${c.id})" title="Excluir">
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
-              </button>
-            </div>
-          </div>
-        `;
-      }).join('');
-
-      atualizarBarraSelecao();
-    }
-
-    function iniciarArrasto(e, index) {
-      draggingItemIndex = index;
-      e.target.classList.add('dragging');
-      e.dataTransfer.effectAllowed = 'move';
-    }
-
-    function sobrevoarArrasto(e) {
-      e.preventDefault();
-      e.dataTransfer.dropEffect = 'move';
-    }
-
-    function soltarArrasto(e, targetIndex) {
-      e.preventDefault();
-      if (draggingItemIndex === null || draggingItemIndex === targetIndex) return;
-
-      const item = listas.splice(draggingItemIndex, 1)[0];
-      listas.splice(targetIndex, 0, item);
-      salvarMemoria();
-      renderizarListaSalvas();
-    }
-
-    function finalizarArrasto(e) {
-      e.target.classList.remove('dragging');
-      draggingItemIndex = null;
-    }
-
-    function moverItem(index, direcao) {
-      const novoIndex = index + direcao;
-      if (novoIndex < 0 || novoIndex >= listas.length) return;
-
-      const item = listas.splice(index, 1)[0];
-      listas.splice(novoIndex, 0, item);
-      salvarMemoria();
-      renderizarListaSalvas();
-    }
-
-    function toggleSelecao(id, check) {
-      if (check) selecionados.add(id);
-      else selecionados.delete(id);
-      atualizarBarraSelecao();
-    }
-
-    function alternarSelecionarTodas(marcar) {
-      if (marcar) {
-        listas.forEach(c => selecionados.add(c.id));
-      } else {
-        selecionados.clear();
-      }
-      renderizarListaSalvas();
-    }
-
-    function atualizarBarraSelecao() {
-      const bar = document.getElementById('batchBar');
-      const chkAll = document.getElementById('chkSelectAll');
-      const count = document.getElementById('batchCount');
-
-      if (selecionados.size > 0) {
-        bar.classList.remove('hidden');
-        count.textContent = `${selecionados.size} sel.`;
-        chkAll.checked = (selecionados.size === listas.length && listas.length > 0);
-      } else {
-        bar.classList.add('hidden');
-        chkAll.checked = false;
-      }
-    }
-
-    let acaoExclusaoConfirmada = null;
-
-    function solicitarExclusaoUnica(id) {
-      const c = listas.find(x => x.id === id);
-      if (!c) return;
-
-      document.getElementById('deleteModalTitle').textContent = 'Excluir Lista';
-      document.getElementById('deleteModalMsg').textContent = `Deseja realmente apagar a "${c.titulo}"?`;
-      acaoExclusaoConfirmada = () => {
-        listas = listas.filter(x => x.id !== id);
-        selecionados.delete(id);
-        salvarMemoria();
-        fecharModalDelete();
-
-        if (listaAtivaId === id || listas.length === 0) {
-          mostrarTelaCriacao();
-        } else {
-          renderizarListaSalvas();
-        }
-      };
-      abrirModalDelete();
-    }
-
-    function confirmarExclusaoSelecionadas() {
-      if (selecionados.size === 0) return;
-
-      document.getElementById('deleteModalTitle').textContent = 'Excluir Selecionadas';
-      document.getElementById('deleteModalMsg').textContent = `Deseja excluir ${selecionados.size} lista(s) selecionada(s)?`;
-      acaoExclusaoConfirmada = () => {
-        const ids = Array.from(selecionados);
-        listas = listas.filter(c => !ids.includes(c.id));
-        const excluiuAtiva = ids.includes(listaAtivaId);
-        selecionados.clear();
-        salvarMemoria();
-        fecharModalDelete();
-
-        if (excluiuAtiva || listas.length === 0) {
-          mostrarTelaCriacao();
-        } else {
-          renderizarListaSalvas();
-        }
-      };
-      abrirModalDelete();
-    }
-
-    function abrirModalDelete() {
-      document.getElementById('confirmDeleteModal').classList.add('active');
-      document.getElementById('btnConfirmDeleteAction').onclick = acaoExclusaoConfirmada;
-    }
-
-    function fecharModalDelete() {
-      document.getElementById('confirmDeleteModal').classList.remove('active');
-    }
-
-    const LINHA = '━━━━━━━━━━━━━━━━━━';
-    const NUM_EMOJI = ['1️⃣', '2️⃣', '3️⃣', '4️⃣', '5️⃣', '6️⃣', '7️⃣', '8️⃣', '9️⃣', '🔟'];
-
-    // Dígitos separados por espaço; posições vazias aparecem como "_"
-    function digitosTexto(valor, qtd) {
-      const v = String(valor || '');
-      const out = [];
-      for (let k = 0; k < qtd; k++) out.push(v[k] || '_');
-      return out.join(' ');
-    }
-
-    // Bloco de uma lista. Negrito com *...* (WhatsApp/Telegram); nos demais apps o texto continua legível.
-    function formatarTextoLista(c) {
-      let t = `*${c.titulo}* · ${rotuloLista(c)}\n`;
-      if (c.data) t += `📅 ${c.data}\n`;
-      t += `${LINHA}\n`;
-      cargosDaLista(c).forEach((x, idx) => {
-        t += `${NUM_EMOJI[idx] || (idx + 1) + 'º'} *${x.nome}*\n`;
-        t += `      ▸ ${digitosTexto((c.dados || {})[x.id], x.digitos)}\n\n`;
-      });
-      t += `${LINHA}`;
-      return t;
-    }
-
-    function textoCompartilhamento(lista) {
-      const titulo = lista.length > 1 ? `🗳️ *MEUS NÚMEROS* (${lista.length})` : '🗳️ *MEUS NÚMEROS*';
-      const corpo = lista.map(formatarTextoLista).join('\n\n');
-      return `${titulo}\n\n${corpo}\nℹ️ Confira sempre o número na urna antes de confirmar.`;
-    }
-
-    function abrirCompartilharAtual() {
-      if (!listaAtivaId) return;
-      const c = listas.find(x => x.id === listaAtivaId);
-      if (!c) return;
-      c.dados = coletarDadosForm(c.dados);
-      salvarMemoria();
-      pedirFormatoCompartilhar([c]);
-    }
-
-    function compartilharListaUnica(id) {
-      const c = listas.find(x => x.id === id);
-      if (!c) return;
-      pedirFormatoCompartilhar([c]);
-    }
-
-    function compartilharSelecionadas() {
-      if (selecionados.size === 0) return;
-      const lista = listas.filter(c => selecionados.has(c.id));
-      pedirFormatoCompartilhar(lista);
-    }
-
-
-    /* ---------- GERADOR DE PDF (sem bibliotecas, A4, Helvetica) ---------- */
-    const PDF = {
-      mm: (v) => (v * 72 / 25.4).toFixed(2),
-      cor: (hex) => {
-        const n = parseInt(hex.slice(1), 16);
-        return [(n >> 16) & 255, (n >> 8) & 255, n & 255].map(v => (v / 255).toFixed(3)).join(' ');
-      },
-      str: (t) => {
-        let o = '';
-        for (const ch of String(t == null ? '' : t)) {
-          const c = ch.codePointAt(0);
-          if (c === 0xFE0F || c === 0x200D) continue;
-          const troca = { 0x2013: '-', 0x2014: '-', 0x2018: "'", 0x2019: "'", 0x201C: '"', 0x201D: '"', 0x2026: '...', 0x2022: '-' }[c];
-          if (troca) { o += troca; continue; }
-          const b = (c > 255 || (c >= 0x80 && c <= 0x9F) || c < 32) ? '?' : ch;
-          o += (b === '\\' || b === '(' || b === ')') ? '\\' + b : b;
-        }
-        return o;
-      }
-    };
-
-    function pdfPagina() {
-      const ops = [];
-      const P = (x, y) => PDF.mm(x) + ' ' + PDF.mm(297 - y);
-      return {
-        ops,
-        rect(x, y, w, h, r, o) {
-          const k = 0.5523 * r;
-          const pts = [];
-          pts.push(P(x + r, y) + ' m');
-          pts.push(P(x + w - r, y) + ' l');
-          pts.push(P(x + w - r + k, y) + ' ' + P(x + w, y + r - k) + ' ' + P(x + w, y + r) + ' c');
-          pts.push(P(x + w, y + h - r) + ' l');
-          pts.push(P(x + w, y + h - r + k) + ' ' + P(x + w - r + k, y + h) + ' ' + P(x + w - r, y + h) + ' c');
-          pts.push(P(x + r, y + h) + ' l');
-          pts.push(P(x + r - k, y + h) + ' ' + P(x, y + h - r + k) + ' ' + P(x, y + h - r) + ' c');
-          pts.push(P(x, y + r) + ' l');
-          pts.push(P(x, y + r - k) + ' ' + P(x + r - k, y) + ' ' + P(x + r, y) + ' c');
-          let pre = '';
-          if (o.fill) pre += PDF.cor(o.fill) + ' rg ';
-          if (o.stroke) pre += PDF.cor(o.stroke) + ' RG ' + PDF.mm(o.lw || 0.3) + ' w ';
-          ops.push(pre + pts.join(' ') + ' h ' + (o.fill && o.stroke ? 'B' : (o.fill ? 'f' : 'S')));
-        },
-        linha(x1, y1, x2, y2, lw, cor, tracejada) {
-          ops.push(PDF.cor(cor) + ' RG ' + PDF.mm(lw) + ' w ' + (tracejada ? '[' + PDF.mm(1.2) + ' ' + PDF.mm(1) + '] 0 d ' : '[] 0 d ') +
-            P(x1, y1) + ' m ' + P(x2, y2) + ' l S [] 0 d');
-        },
-        texto(x, y, t, tam, negrito, cor, espaco) {
-          ops.push('BT /' + (negrito ? 'F2' : 'F1') + ' ' + tam + ' Tf ' + PDF.cor(cor) + ' rg ' +
-            (espaco || 0) + ' Tc ' + P(x, y) + ' Td (' + PDF.str(t) + ') Tj ET');
-        }
-      };
-    }
-
-    // Largura aproximada para decidir redução de fonte (não usada em alinhamento)
-    function larguraAprox(t, tam) { return String(t).length * tam * 0.6 * 25.4 / 72; }
-
-    function pdfDigitos(pg, direitaX, topoY, valor, qtd, w, h, gap, tam, lw) {
-      const v = String(valor || '');
-      for (let k = qtd - 1; k >= 0; k--) {
-        const x = direitaX - (qtd - k) * w - (qtd - 1 - k) * gap;
-        pg.rect(x, topoY, w, h, w * 0.14, { fill: '#f1f5f9', stroke: '#0f172a', lw });
-        if (/\d/.test(v[k] || '')) {
-          const larg = 0.556 * tam * 25.4 / 72;           // dígitos Helvetica têm largura fixa (556)
-          const capH = 0.72 * tam * 25.4 / 72;
-          pg.texto(x + (w - larg) / 2, topoY + h / 2 + capH / 2, v[k], tam, true, '#0f172a');
-        }
-      }
-    }
-
-    function pdfCabecalho(pg, titulo, sub, turno) {
-      pg.texto(10, 16, 'URNAPAD', 8.5, true, '#475569', 1.6);
-      const tam = larguraAprox(titulo, 22) > 135 ? 15 : 22;
-      pg.texto(10, 26, titulo, tam, true, '#0f172a');
-      if (sub) pg.texto(10, 32, sub, 9, false, '#475569');
-      if (turno) {
-        const larg = 4754 * 9 / 1000 * 25.4 / 72;          // "1º TURNO" em Helvetica-Bold 9pt
-        const w = larg + 7;
-        pg.rect(200 - w, 11, w, 6.5, 3.25, { stroke: '#0f172a', lw: 0.4 });
-        pg.texto(200 - w + 3.5, 15.2, turno + 'º TURNO', 9, true, '#0f172a');
-      }
-      pg.linha(10, 36, 200, 36, 0.6, '#0f172a');
-    }
-
-    function pdfRodape(pg, y, texto) {
-      const agora = new Date().toLocaleDateString('pt-BR') + ' ' + new Date().toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' });
-      pg.linha(10, y, 200, y, 0.3, '#94a3b8', true);
-      pg.texto(10, y + 5, texto + '  ·  Impresso em ' + agora, 8, false, '#64748b');
-    }
-
-    function pdfFolhaIndividual(c) {
-      let pg = pdfPagina();
-      const paginas = [pg];
-      const sub = `Votação ${TIPOS[c.tipo].nome.toLowerCase()}${c.data ? '  ·  ' + c.data : ''}`;
-      pdfCabecalho(pg, c.titulo, sub, c.turno);
-      let y = 44;
-      cargosDaLista(c).forEach((x, idx) => {
-        if (y + 29 > 258) { pg = pdfPagina(); paginas.push(pg); pdfCabecalho(pg, c.titulo, sub, c.turno); y = 44; }
-        pg.rect(10, y, 190, 29, 3, { stroke: '#0f172a', lw: 0.4 });
-        pg.rect(16, y + 9.75, 9.5, 9.5, 4.75, { fill: '#0f172a' });
-        const ordem = (idx + 1) + 'º';
-        pg.texto(16 + (9.5 - 921 * 11 / 1000 * 25.4 / 72) / 2, y + 14.5 + 1.4, ordem, 11, true, '#ffffff');
-        const muitos = x.digitos > 5, sobra = 194 - 33 - x.digitos * (muitos ? 11 : 16.5);
-        pg.texto(30.5, y + 13, x.nome, Math.min(15, 15 * sobra / larguraAprox(x.nome, 15)), true, '#0f172a');
-        pg.texto(30.5, y + 19.5, x.digitos + (x.digitos === 1 ? ' dígito' : ' dígitos'), 8.5, false, '#64748b');
-        if (muitos) pdfDigitos(pg, 194, y + 8, (c.dados || {})[x.id], x.digitos, 9.5, 13, 1.5, 18, 0.5);
-        else pdfDigitos(pg, 194, y + 5.5, (c.dados || {})[x.id], x.digitos, 14, 18, 2.5, 25, 0.5);
-        y += 35;
-      });
-      paginas.forEach((p) => pdfRodape(p, 262, rodapeLista(c)));
-      return paginas;
-    }
-
-    const rodapeLista = (c) => c.tipo === 'outra' ? 'Anotação pessoal, na ordem escolhida' : 'Ordem de votação na urna eletrônica';
-
-    function pdfMini(pg, x, y, c) {
-      const cargos = cargosDaLista(c);
-      const h = 10 + cargos.length * 9.6 + 8;
-      pg.rect(x, y, 92, h, 3, { stroke: '#0f172a', lw: 0.4 });
-      pg.texto(x + 4, y + 7, c.titulo.length > 22 ? c.titulo.slice(0, 21) + '...' : c.titulo, 11, true, '#0f172a');
-      if (c.turno) pg.texto(x + 92 - 4 - 4754 * 8 / 1000 * 25.4 / 72, y + 6.8, c.turno + 'º TURNO', 8, true, '#475569');
-      pg.linha(x + 4, y + 10, x + 88, y + 10, 0.25, '#cbd5e1');
-      cargos.forEach((cg, i) => {
-        const ry = y + 12 + i * 9.6;
-        pg.texto(x + 4, ry + 5.6, cg.curto, 8.5, true, '#0f172a');
-        if (cg.digitos > 5) pdfDigitos(pg, x + 88, ry + 0.5, (c.dados || {})[cg.id], cg.digitos, 4.6, 7, 0.8, 10, 0.3);
-        else pdfDigitos(pg, x + 88, ry, (c.dados || {})[cg.id], cg.digitos, 6.5, 8, 1.2, 12, 0.3);
-      });
-      if (c.data) pg.texto(x + 4, y + h - 3, c.data, 7, false, '#64748b');
-      return h;
-    }
-
-    function pdfFolhaLote(lista) {
-      const paginas = [];
-      let pg = pdfPagina();
-      pdfCabecalho(pg, lista.length + ' listas', '', 0);
-      paginas.push(pg);
-      let y = 44, col = 0, alturaLinha = 0;
-      for (const c of lista) {
-        const h = 10 + cargosDaLista(c).length * 9.6 + 8;
-        if (col === 0 && y + h > 268) {
-          pg = pdfPagina(); paginas.push(pg); y = 12;
-        }
-        pdfMini(pg, 10 + col * 98, y, c);
-        alturaLinha = Math.max(alturaLinha, h);
-        col++;
-        if (col === 2) { col = 0; y += alturaLinha + 6; alturaLinha = 0; }
-      }
-      paginas.forEach((p) => pdfRodape(p, 285, 'Confira sempre o número na urna antes de confirmar'));
-      return paginas;
-    }
-
-    // Monta o arquivo PDF (string binária, 1 caractere = 1 byte)
-    function montarPdf(paginas) {
-      const objs = [];
-      const add = (conteudo) => { objs.push(conteudo); return objs.length; };
-      add('<< /Type /Catalog /Pages 2 0 R >>');
-      add('');
-      add('<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>');
-      add('<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>');
-      const kids = [];
-      paginas.forEach((pg) => {
-        const stream = pg.ops.join('\n');
-        const idC = add('<< /Length ' + stream.length + ' >>\nstream\n' + stream + '\nendstream');
-        const idP = add('<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents ' + idC + ' 0 R >>');
-        kids.push(idP + ' 0 R');
-      });
-      objs[1] = '<< /Type /Pages /Count ' + kids.length + ' /Kids [' + kids.join(' ') + '] >>';
-      let out = '%PDF-1.4\n';
-      const offsets = [];
-      objs.forEach((o, i) => { offsets.push(out.length); out += (i + 1) + ' 0 obj\n' + o + '\nendobj\n'; });
-      const xref = out.length;
-      out += 'xref\n0 ' + (objs.length + 1) + '\n0000000000 65535 f \n';
-      offsets.forEach((off) => { out += String(off).padStart(10, '0') + ' 00000 n \n'; });
-      out += 'trailer\n<< /Size ' + (objs.length + 1) + ' /Root 1 0 R >>\nstartxref\n' + xref + '\n%%EOF';
-      return out;
-    }
-
-    function gerarPdf(lista) {
-      const paginas = lista.length === 1 ? pdfFolhaIndividual(lista[0]) : pdfFolhaLote(lista);
-      return montarPdf(paginas);
-    }
-
-    async function compartilharPdf(lista) {
-      const bin = gerarPdf(lista);
-      const dataHoje = new Date().toISOString().slice(0, 10);
-      const slug = lista.length === 1
-        ? lista[0].titulo.normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-zA-Z0-9]+/g, '_').replace(/^_|_$/g, '').toLowerCase() || 'lista'
-        : 'listas';
-      const nome = `${slug}_${dataHoje}.pdf`;
-      try {
-        const cap = window.Capacitor && window.Capacitor.Plugins;
-        if (cap && cap.Filesystem && cap.Share) {
-          const arq = await cap.Filesystem.writeFile({ path: nome, data: btoa(bin), directory: 'CACHE' });
-          await cap.Share.share({ title: 'Urnapad', files: [arq.uri], dialogTitle: 'Compartilhar PDF' });
-          return;
-        }
-        // Fora do app (navegador): abre o PDF em nova aba
-        const bytes = Uint8Array.from(bin, ch => ch.charCodeAt(0));
-        window.open(URL.createObjectURL(new Blob([bytes], { type: 'application/pdf' })), '_blank');
-      } catch (err) {
-        if (!/cancel/i.test(String((err && err.message) || err))) {
-          mostrarCustomAlert('Erro', 'Não foi possível gerar ou compartilhar o PDF.', 'red');
-        }
-      }
-    }
-
-    /* ---------- ESCOLHA DE FORMATO (texto ou PDF) ---------- */
-    let listaParaCompartilhar = null;
-    function pedirFormatoCompartilhar(lista) {
-      listaParaCompartilhar = lista;
-      document.getElementById('formatoModalMsg').textContent =
-        lista.length === 1 ? `"${lista[0].titulo}"` : `${lista.length} listas selecionadas`;
-      document.getElementById('formatoModal').classList.add('active');
-    }
-    function fecharModalFormato() {
-      document.getElementById('formatoModal').classList.remove('active');
-      listaParaCompartilhar = null;
-    }
-    function escolherFormato(tipo) {
-      const lista = listaParaCompartilhar;
-      fecharModalFormato();
-      if (!lista) return;
-      if (tipo === 'pdf') compartilharPdf(lista);
-      else dispararCompartilhar(textoCompartilhamento(lista));
-    }
-
-    let textoParaCopiar = '';
-    // Abre o menu de compartilhamento do Android (todos os apps instalados); cai no modal só se não houver suporte
-    function dispararCompartilhar(texto) {
-      textoParaCopiar = texto;
-      const S = window.Capacitor && window.Capacitor.Plugins && window.Capacitor.Plugins.Share;
-      const aoFalhar = (err) => {
-        if (err && /cancel/i.test(String(err.message || err))) return; // usuário fechou o menu
-        mostrarModalShare(texto);
-      };
-      if (S) {
-        S.share({ title: 'Urnapad', text: texto, dialogTitle: 'Compartilhar lista' }).catch(aoFalhar);
-      } else if (navigator.share) {
-        navigator.share({ title: 'Urnapad', text: texto }).catch(aoFalhar);
-      } else {
-        mostrarModalShare(texto);
-      }
-    }
-
-    function mostrarModalShare(texto) {
-      const waUrl = `https://api.whatsapp.com/send?text=${encodeURIComponent(texto)}`;
-      document.getElementById('btnWhatsApp').setAttribute('href', waUrl);
-      document.getElementById('shareModal').classList.add('active');
-    }
-
-    function fecharModalShare() {
-      document.getElementById('shareModal').classList.remove('active');
-    }
-
-    function copiarTextoCompartilhar() {
-      if (navigator.clipboard) {
-        navigator.clipboard.writeText(textoParaCopiar).then(() => {
-          mostrarCustomAlert('Copiado!', 'Texto copiado para a área de transferência.');
-          fecharModalShare();
-        });
-      } else {
-        mostrarCustomAlert('Aviso', 'Não foi possível copiar automaticamente.');
-        fecharModalShare();
-      }
-    }
-
-    // No Android a WebView ignora window.print(): usa o plugin nativo que abre o gerenciador de impressão
-    function imprimirPagina() {
-      const P = window.Capacitor && window.Capacitor.Plugins && window.Capacitor.Plugins.Print;
-      if (P) {
-        P.print({ name: 'Urnapad' }).catch(() => window.print());
-      } else {
-        window.print();
-      }
-    }
-
-    // Ao voltar da impressão, restaura a tela normal
-    function fimImpressao() { document.body.classList.remove('printing'); }
-    window.addEventListener('afterprint', fimImpressao);
-    window.addEventListener('focus', fimImpressao);
-
-    function digitosHtml(valor, qtd) {
-      const v = String(valor || '');
-      let h = '';
-      for (let k = 0; k < qtd; k++) h += `<span class="ps-d">${/\d/.test(v[k] || '') ? v[k] : ''}</span>`;
-      return h;
-    }
-
-    function rodapeFolha(extra) {
-      const agora = new Date().toLocaleDateString('pt-BR') + ' às ' + new Date().toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' });
-      return `<div class="ps-foot"><span>${extra}</span><span>Impresso em ${agora}</span></div>`;
-    }
-
-    // Folha cheia (1 lista por página)
-    function folhaLista(c) {
-      const linhas = cargosDaLista(c).map((x, idx) => `
-        <div class="ps-row">
-          <div class="ps-order">${idx + 1}º</div>
-          <div class="ps-cargo">${esc(x.nome)}<span class="ps-sub">${x.digitos} ${x.digitos === 1 ? "dígito" : "dígitos"}</span></div>
-          <div class="ps-digits${x.digitos > 5 ? " ps-muitos" : ""}">${digitosHtml((c.dados || {})[x.id], x.digitos)}</div>
-        </div>`).join('');
-      return `
-        <section class="ps-page">
-          <div class="ps-head">
-            <div>
-              <div class="ps-brand">Urnapad</div>
-              <div class="ps-title">${esc(c.titulo)}</div>
-            </div>
-            <div class="ps-meta">
-              ${c.turno ? `<div class="ps-turno">${c.turno}º TURNO</div>` : ""}
-              <div>Votação ${TIPOS[c.tipo].nome.toLowerCase()}</div>
-              <div>${esc(c.data || '')}</div>
-            </div>
-          </div>
-          ${linhas}
-          ${rodapeFolha(rodapeLista(c))}
-        </section>`;
-    }
-
-    // Cartão compacto (várias listas por página)
-    function miniLista(c) {
-      const linhas = cargosDaLista(c).map(x => `
-        <div class="ps-mini-row">
-          <span class="ps-mini-cargo">${esc(x.curto)}</span>
-          <span class="ps-digits${x.digitos > 5 ? " ps-muitos" : ""}">${digitosHtml((c.dados || {})[x.id], x.digitos)}</span>
-        </div>`).join('');
-      return `
-        <div class="ps-mini">
-          <div class="ps-mini-head">
-            <span class="ps-mini-title">${esc(c.titulo)}</span>
-            <span class="ps-mini-turno">${c.turno ? c.turno + "º TURNO" : ""}</span>
-          </div>
-          ${linhas}
-          <div class="ps-mini-date">${esc(c.data || '')}</div>
-        </div>`;
-    }
-
-    function imprimirFolha(html) {
-      fecharDrawer();
-      document.getElementById('printArea').innerHTML = html;
-      document.body.classList.add('printing');
-      setTimeout(imprimirPagina, 150);
-    }
-
-    function imprimirListaAtual() {
-      if (!listaAtivaId) return;
-      const c = listas.find(x => x.id === listaAtivaId);
-      if (!c) return;
-      imprimirFolha(folhaLista(Object.assign({}, c, { dados: coletarDadosForm(c.dados) })));
-    }
-
-    function imprimirListaUnica(id) {
-      const c = listas.find(x => x.id === id);
-      if (c) imprimirFolha(folhaLista(c));
-    }
-
-    function imprimirSelecionadas() {
-      if (selecionados.size === 0) return;
-      const lista = listas.filter(c => selecionados.has(c.id));
-      if (lista.length === 1) { imprimirFolha(folhaLista(lista[0])); return; }
-      imprimirFolha(`
-        <section class="ps-page">
-          <div class="ps-head">
-            <div>
-              <div class="ps-brand">Urnapad</div>
-              <div class="ps-title">${lista.length} listas</div>
-            </div>
-          </div>
-          <div class="ps-grid">${lista.map(miniLista).join('')}</div>
-          ${rodapeFolha('Confira sempre o número na urna antes de confirmar')}
-        </section>`);
-    }
-
-    /* EXPORTAÇÃO E IMPORTAÇÃO NATIVAS (CAPACITOR SHARE + GAVETA ANDROID) */
-    async function exportarBackup() {
-      if (listas.length === 0) {
-        mostrarCustomAlert('Aviso', 'Nenhuma lista salva para exportar.', 'blue');
-        return;
-      }
-
-      const dadosJson = JSON.stringify(listas, null, 2);
-      const dataHoje = new Date().toISOString().slice(0, 10);
-      const nomeArquivo = `urnapad_backup_${dataHoje}.json`;
-
-      try {
-        // Integração Capacitor Nativa
-        if (window.Capacitor && window.Capacitor.Plugins) {
-          const { Filesystem, Share } = window.Capacitor.Plugins;
-          
-          let fileUri = '';
-          if (Filesystem) {
-            const savedFile = await Filesystem.writeFile({
-              path: nomeArquivo,
-              data: dadosJson,
-              directory: 'CACHE',
-              encoding: 'utf8'
-            });
-            fileUri = savedFile.uri;
-          }
-
-          if (Share) {
-            await Share.share({
-              title: 'Salvar Backup da Lista',
-              text: 'Selecione onde deseja salvar o backup:',
-              url: fileUri,
-              dialogTitle: 'Salvar ou Compartilhar Backup'
-            });
-            return;
-          }
-        }
-
-        // Web Share API com Arquivo
-        if (navigator.share) {
-          const file = new File([dadosJson], nomeArquivo, { type: 'application/json' });
-          if (navigator.canShare && navigator.canShare({ files: [file] })) {
-            await navigator.share({
-              files: [file],
-              title: 'Salvar Backup',
-              text: 'Selecione o local para salvar o seu arquivo:'
-            });
-            return;
-          }
-        }
-
-        mostrarCustomAlert('Aviso', 'Abra a permissão de compartilhamento do seu sistema.', 'blue');
-      } catch (err) {
-        if (err.name !== 'AbortError') {
-          console.error(err);
-        }
-      }
-    }
-
-    function acionarImportarArquivo() {
-      const input = document.getElementById('importFileInput');
-      input.value = '';
-      input.click();
-    }
-
-    let importPendente = null;
-
-    function processarArquivoImportado(e) {
-      const file = e.target.files[0];
-      if (!file) return;
-
-      const reader = new FileReader();
-      reader.onload = (event) => {
-        let lista = [];
-        try {
-          lista = normalizarLista(JSON.parse(event.target.result));
-        } catch (err) {
-          mostrarCustomAlert('Erro de Leitura', 'Não foi possível ler o arquivo selecionado.', 'red');
-          return;
-        }
-        if (lista.length === 0) {
-          mostrarCustomAlert('Arquivo Inválido', 'O arquivo selecionado não contém listas válidas.', 'red');
-          return;
-        }
-        if (listas.length === 0) {
-          importPendente = lista;
-          confirmarImportacao('substituir');
-          return;
-        }
-        importPendente = lista;
-        document.getElementById('importModalMsg').textContent =
-          `O arquivo tem ${lista.length} lista(s) e você já tem ${listas.length} salva(s). O que deseja fazer?`;
-        document.getElementById('importModal').classList.add('active');
-      };
-      reader.readAsText(file);
-    }
-
-    function fecharModalImport() {
-      document.getElementById('importModal').classList.remove('active');
-      importPendente = null;
-    }
-
-    function confirmarImportacao(modo) {
-      const lista = importPendente;
-      document.getElementById('importModal').classList.remove('active');
-      importPendente = null;
-      if (!lista) return;
-
-      let adicionadas = lista.length;
-      if (modo === 'mesclar') {
-        const ids = new Set(listas.map(c => c.id));
-        const novas = lista.filter(c => !ids.has(c.id));
-        adicionadas = novas.length;
-        listas = listas.concat(novas);
-      } else {
-        // guarda cópia das atuais antes de substituir
-        if (listas.length > 0) Storage.set('listas_db_antes_import', JSON.stringify(listas));
-        listas = lista;
-      }
-      selecionados.clear();
-      salvarMemoria();
-      renderizarListaSalvas();
-      abrirLista(listas[0].id);
-      mostrarCustomAlert('Backup Importado', modo === 'mesclar'
-        ? `${adicionadas} lista(s) adicionada(s). As repetidas foram ignoradas.`
-        : `${listas.length} lista(s) restaurada(s).`);
-    }
-
-    function alternarTema() {
-      const b = document.body;
-      const novo = b.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
-      b.setAttribute('data-theme', novo);
-      Storage.set('urnapad_theme', novo);
-      pintarBarras(novo);
-    }
-
-    const tSalvo = Storage.get('urnapad_theme') || 'dark';
-    document.body.setAttribute('data-theme', tSalvo);
-    // Barras do Android na cor do tema
-    function pintarBarras(tema) { const P = nativo(); if (P && P.barras) P.barras({ escuro: tema !== 'light', cor: tema === 'light' ? '#f8fafc' : '#090d16' }).catch(() => {}); }
-    pintarBarras(tSalvo);
-
-
-    /* ---------- SOBRE O APP / ATUALIZAÇÃO ---------- */
-    const FASE_APP = 'beta';
-    const BUILD_DATE = '__BUILD_DATE__';           // preenchido pelo build.sh
-    const CHANGELOG = [
-      {"v": "2.1", "d": "16/12/2026", "itens": ["O Urnapad agora se atualiza sozinho: baixa a versão nova e instala quando você sai do app, sem interromper.", "Tela Sobre refeita, com o que o app faz, o histórico de versões e os links."]},
-      {"v": "2.0", "d": "16/12/2026", "itens": ["Novo nome: Urnapad, com ícone e cores próprios.", "Tipo de votação: geral, municipal ou personalizada, com os cargos e os dígitos que você quiser.", "Cada número é guardado na hora em que você digita.", "Número com espaço vazio no meio não se junta mais."]},
-      {"v": "1.9", "d": "05/10/2026", "itens": ["Textos de privacidade revisados."]},
-      {"v": "1.8", "d": "05/10/2026", "itens": ["Tela Sobre, com as informações da versão."]},
-      {"v": "1.7", "d": "05/10/2026", "itens": ["Compartilhar em PDF, além do texto."]},
-      {"v": "1.6", "d": "05/10/2026", "itens": ["Compartilhar pelo menu do Android, com qualquer aplicativo."]},
-      {"v": "1.5", "d": "05/10/2026", "itens": ["Folha de impressão em A4, uma lista por página ou várias."]},
-      {"v": "1.3", "d": "05/10/2026", "itens": ["Campos mais fáceis de corrigir e botão para limpar cada cargo."]},
-      {"v": "1.0", "d": "04/10/2026", "itens": ["Primeira versão: listas por turno, backup em arquivo, tema claro e escuro."]}
-    ];
-    let infoApp = null;
-
-    function linhaSobre(rotulo, valor) {
-      return `<div class="about-row"><span>${esc(rotulo)}</span><span>${esc(valor)}</span></div>`;
-    }
-
-    async function carregarInfoApp() {
-      const P = nativo();
-      if (P) { try { infoApp = await P.getInfo(); } catch (err) { infoApp = null; } }
-      const versao = infoApp ? infoApp.versionName : CHANGELOG[0].v;
-      document.getElementById('drawerVer').textContent = 'v' + versao;
-      // Acabou de ser atualizado: conta uma vez só
-      const antes = Storage.get('urnapad_versao');
-      if (infoApp) {
-        if (antes && antes !== versao) faixa(`Urnapad atualizado para a ${versao}.`, 'Ver o que mudou', () => { faixa(''); abrirSobre(); });
-        Storage.set('urnapad_versao', versao);
-      }
-      return infoApp;
-    }
-
-    async function abrirSobre() {
-      fecharDrawer();
-      const info = infoApp || await carregarInfoApp();
-      const versao = info ? info.versionName : CHANGELOG[0].v;
-      document.getElementById('sobreVersao').textContent = `Versão ${versao} ${FASE_APP}`;
-      document.getElementById('aboutChangelog').innerHTML = CHANGELOG.map((c, i) => `<details${i ? '' : ' open'}><summary><b>${c.v}</b>${c.v === versao ? '<span class="sobre-atual">Atual</span>' : ''}<time>${c.d}</time></summary><ul>${c.itens.map(t => `<li>${esc(t)}</li>`).join('')}</ul></details>`).join('');
-      document.getElementById('sobreTec').innerHTML =
-        linhaSobre('Versão', versao + (info ? ` (${info.versionCode})` : '')) +
-        linhaSobre('Compilado em', BUILD_DATE.indexOf('__') === 0 ? '—' : BUILD_DATE) +
-        linhaSobre('Origem', info ? (info.updateEnabled ? 'Baixado do site' : 'Google Play') : 'Navegador') +
-        (info ? linhaSobre('Android', `${info.androidVersion} (API ${info.sdk})`) + linhaSobre('Aparelho', info.device) : '') +
-        linhaSobre('Listas guardadas', String(listas.length));
-      const tela = document.getElementById('aboutModal');
-      tela.classList.add('active');
-      tela.scrollTop = 0;
-      acompanharAtualizacao();
-    }
-
-    function fecharSobre() { document.getElementById('aboutModal').classList.remove('active'); }
-
-    /* ---------- atualização automática (o trabalho é feito no lado nativo) ---------- */
-    function faixa(texto, botao, acao) {
-      const f = document.getElementById('faixaAtu'), b = f.querySelector('button');
-      f.hidden = !texto;
-      if (!texto) return;
-      f.querySelector('span').textContent = texto;
-      b.textContent = botao;
-      b.onclick = acao;
-    }
-
-    function ligarAtualizacao(v) { const P = nativo(); if (P) P.ligarAtualizacao({ ligada: v }).then(acompanharAtualizacao).catch(() => {}); }
-
-    function procurarAtualizacao() { const P = nativo(); if (P) { if (listaAtivaId) guardarAtual(); P.procurarAtualizacao().then(acompanharAtualizacao).catch(() => {}); } }
-
-    let acompanhando = 0;
-    async function acompanharAtualizacao() {
-      const P = nativo();
-      clearTimeout(acompanhando);
-      if (!P || !P.atualizacao) return;
-      let a;
-      try { a = await P.atualizacao(); } catch (err) { return; }
-      if (!a.tem) return;
-      const v = a.versao, FALA = {
-        procurando: 'Procurando versão nova…', baixando: `Baixando a versão ${v}: ${a.progresso}%`, instalando: `Instalando a versão ${v}. O app fecha e já pode ser aberto de novo.`,
-        pronta: `Versão ${v} pronta. Ela é instalada quando você sair do app.`, permitir: `Versão ${v} baixada. Falta permitir que o Urnapad instale atualizações.`,
-        atualizado: 'Você está com a versão mais nova.', sem_conexao: 'Sem conexão com a internet agora. O app continua funcionando.', falhou: 'A instalação não terminou. Tente de novo.'
-      };
-      document.getElementById('sobreAtualizar').hidden = false;
-      document.getElementById('sobreRede').hidden = false;
-      document.getElementById('atuLigada').checked = a.ligada;
-      document.getElementById('atuTexto').textContent = FALA[a.fase] || (a.ligada ? 'O Urnapad confere sozinho se há versão nova.' : 'Atualização automática desligada.');
-      const barra = document.getElementById('atuBarra'), bt = document.getElementById('atuBotao');
-      barra.hidden = a.fase !== 'baixando';
-      barra.firstElementChild.style.width = a.progresso + '%';
-      bt.disabled = ['procurando', 'baixando', 'instalando'].includes(a.fase);
-      bt.textContent = a.fase === 'pronta' ? 'Instalar agora' : a.fase === 'permitir' ? 'Permitir e instalar' : a.fase === 'falhou' ? 'Tentar de novo' : 'Procurar atualização';
-      // Na tela principal só aparece quando depende da pessoa
-      if (a.fase === 'permitir') faixa(`Versão ${v} pronta para instalar.`, 'Permitir', procurarAtualizacao);
-      else if (a.fase === 'pronta' && infoApp && infoApp.sdk < 31) faixa(`Versão ${v} pronta.`, 'Instalar', procurarAtualizacao);
-      if (bt.disabled || document.getElementById('aboutModal').classList.contains('active')) acompanhando = setTimeout(acompanharAtualizacao, bt.disabled ? 500 : 2500);
-    }
-    setTimeout(acompanharAtualizacao, 6000);   // dá tempo de conferir e baixar
-    document.addEventListener('visibilitychange', () => { if (!document.hidden) setTimeout(acompanharAtualizacao, 5000); });
-
-    carregarInfoApp();
-
-    // Cópia de segurança: se o localStorage vier vazio (dados limpos pelo sistema), tenta recuperar do IndexedDB
-    function restaurarDoIndexedDB() {
-      try {
-        const req = indexedDB.open('UrnapadDB', 1);
-        req.onupgradeneeded = (e) => e.target.result.createObjectStore('dados');
-        req.onsuccess = (e) => {
-          const db = e.target.result;
-          if (!db.objectStoreNames.contains('dados')) return;
-          const get = db.transaction('dados', 'readonly').objectStore('dados').get('listas_db');
-          get.onsuccess = () => {
-            if (listas.length > 0 || !get.result) return;
-            let lista = [];
-            try { lista = normalizarLista(JSON.parse(get.result)); } catch (err) { return; }
-            if (lista.length === 0) return;
-            listas = lista;
-            salvarMemoria();
-            abrirLista(listas[0].id);
-            mostrarCustomAlert('Listas Recuperadas', `${listas.length} lista(s) restaurada(s) da cópia de segurança.`, 'blue');
-          };
-        };
-      } catch (err) {}
-    }
-
-    // Botão voltar do Android: devolve true se havia algo para fechar
-    window.voltarApp = function () {
-      if (document.getElementById('aboutModal').classList.contains('active')) { fecharSobre(); return true; }
-      const abertas = document.querySelectorAll('.modal.active');
-      if (abertas.length) { abertas.forEach(m => m.classList.remove('active')); return true; }
-      if (document.getElementById('drawer').classList.contains('active')) { fecharDrawer(); return true; }
-      if (editandoId) { abrirLista(editandoId); return true; }
-      if (!listaAtivaId && listas.length) { abrirLista(listas[0].id); return true; }
-      return false;
-    };
-
-    // Abre a cópia mais nova: a do navegador interno ou a do lado nativo
-    async function iniciar() {
-      const P = nativo();
-      if (P && P.ler) {
-        try {
-          const copia = JSON.parse((await P.ler()).texto || 'null');
-          if (copia && copia.em > (Number(Storage.get('listas_salvo_em')) || 0)) listas = normalizarLista(JSON.parse(copia.listas));
-        } catch (err) { /* sem cópia nativa: segue com a do navegador */ }
-      }
-      if (listas.length > 0) abrirLista(listas[0].id);
-      else { mostrarTelaCriacao(); restaurarDoIndexedDB(); }
-    }
-    iniciar();
-  </script>
+  <script src="dados.js"></script>
+  <script src="app.js"></script>
 </body>
 </html>

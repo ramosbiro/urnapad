@@ -4,7 +4,7 @@
 set -euo pipefail
 cd "$(dirname "$0")"; REPO=ramosbiro/urnapad; APP="$HOME/urnapad-app"
 V=$(grep -oP 'versionName "\K[^"]+' "$APP/android/app/build.gradle"); COD=$(grep -oP 'versionCode \K\d+' "$APP/android/app/build.gradle")
-grep -q "{\"v\": \"$V\"" index.html || { echo "falta a $V no histórico do app (CHANGELOG do index.html)"; exit 1; }
+python3 -c "import json,sys; sys.exit(json.load(open('ferramentas/novidades.json'))[0]['v']!='$V')" || { echo "falta a $V no topo de ferramentas/novidades.json"; exit 1; }
 grep -q "^## \[$V\]" CHANGELOG.md || { echo "falta a $V no CHANGELOG.md"; exit 1; }
 gh release view "v$V" -R $REPO >/dev/null 2>&1 && { echo "v$V já foi publicada"; exit 1; }
 ./build.sh >/dev/null; A="$HOME/projects/Urnapad-$V.apk"; B=$(ls -d ~/android-sdk/build-tools/* | tail -1)

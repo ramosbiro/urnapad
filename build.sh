@@ -10,7 +10,9 @@ export ANDROID_HOME="${ANDROID_HOME:-$HOME/android-sdk}"
 VERSAO="$(grep -oP 'versionName "\K[^"]+' "$APP/android/app/build.gradle")"
 
 # copia a fonte para o projeto Capacitor carimbando a data da build
-sed "s/__BUILD_DATE__/$(date +%d\\/%m\\/%Y)/" "$SRC/index.html" > "$APP/www/index.html"
+python3 "$SRC/ferramentas/gerar.py"
+cp "$SRC/index.html" "$SRC/dados.js" "$APP/www/"
+sed "s/__BUILD_DATE__/$(date +%Y-%m-%d)/" "$SRC/app.js" > "$APP/www/app.js"
 (cd "$APP" && npx cap sync android)
 
 case "$CANAL" in
@@ -18,7 +20,7 @@ case "$CANAL" in
     (cd "$APP/android" && ./gradlew clean assembleSideloadRelease)
     SAIDA="$APP/android/app/build/outputs/apk/sideload/release/app-sideload-release.apk"
     DEST="$HOME/projects/Urnapad-${VERSAO}.apk"
-    unzip -p "$SAIDA" assets/public/index.html | cmp - "$APP/www/index.html"   # confere que o APK tem a fonte atual
+    for A in index.html app.js dados.js; do unzip -p "$SAIDA" "assets/public/$A" | cmp - "$APP/www/$A"; done   # o APK tem a fonte atual
     ;;
   play)
     (cd "$APP/android" && ./gradlew clean bundlePlayRelease)
