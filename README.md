@@ -1,48 +1,33 @@
-# Colinha Eleitoral
+<div align="center">
 
-Aplicativo Android **independente** para o eleitor anotar e organizar os números de cada cargo antes de votar, na mesma ordem da urna. Funciona sem internet, não coleta dados e permite compartilhar em texto ou PDF e imprimir em A4.
+<img src="docs/assets/og-image.jpg" width="100%" alt="Urnapad: seus números na ordem da urna" />
 
-> **Fase:** Beta · **Versão:** 1.9 (build 10) · **Android 7.0+**
-> Site: <https://ramosbiro.github.io/colinha-eleitoral/> · Política de privacidade: <https://ramosbiro.github.io/colinha-eleitoral/privacidade.html>
+### [⬇️ Baixar para Android](https://github.com/ramosbiro/urnapad/releases/latest) · [🌐 Site](https://ramosbiro.github.io/urnapad/)
 
-O app **não** é oficial, não tem vínculo com a Justiça Eleitoral/TSE, partidos ou candidatos, e não simula a urna nem registra voto.
+</div>
 
-## Recursos
-- Várias colinhas, 1º e 2º turno, ordem personalizada, seleção em lote
-- Campos de dígitos por cargo com avanço automático, substituição fácil e botão de limpar
-- Compartilhar como texto formatado ou PDF (menu nativo do Android)
-- Impressão A4 (individual e em lote) pelo gerenciador de impressão
-- Backup em arquivo (exportar/importar, mesclar ou substituir) e recuperação automática
-- Tela **Sobre** com versão, fase e novidades; atualização interna por APK (distribuição direta)
+**Urnapad** é um app Android **independente** para anotar os números antes de votar, na ordem da urna. É a sua cola eleitoral organizada: funciona sem internet, não coleta dados e sai impressa em A4.
 
-## Estrutura do projeto
-Este repositório contém a **aplicação web** (arquivo único) e os materiais de publicação. O projeto Android/Capacitor que empacota o app fica no repositório irmão [`colinha-eleitoral-android`](https://github.com/ramosbiro/colinha-eleitoral-android).
+> O app **não** é oficial, não tem vínculo com a Justiça Eleitoral, o TSE, partidos ou candidatos, e não simula a urna nem registra voto. O celular não pode entrar na cabine: leve a lista impressa ou no papel.
 
-```
-index.html        # o app inteiro (HTML + CSS + JS, sem dependências)
-build.sh          # gera o APK/AAB usando o projeto Capacitor (~/colinha-app)
-docs/             # site (GitHub Pages) e política de privacidade
-loja/             # textos, ícone, gráfico, capturas e checklist da Google Play
-CHANGELOG.md
-```
+## O que ele faz
+- **Tipo de votação:** geral, municipal ou personalizada, com os cargos e a quantidade de dígitos que você quiser
+- Várias listas, 1º e 2º turno, ordem própria e seleção em lote
+- Compartilha em texto ou PDF pelo menu do Android
+- Imprime em A4, uma lista por folha ou várias
+- Backup em arquivo, com opção de juntar ou substituir
+- Tema claro e escuro
 
-## Como compilar
-Requisitos: Node 20+, JDK 21, Android SDK (variável `ANDROID_HOME`), o projeto `colinha-eleitoral-android` clonado em `~/colinha-app` e uma keystore de release em `~/.colinha-keystore/` (`key.properties` + `.jks`, **nunca versionados**).
-
-```bash
-./build.sh          # APK de distribuição direta (com atualização interna)
-./build.sh play     # AAB para a Google Play (sem REQUEST_INSTALL_PACKAGES)
-```
-Saída em `~/projects/`: `Cola_Eleitoral_Ramos_v<versão>.apk` e `Cola_Eleitoral_Ramos_v<versão>_play.aab`. A versão vem do `build.gradle` do projeto Android (`versionName`/`versionCode`).
-
-## Fluxo de versões
-1. Alterar `index.html`.
-2. Subir `versionCode` e `versionName` em `colinha-eleitoral-android/android/app/build.gradle` e adicionar a entrada no `CHANGELOG.md` e no array `CHANGELOG` do `index.html`.
-3. `./build.sh` (e `./build.sh play` quando for para a loja).
-4. Commit, tag `vX.Y` e *release* no GitHub com o APK anexado.
+## Instalar
+Baixe o APK da [última versão](https://github.com/ramosbiro/urnapad/releases/latest), abra e permita a instalação. Android 7.0 ou mais novo. Versão beta.
 
 ## Privacidade
-Nada é coletado, enviado ou compartilhado pelo app. As colinhas ficam no aparelho. Detalhes em [`docs/privacidade.html`](docs/privacidade.html).
+Nada é coletado nem enviado. As listas ficam no aparelho. [Política completa](https://ramosbiro.github.io/urnapad/privacidade.html).
 
-## Autor
-Leandro Ramos · ramosbiro@gmail.com
+## Código
+`index.html` é o app inteiro (HTML, CSS e JavaScript, sem dependências). O projeto Android que o empacota fica em [urnapad-android](https://github.com/ramosbiro/urnapad-android). `docs/` é o site e `loja/` guarda os textos e as imagens da Google Play. As mudanças estão no [CHANGELOG](CHANGELOG.md).
+
+`./build.sh` gera o APK e `./build.sh play` gera o AAB da loja (Node 20+, JDK 21, Android SDK e chave própria).
+
+---
+Feito por [Leandro Ramos](https://github.com/ramosbiro)

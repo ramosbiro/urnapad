@@ -1,8 +1,8 @@
-# Política de Privacidade — Colinha Eleitoral
+# Política de Privacidade — Urnapad
 
-**Última atualização:** 05 de outubro de 2026
+**Última atualização:** 16 de dezembro de 2026
 
-O **Colinha Eleitoral** ("app") é um aplicativo independente que ajuda o eleitor a anotar e organizar os números que pretende digitar na urna. Esta política explica, de forma direta, como o app trata informações.
+O **Urnapad** ("app") é um aplicativo independente que ajuda o eleitor a anotar e organizar os números que pretende digitar na urna. Esta política explica, de forma direta, como o app trata informações.
 
 ## 1. Resumo
 - O app **não coleta, não envia e não compartilha** dados pessoais com o desenvolvedor nem com terceiros.
@@ -11,7 +11,7 @@ O **Colinha Eleitoral** ("app") é um aplicativo independente que ajuda o eleito
 - O app funciona **sem conexão com a internet**.
 
 ## 2. Dados que você insere
-Os títulos e os números das colinhas ficam salvos localmente (armazenamento do próprio aplicativo no aparelho). O desenvolvedor **não tem acesso** a essas informações. Os números anotados podem, dependendo de como você os usar, refletir suas escolhas de voto; por isso o app **não os transmite a ninguém**.
+Os títulos e os números das listas ficam salvos localmente (armazenamento do próprio aplicativo no aparelho). O desenvolvedor **não tem acesso** a essas informações. Os números anotados podem, dependendo de como você os usar, refletir suas escolhas de voto; por isso o app **não os transmite a ninguém**.
 
 ## 3. Compartilhamento, backup e impressão (ações feitas por você)
 - **Compartilhar** (texto ou PDF): ao tocar em compartilhar, o app abre o menu do Android e entrega o conteúdo ao aplicativo que **você** escolher (por exemplo, WhatsApp ou e-mail). A partir daí, valem as políticas do aplicativo escolhido.
@@ -28,10 +28,10 @@ O app não solicita acesso a contatos, localização, câmera, microfone, fotos 
 O app não é direcionado a menores de 16 anos e não coleta dados de ninguém, inclusive de crianças.
 
 ## 7. Seus direitos (LGPD)
-Como não coletamos dados pessoais, não há dados sob nossa guarda para acessar, corrigir ou excluir. Você controla tudo no próprio aparelho: para apagar as informações, exclua as colinhas no app ou desinstale-o (ou limpe os dados do app nas configurações do Android).
+Como não coletamos dados pessoais, não há dados sob nossa guarda para acessar, corrigir ou excluir. Você controla tudo no próprio aparelho: para apagar as informações, exclua as listas no app ou desinstale-o (ou limpe os dados do app nas configurações do Android).
 
 ## 8. Aviso
-O Colinha Eleitoral **não possui vínculo** com a Justiça Eleitoral, o Tribunal Superior Eleitoral (TSE), partidos políticos ou candidatos. Confira sempre o número do candidato na urna antes de confirmar o voto.
+O Urnapad **não possui vínculo** com a Justiça Eleitoral, o Tribunal Superior Eleitoral (TSE), partidos políticos ou candidatos. Confira sempre o número do candidato na urna antes de confirmar o voto.
 
 ## 9. Alterações desta política
 Podemos atualizar esta política para refletir mudanças no app. A data de atualização estará sempre no topo.

@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <title>Cola Eleitoral Ramos</title>
+  <title>Urnapad</title>
   <style>
     :root {
       --bg: #090d16;
@@ -13,10 +13,10 @@
       --text-muted: #94a3b8;
       --box-border: #2e3b52;
       --box-bg: rgba(255, 255, 255, 0.03);
-      --box-focus: #3b82f6;
-      --badge-bg: rgba(59, 130, 246, 0.15);
-      --badge-txt: #818cf8;
-      --btn-share: #2563eb;
+      --box-focus: #2bb5a3;
+      --badge-bg: rgba(43, 181, 163, 0.15);
+      --badge-txt: #7fe0d2;
+      --btn-share: #0b7a6d;
       --btn-sec-bg: #1e293b;
       --btn-sec-txt: #e2e8f0;
       --drawer-bg: #0f172a;
@@ -24,15 +24,6 @@
       --scrollbar-track: #090d16;
       --scrollbar-thumb: #1e293b;
       --scrollbar-thumb-hover: #334155;
-      
-      /* Cores da Urna SVG no Dark Mode */
-      --urna-body: #0f172a;
-      --urna-screen: #020617;
-      --urna-border: #3b82f6;
-      --urna-screen-border: #2563eb;
-      --urna-key: #94a3b8;
-      --urna-key-white: #f8fafc;
-      --urna-key-white-border: transparent;
     }
 
     [data-theme="light"] {
@@ -43,10 +34,10 @@
       --text-muted: #64748b;
       --box-border: #cbd5e1;
       --box-bg: #f1f5f9;
-      --box-focus: #2563eb;
-      --badge-bg: #e0e7ff;
-      --badge-txt: #4338ca;
-      --btn-share: #2563eb;
+      --box-focus: #0b7a6d;
+      --badge-bg: #d6f2ed;
+      --badge-txt: #0a5f55;
+      --btn-share: #0b7a6d;
       --btn-sec-bg: #f1f5f9;
       --btn-sec-txt: #1e293b;
       --drawer-bg: #ffffff;
@@ -54,15 +45,6 @@
       --scrollbar-track: #f1f5f9;
       --scrollbar-thumb: #cbd5e1;
       --scrollbar-thumb-hover: #94a3b8;
-
-      /* Cores da Urna SVG no Light Mode */
-      --urna-body: #f1f5f9;
-      --urna-screen: #ffffff;
-      --urna-border: #2563eb;
-      --urna-screen-border: #93c5fd;
-      --urna-key: #64748b;
-      --urna-key-white: #ffffff;
-      --urna-key-white-border: #cbd5e1;
     }
 
     * {
@@ -175,7 +157,7 @@
     }
 
     [data-theme="light"] .welcome-hero-box {
-      filter: drop-shadow(0 8px 16px rgba(37, 99, 235, 0.15));
+      filter: drop-shadow(0 8px 16px rgba(11, 122, 109, 0.15));
     }
 
     .welcome-hero-box svg {
@@ -269,7 +251,7 @@
 
     .turno-pill.active {
       border-color: var(--btn-share);
-      background: rgba(37, 99, 235, 0.15);
+      background: rgba(11, 122, 109, 0.15);
     }
 
     [data-theme="light"] .turno-pill.active {
@@ -328,12 +310,30 @@
     }
 
     .card:hover {
-      border-color: rgba(59, 130, 246, 0.5);
+      border-color: rgba(43, 181, 163, 0.5);
     }
 
-    .card.hidden-turno {
-      display: none !important;
-    }
+    button.turno-pill { font-family: inherit; min-width: 0; }
+    .tipos { flex-direction: column; }
+    .tipos .turno-pill { flex-direction: row; justify-content: space-between; align-items: center; gap: 10px; min-height: 46px; padding: 9px 13px; text-align: left; }
+    .tipos .turno-title { font-size: 0.9rem; }
+    .tipos .turno-sub { font-size: 0.74rem; text-align: right; }
+    .cargos-editor { display: flex; flex-direction: column; gap: 8px; }
+    .cargo-linha { display: grid; grid-template-columns: 22px minmax(0, 1fr) 44px; align-items: center; gap: 6px; padding-bottom: 8px; border-bottom: 1px solid var(--card-border); }
+    .cargo-linha .cargo-digitos { grid-column: 2; justify-self: start; }
+    .aviso-cabine { font-size: 0.8rem; line-height: 1.4; color: var(--text-muted); text-align: center; padding: 4px 8px; }
+    .cargos-resumo { font-size: 0.86rem; line-height: 1.5; color: var(--text-main); }
+    .cargo-linha > b { font-size: 0.8rem; color: var(--text-muted); text-align: center; }
+    .cargo-linha .form-input { padding: 10px 11px; font-size: 0.88rem; min-width: 0; width: 100%; min-height: 44px; }
+    .cargo-digitos { display: flex; align-items: center; border: 1.5px solid var(--box-border); border-radius: 10px; overflow: hidden; }
+    .cargo-digitos button { width: 46px; height: 42px; border: 0; background: transparent; color: var(--text-main); font-size: 1.1rem; font-weight: 800; cursor: pointer; }
+    .cargo-digitos span { min-width: 84px; text-align: center; font-size: 0.88rem; font-weight: 800; }
+    .cargo-tirar { width: 44px; height: 44px; border: 0; border-radius: 10px; background: transparent; color: var(--text-muted); font-size: 1.05rem; cursor: pointer; }
+    .btn-add-cargo, .btn-ajustar, .btn-cancelar-ajuste { min-height: 44px; border-radius: 10px; border: 1.5px dashed var(--box-border); background: transparent; color: var(--text-main); font: 700 0.84rem/1.2 inherit; font-family: inherit; cursor: pointer; padding: 8px 14px; }
+    .btn-ajustar { border-style: solid; border-color: var(--card-border); color: var(--text-muted); }
+    .btn-cancelar-ajuste { border-color: transparent; }
+    .muitos .digit-box { flex: 0 1 42px; width: 42px; min-width: 0; padding: 0; }
+    .muitos { gap: 4px; }
 
     .card-header {
       display: flex;
@@ -408,7 +408,7 @@
 
     .digit-box:focus {
       border-color: var(--box-focus);
-      box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.25);
+      box-shadow: 0 0 0 2px rgba(43, 181, 163, 0.25);
     }
 
     /* Bottom Bar */
@@ -431,8 +431,10 @@
       cursor: pointer;
     }
 
+    .bottom-actions { flex-wrap: wrap; }
     .btn-main {
-      flex: 1.3;
+      flex: 1 0 100%;
+      min-height: 44px;
       background: var(--btn-share);
       color: #fff;
     }
@@ -583,7 +585,7 @@
     .btn-batch-print { background: #059669; }
     .btn-batch-del { background: #dc2626; }
 
-    /* Lista de colinhas salvas */
+    /* Lista de listas salvas */
     .saved-list {
       flex: 1;
       overflow-y: auto;
@@ -621,7 +623,7 @@
 
     .saved-card.is-active-card {
       border-color: var(--box-focus);
-      box-shadow: 0 0 0 1.5px rgba(59, 130, 246, 0.35);
+      box-shadow: 0 0 0 1.5px rgba(43, 181, 163, 0.35);
     }
 
     .badge-in-use {
@@ -834,8 +836,8 @@
     }
 
     .modal-icon-blue {
-      background: rgba(59, 130, 246, 0.15);
-      color: #3b82f6;
+      background: rgba(43, 181, 163, 0.15);
+      color: #2bb5a3;
     }
 
     .btn-wa {
@@ -891,6 +893,10 @@
       .ps-mini-cargo { font-size: 8.5pt; font-weight: 600; }
       .ps-mini .ps-digits { gap: 1.2mm; }
       .ps-mini .ps-d { width: 6.5mm; height: 8mm; font-size: 12pt; border-width: 0.3mm; border-radius: 1.2mm; }
+      .ps-muitos .ps-d { width: 9.5mm; height: 13mm; font-size: 18pt; }
+      .ps-muitos { gap: 1.5mm; }
+      .ps-mini .ps-muitos .ps-d { width: 4.6mm; height: 7mm; font-size: 10pt; }
+      .ps-mini .ps-muitos { gap: 0.8mm; }
       .ps-mini-date { font-size: 7pt; color: #64748b; margin-top: 1.5mm; }
     }
   </style>
@@ -903,14 +909,14 @@
   <aside class="drawer" id="drawer">
     <div class="drawer-header">
       <div>
-        <h2>Colinhas Salvas</h2>
-        <span>Gerenciador protegido na memória</span>
+        <h2>Listas Salvas</h2>
+        <span>Guardadas só neste aparelho</span>
       </div>
       <button class="icon-btn" onclick="fecharDrawer()">✕</button>
     </div>
 
     <button class="btn btn-main btn-drawer-create" onclick="mostrarTelaCriacao()">
-      + Criar Nova Colinha
+      + Criar Nova Lista
     </button>
 
     <div class="backup-row">
@@ -946,7 +952,7 @@
       </div>
     </div>
 
-    <!-- Lista de Colinhas Salvas -->
+    <!-- Lista de Listas Salvas -->
     <div class="saved-list" id="savedList"></div>
 
     <button class="btn-about" onclick="abrirSobre()">
@@ -973,7 +979,7 @@
       <div class="modal-icon-circle modal-icon-blue">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
       </div>
-      <h3 style="font-size: 0.95rem; font-weight:800;">Renomear Colinha</h3>
+      <h3 style="font-size: 0.95rem; font-weight:800;">Renomear Lista</h3>
       <input type="text" class="form-input" id="customPromptInput" style="margin-top: 4px;" />
       <div style="display:flex; gap:8px; margin-top:4px;">
         <button class="btn btn-sec" onclick="fecharCustomPrompt()">Cancelar</button>
@@ -989,7 +995,7 @@
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="3 6 5 6 21 6"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg>
       </div>
       <h3 style="font-size: 0.95rem; font-weight:800; color:#ef4444;" id="deleteModalTitle">Confirmar Exclusão</h3>
-      <p style="font-size: 0.8rem; color:var(--text-muted);" id="deleteModalMsg">Deseja realmente apagar esta colinha?</p>
+      <p style="font-size: 0.8rem; color:var(--text-muted);" id="deleteModalMsg">Deseja realmente apagar esta lista?</p>
       <div style="display:flex; gap:8px; margin-top:4px;">
         <button class="btn btn-sec" onclick="fecharModalDelete()">Cancelar</button>
         <button class="btn" style="background:#dc2626; color:#fff;" id="btnConfirmDeleteAction">Sim, Excluir</button>
@@ -1020,7 +1026,7 @@
         <div class="modal-icon-circle modal-icon-blue" style="width:52px;height:52px;">
           <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="6" width="18" height="14" rx="3"/><path d="M8 6V4h8v2"/><line x1="8" y1="11" x2="8.01" y2="11"/><line x1="12" y1="11" x2="12.01" y2="11"/><line x1="16" y1="11" x2="16.01" y2="11"/><line x1="8" y1="15" x2="16" y2="15"/></svg>
         </div>
-        <div class="about-name">Colinha Eleitoral</div>
+        <div class="about-name">Urnapad</div>
         <div class="about-badges">
           <span class="pill pill-ver" id="aboutPillVer">v—</span>
           <span class="pill pill-fase" id="aboutPillFase">Beta</span>
@@ -1039,7 +1045,7 @@
 
       <div class="about-update" id="aboutUpdateBox" hidden>
         <div class="about-sec-title" style="margin-bottom:0;">Atualização</div>
-        <p class="about-note">Escolha o arquivo APK da nova versão no seu aparelho. O app confere se é o mesmo aplicativo e abre o instalador do Android. Suas colinhas são mantidas.</p>
+        <p class="about-note">Escolha o arquivo APK da nova versão no seu aparelho. O app confere se é o mesmo aplicativo e abre o instalador do Android. Suas listas são mantidas.</p>
         <div class="about-status" id="aboutStatus" hidden></div>
         <div style="display:flex; gap:8px;" id="aboutUpdateButtons">
           <button class="btn btn-main" style="flex:1;" onclick="atualizarApp()">Buscar APK e atualizar</button>
@@ -1057,7 +1063,7 @@
 
       <div>
         <div class="about-sec-title">Aviso</div>
-        <p class="about-note">Aplicativo independente de apoio ao eleitor. Não possui vínculo com a Justiça Eleitoral, o TSE, partidos ou candidatos. Funciona sem internet e não coleta nem envia dados: suas colinhas ficam armazenadas apenas no seu aparelho (o Android pode incluí-las no backup da sua conta Google, conforme as configurações do sistema). Confira sempre o número do candidato na urna antes de confirmar.</p>
+        <p class="about-note">Aplicativo independente de apoio ao eleitor. Não possui vínculo com a Justiça Eleitoral, o TSE, partidos ou candidatos. Funciona sem internet e não coleta nem envia dados: suas listas ficam armazenadas apenas no seu aparelho (o Android pode incluí-las no backup da sua conta Google, conforme as configurações do sistema). Confira sempre o número do candidato na urna antes de confirmar.</p>
       </div>
 
       <button class="btn btn-sec" onclick="fecharSobre()">Fechar</button>
@@ -1083,7 +1089,7 @@
   <!-- Modal de Compartilhamento -->
   <div class="modal" id="shareModal">
     <div class="modal-box">
-      <h3 style="font-size: 0.95rem; font-weight:800;">Compartilhar Colinha</h3>
+      <h3 style="font-size: 0.95rem; font-weight:800;">Compartilhar Lista</h3>
       <div style="display:flex; flex-direction:column; gap:8px;">
         <a id="btnWhatsApp" class="btn-wa" target="_blank">Enviar pelo WhatsApp</a>
         <button class="btn btn-sec" onclick="copiarTextoCompartilhar()">Copiar Texto Completo</button>
@@ -1099,9 +1105,9 @@
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
       </button>
 
-      <div class="top-title" onclick="renomearColinhaAtual()">
-        <h1 id="appTitle">Colinha de Votação</h1>
-        <span id="appSubTitle">Ordem oficial da urna eletrônica</span>
+      <div class="top-title" onclick="renomearListaAtual()">
+        <h1 id="appTitle">Meus números</h1>
+        <span id="appSubTitle">Na ordem da urna</span>
       </div>
 
       <button class="icon-btn" onclick="alternarTema()" title="Alternar Modo Escuro / Claro">
@@ -1109,176 +1115,58 @@
       </button>
     </div>
 
-    <!-- TELA 1: Boas-Vindas / Criar Nova Colinha -->
+    <!-- TELA 1: Boas-Vindas / Criar Nova Lista -->
     <section class="screen-welcome" id="screenWelcome">
       
       <!-- ÍCONE ADAPTATIVO (DARK/LIGHT) EM TAMANHO PROPORCIONAL -->
       <div class="welcome-hero-box">
-        <svg viewBox="0 0 100 82" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <rect x="2" y="2" width="96" height="78" rx="18" fill="var(--urna-body)" stroke="var(--urna-border)" stroke-width="3"/>
-          <rect x="9" y="10" width="34" height="62" rx="7" fill="var(--urna-screen)" stroke="var(--urna-screen-border)" stroke-width="2"/>
-          
-          <rect x="14" y="16" width="14" height="18" rx="3.5" fill="#3b82f6"/>
-          <circle cx="21" cy="22" r="3.8" fill="var(--urna-body)"/>
-          <path d="M15.5 32 C15.5 27, 26.5 27, 26.5 32" fill="var(--urna-body)"/>
-          
-          <line x1="14" y1="41" x2="38" y2="41" stroke="#64748b" stroke-width="2.4" stroke-linecap="round"/>
-          <line x1="14" y1="48" x2="32" y2="48" stroke="#64748b" stroke-width="2.4" stroke-linecap="round"/>
-          <line x1="14" y1="55" x2="26" y2="55" stroke="#64748b" stroke-width="2.4" stroke-linecap="round"/>
-
-          <g fill="var(--urna-key)">
-            <rect x="50" y="12" width="10" height="8" rx="2.5"/>
-            <rect x="64" y="12" width="10" height="8" rx="2.5"/>
-            <rect x="78" y="12" width="10" height="8" rx="2.5"/>
-
-            <rect x="50" y="24" width="10" height="8" rx="2.5"/>
-            <rect x="64" y="24" width="10" height="8" rx="2.5"/>
-            <rect x="78" y="24" width="10" height="8" rx="2.5"/>
-
-            <rect x="50" y="36" width="10" height="8" rx="2.5"/>
-            <rect x="64" y="36" width="10" height="8" rx="2.5"/>
-            <rect x="78" y="36" width="10" height="8" rx="2.5"/>
-
-            <rect x="64" y="48" width="10" height="8" rx="2.5"/>
-          </g>
-
-          <rect x="48" y="60" width="11" height="9" rx="2.5" fill="var(--urna-key-white)" stroke="var(--urna-key-white-border)" stroke-width="1"/>
-          <rect x="62" y="59" width="12" height="10" rx="2.5" fill="#f97316"/>
-          <rect x="77" y="56" width="14" height="13" rx="3.5" fill="#16a34a"/>
-        </svg>
+        <svg viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="24" fill="#0b7a6d"/><path d="M28 17h31l14 14v46a6 6 0 0 1-6 6H28a6 6 0 0 1-6-6V23a6 6 0 0 1 6-6z" fill="#fff" transform="translate(2 0)"/><path d="M61 17v14h14z" fill="#9fdcd2"/><g fill="#0b7a6d"><rect x="33" y="38" width="9" height="12" rx="2.500"/><rect x="45" y="38" width="9" height="12" rx="2.500"/><rect x="33" y="57" width="9" height="12" rx="2.500"/><rect x="45" y="57" width="9" height="12" rx="2.500"/><rect x="57" y="57" width="9" height="12" rx="2.500"/></g></svg>
       </div>
 
-      <h2 class="welcome-title">Pronto para Votar?</h2>
-      <p class="welcome-sub">Crie sua colinha para liberar os campos de digitação na sequência oficial.</p>
+      <h2 class="welcome-title" id="welcomeTitle">Pronto para votar?</h2>
+      <p class="welcome-sub" id="welcomeSub">Escolha o tipo de votação e anote os números na ordem em que vai votar.</p>
 
       <div class="create-card-box">
-        <h3 style="font-size:1.05rem; font-weight:800; text-align:center;">Criar Nova Colinha</h3>
+        <h3 id="criarTitulo" style="font-size:1.05rem; font-weight:800; text-align:center;">Criar nova lista</h3>
 
         <div class="form-group">
-          <label class="form-label">Nome da Colinha</label>
-          <input type="text" class="form-input" id="newColinhaName" placeholder="Ex: Minha Colinha" />
+          <label class="form-label">Nome da Lista</label>
+          <input type="text" class="form-input" id="newListaName" placeholder="Ex: Minha Lista" />
         </div>
 
         <div class="form-group">
-          <label class="form-label">Escolha o Turno</label>
-          <div class="turno-pills">
-            <div class="turno-pill active" id="pillTurno1" onclick="selecionarPillTurno(1)">
-              <span class="turno-title">1º Turno</span>
-              <span class="turno-sub">Completo (6 cargos)</span>
-            </div>
-            <div class="turno-pill" id="pillTurno2" onclick="selecionarPillTurno(2)">
-              <span class="turno-title">2º Turno</span>
-              <span class="turno-sub">Gov e Presidente</span>
-            </div>
+          <span class="form-label">Tipo de votação</span>
+          <div class="turno-pills tipos" role="group" aria-label="Tipo de votação">
+            <button type="button" class="turno-pill" data-tipo="geral" onclick="escolherTipo('geral')"><span class="turno-title">Geral</span><span class="turno-sub">Presidente, governador, deputados</span></button>
+            <button type="button" class="turno-pill" data-tipo="municipal" onclick="escolherTipo('municipal')"><span class="turno-title">Municipal</span><span class="turno-sub">Prefeito e vereador</span></button>
+            <button type="button" class="turno-pill" data-tipo="outra" onclick="escolherTipo('outra')"><span class="turno-title">Personalizada</span><span class="turno-sub">Você cria os cargos</span></button>
           </div>
         </div>
 
-        <button class="btn-create-submit" onclick="executarCriacaoColinha()">
-          → Criar e Abrir
-        </button>
+        <div class="form-group" id="grupoTurno">
+          <span class="form-label">Turno</span>
+          <div class="turno-pills" role="group" aria-label="Turno">
+            <button type="button" class="turno-pill" data-turno="1" onclick="escolherTurno(1)"><span class="turno-title">1º Turno</span><span class="turno-sub" id="subTurno1"></span></button>
+            <button type="button" class="turno-pill" data-turno="2" onclick="escolherTurno(2)"><span class="turno-title">2º Turno</span><span class="turno-sub" id="subTurno2"></span></button>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <span class="form-label">Cargos, na ordem de votar</span>
+          <div id="cargosEditor" class="cargos-editor"></div>
+          <button type="button" class="btn-add-cargo" id="btnAddCargo" onclick="adicionarCargo()">+ Adicionar cargo</button>
+        </div>
+
+        <button class="btn-create-submit" id="btnCriar" onclick="confirmarCriacao()">Criar e abrir</button>
+        <button type="button" class="btn-cancelar-ajuste" id="btnCancelarAjuste" onclick="abrirLista(editandoId)" hidden>Cancelar</button>
       </div>
     </section>
 
     <!-- TELA 2: Interface de Votação com Cards de Dígitos -->
     <section class="screen-voting" id="screenVoting" style="display:none; flex-direction:column; gap:9px;">
-      <main class="cards-container">
-        <!-- 1º Deputado Federal -->
-        <div class="card" data-cargo="dep_fed" data-turno="1" onclick="cliqueCard(event, this)">
-          <div class="card-header">
-            <span class="cargo-nome">Deputado Federal</span>
-            <span class="cargo-tag" id="tag_dep_fed">1º a votar</span>
-          </div>
-          <div class="boxes">
-            <button type="button" class="btn-limpar-card" title="Limpar campos" aria-label="Limpar campos do cargo" onclick="limparCard(event, this)">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
-            </button>
-            <input type="tel" inputmode="numeric" maxlength="1" class="digit-box" />
-            <input type="tel" inputmode="numeric" maxlength="1" class="digit-box" />
-            <input type="tel" inputmode="numeric" maxlength="1" class="digit-box" />
-            <input type="tel" inputmode="numeric" maxlength="1" class="digit-box" />
-          </div>
-        </div>
-
-        <!-- 2º Deputado Estadual -->
-        <div class="card" data-cargo="dep_est" data-turno="1" onclick="cliqueCard(event, this)">
-          <div class="card-header">
-            <span class="cargo-nome">Deputado Estadual</span>
-            <span class="cargo-tag" id="tag_dep_est">2º a votar</span>
-          </div>
-          <div class="boxes">
-            <button type="button" class="btn-limpar-card" title="Limpar campos" aria-label="Limpar campos do cargo" onclick="limparCard(event, this)">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
-            </button>
-            <input type="tel" inputmode="numeric" maxlength="1" class="digit-box" />
-            <input type="tel" inputmode="numeric" maxlength="1" class="digit-box" />
-            <input type="tel" inputmode="numeric" maxlength="1" class="digit-box" />
-            <input type="tel" inputmode="numeric" maxlength="1" class="digit-box" />
-            <input type="tel" inputmode="numeric" maxlength="1" class="digit-box" />
-          </div>
-        </div>
-
-        <!-- 3º Senador 1 -->
-        <div class="card" data-cargo="sen_1" data-turno="1" onclick="cliqueCard(event, this)">
-          <div class="card-header">
-            <span class="cargo-nome">Senador (1ª Vaga)</span>
-            <span class="cargo-tag" id="tag_sen_1">3º a votar</span>
-          </div>
-          <div class="boxes">
-            <button type="button" class="btn-limpar-card" title="Limpar campos" aria-label="Limpar campos do cargo" onclick="limparCard(event, this)">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
-            </button>
-            <input type="tel" inputmode="numeric" maxlength="1" class="digit-box" />
-            <input type="tel" inputmode="numeric" maxlength="1" class="digit-box" />
-            <input type="tel" inputmode="numeric" maxlength="1" class="digit-box" />
-          </div>
-        </div>
-
-        <!-- 4º Senador 2 -->
-        <div class="card" data-cargo="sen_2" data-turno="1" onclick="cliqueCard(event, this)">
-          <div class="card-header">
-            <span class="cargo-nome">Senador (2ª Vaga)</span>
-            <span class="cargo-tag" id="tag_sen_2">4º a votar</span>
-          </div>
-          <div class="boxes">
-            <button type="button" class="btn-limpar-card" title="Limpar campos" aria-label="Limpar campos do cargo" onclick="limparCard(event, this)">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
-            </button>
-            <input type="tel" inputmode="numeric" maxlength="1" class="digit-box" />
-            <input type="tel" inputmode="numeric" maxlength="1" class="digit-box" />
-            <input type="tel" inputmode="numeric" maxlength="1" class="digit-box" />
-          </div>
-        </div>
-
-        <!-- 5º Governador -->
-        <div class="card" data-cargo="gov" onclick="cliqueCard(event, this)">
-          <div class="card-header">
-            <span class="cargo-nome">Governador</span>
-            <span class="cargo-tag" id="tag_gov">5º a votar</span>
-          </div>
-          <div class="boxes">
-            <button type="button" class="btn-limpar-card" title="Limpar campos" aria-label="Limpar campos do cargo" onclick="limparCard(event, this)">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
-            </button>
-            <input type="tel" inputmode="numeric" maxlength="1" class="digit-box" />
-            <input type="tel" inputmode="numeric" maxlength="1" class="digit-box" />
-          </div>
-        </div>
-
-        <!-- 6º Presidente -->
-        <div class="card" data-cargo="pres" onclick="cliqueCard(event, this)">
-          <div class="card-header">
-            <span class="cargo-nome">Presidente da República</span>
-            <span class="cargo-tag" id="tag_pres">6º a votar</span>
-          </div>
-          <div class="boxes">
-            <button type="button" class="btn-limpar-card" title="Limpar campos" aria-label="Limpar campos do cargo" onclick="limparCard(event, this)">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
-            </button>
-            <input type="tel" inputmode="numeric" maxlength="1" class="digit-box" />
-            <input type="tel" inputmode="numeric" maxlength="1" class="digit-box" />
-          </div>
-        </div>
-      </main>
+      <main class="cards-container" id="cartoes"></main>
+      <p class="aviso-cabine">O celular não pode entrar na cabine de votação. Imprima a lista ou copie no papel.</p>
+      <button type="button" class="btn-ajustar" onclick="ajustarCargos()">Ajustar cargos e tipo de votação</button>
 
       <!-- Botões Inferiores -->
       <div class="bottom-actions">
@@ -1286,11 +1174,11 @@
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
           Compartilhar
         </button>
-        <button class="btn btn-sec" onclick="salvarColinhaAtual()">
+        <button class="btn btn-sec" onclick="salvarListaAtual()">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"/><polyline points="17 21 17 13 7 13 7 21"/><polyline points="7 3 7 8 15 8"/></svg>
           Salvar
         </button>
-        <button class="btn btn-sec" onclick="imprimirColinhaAtual()">
+        <button class="btn btn-sec" onclick="imprimirListaAtual()">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
           Imprimir
         </button>
@@ -1321,7 +1209,7 @@
 
     function salvarNoIndexedDB(key, val) {
       try {
-        const req = indexedDB.open('ColinhaEleitoralDB', 1);
+        const req = indexedDB.open('UrnapadDB', 1);
         req.onupgradeneeded = (e) => {
           e.target.result.createObjectStore('dados');
         };
@@ -1333,15 +1221,30 @@
       } catch(e) {}
     }
 
-    // Cargos: o id (data-cargo) é a chave estável dos dados salvos
-    const CARGOS = [
-      { id: 'dep_fed', nome: 'Deputado Federal',        curto: 'Dep. Fed.', turno: 1, digitos: 4 },
-      { id: 'dep_est', nome: 'Deputado Estadual',       curto: 'Dep. Est.', turno: 1, digitos: 5 },
-      { id: 'sen_1',   nome: 'Senador (1ª Vaga)',       curto: 'Senador 1', turno: 1, digitos: 3 },
-      { id: 'sen_2',   nome: 'Senador (2ª Vaga)',       curto: 'Senador 2', turno: 1, digitos: 3 },
-      { id: 'gov',     nome: 'Governador',              curto: 'Governador', turno: 0, digitos: 2 },
-      { id: 'pres',    nome: 'Presidente da República', curto: 'Presidente', turno: 0, digitos: 2 }
-    ];
+    // Tipos de votação. Cada lista guarda os próprios cargos, que a pessoa pode ajustar.
+    const TIPOS = {
+      geral: { nome: 'Geral', cargos: [
+        { id: 'dep_fed', nome: 'Deputado Federal',        digitos: 4 },
+        { id: 'dep_est', nome: 'Deputado Estadual',       digitos: 5 },
+        { id: 'sen_1',   nome: 'Senador (1ª Vaga)',       digitos: 3 },
+        { id: 'sen_2',   nome: 'Senador (2ª Vaga)',       digitos: 3 },
+        { id: 'gov',     nome: 'Governador',              digitos: 2, segundo: true },
+        { id: 'pres',    nome: 'Presidente da República', digitos: 2, segundo: true }
+      ] },
+      municipal: { nome: 'Municipal', cargos: [
+        { id: 'vereador', nome: 'Vereador', digitos: 5 },
+        { id: 'prefeito', nome: 'Prefeito', digitos: 2, segundo: true }
+      ] },
+      outra: { nome: 'Personalizada', cargos: [{ id: 'cargo_1', nome: '', digitos: 2 }] }
+    };
+    const MAX_CARGOS = 12, MAX_DIGITOS = 8;
+    const CURTOS = { 'Deputado Federal': 'Dep. Fed.', 'Deputado Estadual': 'Dep. Est.', 'Deputado Distrital': 'Dep. Dist.', 'Senador (1ª Vaga)': 'Senador 1', 'Senador (2ª Vaga)': 'Senador 2', 'Presidente da República': 'Presidente' };
+    const nomeCurto = (n) => CURTOS[n] || (n.length > 16 ? n.slice(0, 15) + '…' : n);
+    const cargosDoTipo = (tipo, turno) => TIPOS[tipo].cargos.filter(x => turno !== 2 || x.segundo).map(x => ({ id: x.id, nome: x.nome, digitos: x.digitos }));
+    // Posição vazia no meio fica como "_": sem isso, 1_34 viraria 134
+    const limparNumero = (v, qtd) => String(v == null ? '' : v).replace(/[^\d_]/g, '').slice(0, qtd || MAX_DIGITOS).replace(/_+$/, '');
+    const rotuloLista = (c) => TIPOS[c.tipo].nome + (c.turno ? ` · ${c.turno}º Turno` : '');
+
     const NOME_PARA_ID = {
       'Deputado Federal': 'dep_fed',
       'Deputado Estadual': 'dep_est',
@@ -1358,25 +1261,35 @@
       ));
     }
 
-    // Cargos exibidos em uma colinha (no 2º turno só Governador e Presidente)
-    function cargosDaColinha(c) {
-      return CARGOS.filter(x => c.turno !== 2 || x.turno === 0);
+    function cargosDaLista(c) {
+      return c.cargos.map(x => Object.assign({ curto: nomeCurto(x.nome) }, x));
     }
 
-    // Normaliza uma colinha (formato antigo por nome de cargo ou novo por id). Retorna null se inválida.
-    function normalizarColinha(c, seq) {
+    // Normaliza uma lista (formato antigo por nome de cargo ou novo por id). Retorna null se inválida.
+    function normalizarItem(c, seq) {
       if (!c || typeof c !== 'object') return null;
+      // Listas antigas não traziam tipo nem cargos: eram sempre da eleição geral
+      const tipo = Object.prototype.hasOwnProperty.call(TIPOS, c.tipo) ? c.tipo : 'geral';
+      const turno = tipo === 'outra' ? 0 : (c.turno === 2 ? 2 : 1);
+      const ids = new Set();
+      let cargos = (Array.isArray(c.cargos) ? c.cargos : []).slice(0, MAX_CARGOS).map((x, i) => {
+        let id = String((x && x.id) || '').replace(/[^\w-]/g, '').slice(0, 30) || 'cargo_' + (i + 1);
+        while (ids.has(id)) id += 'x';
+        ids.add(id);
+        return { id, nome: String((x && x.nome) || '').trim().slice(0, 40) || 'Cargo ' + (i + 1), digitos: Math.min(MAX_DIGITOS, Math.max(1, Math.round(Number(x && x.digitos)) || 2)) };
+      });
+      if (!cargos.length) cargos = cargosDoTipo(tipo, turno);
       const dados = {};
       const origem = (c.dados && typeof c.dados === 'object') ? c.dados : {};
       for (const [k, v] of Object.entries(origem)) {
-        const id = CARGOS.some(x => x.id === k) ? k : NOME_PARA_ID[k];
-        if (id) dados[id] = String(v == null ? '' : v).replace(/\D/g, '').slice(0, 5);
+        const cg = cargos.find(x => x.id === k || x.id === NOME_PARA_ID[k]);
+        if (cg) dados[cg.id] = limparNumero(v, cg.digitos);
       }
       const idNum = Number(c.id);
       return {
         id: Number.isFinite(idNum) && idNum > 0 ? idNum : Date.now() + (seq || 0),
-        titulo: String(c.titulo || '').trim().slice(0, 60) || 'Colinha sem nome',
-        turno: c.turno === 2 ? 2 : 1,
+        titulo: String(c.titulo || '').trim().slice(0, 60) || 'Lista sem nome',
+        tipo, turno, cargos,
         data: typeof c.data === 'string' ? c.data : '',
         dados
       };
@@ -1386,7 +1299,7 @@
       const vistos = new Set();
       const out = [];
       (Array.isArray(lista) ? lista : []).forEach((c, i) => {
-        const n = normalizarColinha(c, i);
+        const n = normalizarItem(c, i);
         if (!n) return;
         while (vistos.has(n.id)) n.id++;
         vistos.add(n.id);
@@ -1395,15 +1308,17 @@
       return out;
     }
 
-    let colinhas = [];
+    let listas = [];
     try {
-      colinhas = normalizarLista(JSON.parse(Storage.get('colinhas_db') || '[]'));
+      listas = normalizarLista(JSON.parse(Storage.get('listas_db') || '[]'));
     } catch(e) {
-      colinhas = [];
+      listas = [];
     }
 
-    let colinhaAtivaId = null;
-    let turnoCriacao = 1;
+    let listaAtivaId = null;
+    let criacao = { tipo: 'geral', turno: 1, cargos: [] };
+    const idsUsados = new Set();   // cargo tirado não devolve o id: o número antigo não pode reaparecer em outro cargo
+    let editandoId = null;   // lista que está tendo os cargos ajustados
     let selecionados = new Set();
     let draggingItemIndex = null;
 
@@ -1438,27 +1353,32 @@
       callbackPrompt = null;
     }
 
-    const allInputs = Array.from(document.querySelectorAll('.digit-box'));
-    allInputs.forEach((input, index) => {
-      // Ao tocar/focar, seleciona o conteúdo: o próximo dígito digitado substitui o atual
-      const selecionar = () => setTimeout(() => { try { input.select(); } catch (err) {} }, 0);
-      input.addEventListener('focus', selecionar);
-      input.addEventListener('click', selecionar);
-
-      input.addEventListener('input', (e) => {
-        const val = e.target.value.replace(/\D/g, '');
-        e.target.value = val;
-        if (val && index < allInputs.length - 1) {
-          allInputs[index + 1].focus();
-        }
+    // Monta os cartões da lista aberta; os campos são sempre os dos cargos dela
+    function montarCartoes(c) {
+      document.getElementById('cartoes').innerHTML = cargosDaLista(c).map((x, i) => `
+        <div class="card" data-cargo="${esc(x.id)}" onclick="cliqueCard(event, this)">
+          <div class="card-header"><span class="cargo-nome">${esc(x.nome)}</span><span class="cargo-tag">${i + 1}º a votar</span></div>
+          <div class="boxes${x.digitos > 5 ? ' muitos' : ''}">
+            <button type="button" class="btn-limpar-card" title="Limpar campos" aria-label="Limpar ${esc(x.nome)}" onclick="limparCard(event, this)"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
+            ${Array.from({ length: x.digitos }, (_, k) => `<input type="tel" inputmode="numeric" maxlength="1" class="digit-box" aria-label="${esc(x.nome)}, ${k + 1}º número" />`).join('')}
+          </div>
+        </div>`).join('');
+      const campos = Array.from(document.querySelectorAll('.digit-box'));
+      campos.forEach((input, index) => {
+        // Ao tocar/focar, seleciona o conteúdo: o próximo dígito digitado substitui o atual
+        const selecionar = () => setTimeout(() => { try { input.select(); } catch (err) {} }, 0);
+        input.addEventListener('focus', selecionar);
+        input.addEventListener('click', selecionar);
+        input.addEventListener('input', () => {
+          input.value = input.value.replace(/\D/g, '');
+          if (input.value && index < campos.length - 1) campos[index + 1].focus();
+          guardarAtual();
+        });
+        input.addEventListener('keydown', (e) => {
+          if (e.key === 'Backspace' && !input.value && index > 0) campos[index - 1].focus();
+        });
       });
-
-      input.addEventListener('keydown', (e) => {
-        if (e.key === 'Backspace' && !input.value && index > 0) {
-          allInputs[index - 1].focus();
-        }
-      });
-    });
+    }
 
     // Clique no card foca o primeiro campo vazio, mas nunca rouba o foco de um campo ou botão tocado
     function cliqueCard(ev, card) {
@@ -1471,6 +1391,7 @@
       const card = btn.closest('.card');
       const inputs = Array.from(card.querySelectorAll('.digit-box'));
       inputs.forEach(i => i.value = '');
+      guardarAtual();
       inputs[0].focus();
     }
 
@@ -1481,45 +1402,148 @@
       else if (inputs.length > 0) inputs[0].focus();
     }
 
-    function selecionarPillTurno(t) {
-      turnoCriacao = t;
-      document.getElementById('pillTurno1').classList.toggle('active', t === 1);
-      document.getElementById('pillTurno2').classList.toggle('active', t === 2);
+    /* ---------- criar lista e ajustar cargos ---------- */
+    function escolherTipo(tipo) {
+      criacao.tipo = tipo;
+      criacao.abrir = false;
+      criacao.turno = tipo === 'outra' ? 0 : (criacao.turno || 1);
+      criacao.cargos = cargosDoTipo(tipo, criacao.turno);
+      desenharCriacao();
+      if (tipo === 'outra') { const n = document.querySelector('#cargosEditor .form-input'); if (n) n.focus(); }
+    }
+
+    function escolherTurno(t) {
+      criacao.turno = t;
+      criacao.abrir = false;
+      criacao.cargos = cargosDoTipo(criacao.tipo, t);
+      desenharCriacao();
+    }
+
+    function desenharCriacao() {
+      document.querySelectorAll('[data-tipo]').forEach(b => { const on = b.dataset.tipo === criacao.tipo; b.classList.toggle('active', on); b.setAttribute('aria-pressed', on); });
+      document.querySelectorAll('.turno-pill[data-turno]').forEach(b => { const on = Number(b.dataset.turno) === criacao.turno; b.classList.toggle('active', on); b.setAttribute('aria-pressed', on); });
+      document.getElementById('grupoTurno').style.display = criacao.tipo === 'outra' ? 'none' : '';
+      if (criacao.tipo !== 'outra') {
+        document.getElementById('subTurno1').textContent = `Completo (${cargosDoTipo(criacao.tipo, 1).length} cargos)`;
+        document.getElementById('subTurno2').textContent = criacao.tipo === 'geral' ? 'Governador e presidente' : 'Só prefeito';
+      }
+      const ed = document.getElementById('cargosEditor'), add = document.getElementById('btnAddCargo');
+      // Geral e municipal já vêm prontas: mostra o resumo e só abre o editor se a pessoa quiser mudar
+      if (!criacao.abrir && criacao.tipo !== 'outra') {
+        ed.innerHTML = `<div class="cargos-resumo">${criacao.cargos.map(x => esc(x.nome)).join(' · ')}</div>`;
+        add.style.display = '';
+        add.textContent = 'Mudar, tirar ou acrescentar cargos';
+        return;
+      }
+      add.textContent = '+ Adicionar cargo';
+      ed.innerHTML = criacao.cargos.map((x, i) => `
+        <div class="cargo-linha">
+          <b>${i + 1}º</b>
+          <input type="text" class="form-input" maxlength="40" value="${esc(x.nome)}" placeholder="Ex.: Conselheiro tutelar" aria-label="Nome do ${i + 1}º cargo" oninput="criacao.cargos[${i}].nome = this.value" />
+          <button type="button" class="cargo-tirar" aria-label="Tirar ${esc(x.nome || 'cargo')}" onclick="tirarCargo(${i})">✕</button>
+          <div class="cargo-digitos">
+            <button type="button" aria-label="Menos números" onclick="mudarDigitos(${i}, -1)">−</button>
+            <span>${x.digitos} ${x.digitos === 1 ? 'dígito' : 'dígitos'}</span>
+            <button type="button" aria-label="Mais números" onclick="mudarDigitos(${i}, 1)">+</button>
+          </div>
+        </div>`).join('');
+      add.style.display = criacao.cargos.length >= MAX_CARGOS ? 'none' : '';
+    }
+
+    function mudarDigitos(i, d) {
+      const x = criacao.cargos[i];
+      x.digitos = Math.min(MAX_DIGITOS, Math.max(1, x.digitos + d));
+      desenharCriacao();
+    }
+
+    function tirarCargo(i) {
+      criacao.cargos.splice(i, 1);
+      desenharCriacao();
+    }
+
+    // Nunca repete: dois cargos com o mesmo id misturariam os números
+    function idNovo() {
+      let n = criacao.cargos.length + 1;
+      while (criacao.cargos.some(x => x.id === 'cargo_' + n) || idsUsados.has('cargo_' + n)) n++;
+      idsUsados.add('cargo_' + n);
+      return 'cargo_' + n;
+    }
+
+    function adicionarCargo() {
+      if (!criacao.abrir && criacao.tipo !== 'outra') { criacao.abrir = true; desenharCriacao(); return; }
+      if (criacao.cargos.length >= MAX_CARGOS) return;
+      criacao.cargos.push({ id: idNovo(), nome: '', digitos: 2 });
+      desenharCriacao();
+      const nomes = document.querySelectorAll('#cargosEditor .form-input');
+      nomes[nomes.length - 1].focus();
+    }
+
+    function telaCriacao(ajuste) {
+      document.getElementById('screenVoting').style.display = 'none';
+      document.getElementById('screenWelcome').style.display = 'flex';
+      document.getElementById('welcomeTitle').textContent = ajuste ? 'Ajustar a lista' : 'Pronto para votar?';
+      document.getElementById('welcomeSub').textContent = ajuste ? 'Mude os cargos e a quantidade de números. O que já foi anotado continua.' : 'Escolha o tipo de votação e anote os números na ordem em que vai votar.';
+      document.getElementById('criarTitulo').textContent = ajuste ? 'Cargos da lista' : 'Criar nova lista';
+      document.getElementById('btnCriar').textContent = ajuste ? 'Salvar ajustes' : 'Criar e abrir';
+      document.getElementById('btnCancelarAjuste').hidden = !ajuste;
+      desenharCriacao();
+      window.scrollTo(0, 0);
     }
 
     function mostrarTelaCriacao() {
+      guardarAtual();
       fecharDrawer();
-      colinhaAtivaId = null;
-      document.getElementById('screenVoting').style.display = 'none';
-      document.getElementById('screenWelcome').style.display = 'flex';
-      document.getElementById('newColinhaName').value = `Colinha ${colinhas.length + 1}`;
-      selecionarPillTurno(1);
-      document.getElementById('appTitle').textContent = 'Colinha de Votação';
-      document.getElementById('appSubTitle').textContent = 'Ordem oficial da urna eletrônica';
+      listaAtivaId = null;
+      editandoId = null;
+      document.getElementById('newListaName').value = `Lista ${listas.length + 1}`;
+      criacao = { tipo: 'geral', turno: 1, cargos: cargosDoTipo('geral', 1) };
+      document.getElementById('appTitle').textContent = 'Meus números';
+      document.getElementById('appSubTitle').textContent = 'Na ordem da urna';
+      telaCriacao(false);
     }
 
-    function executarCriacaoColinha() {
-      const nomeInput = document.getElementById('newColinhaName').value.trim();
-      const nome = nomeInput || `Colinha ${colinhas.length + 1}`;
+    function ajustarCargos() {
+      const c = listas.find(x => x.id === listaAtivaId);
+      if (!c) return;
+      guardarAtual();
+      listaAtivaId = null;
+      editandoId = c.id;
+      document.getElementById('newListaName').value = c.titulo;
+      criacao = { tipo: c.tipo, turno: c.turno, cargos: c.cargos.map(x => Object.assign({}, x)), abrir: true };
+      telaCriacao(true);
+    }
 
-      const nova = {
-        id: Date.now(),
-        titulo: nome,
-        turno: turnoCriacao,
-        data: new Date().toLocaleDateString('pt-BR') + ' às ' + new Date().toLocaleTimeString('pt-BR', { hour:'2-digit', minute:'2-digit' }),
-        dados: {}
-      };
+    const agoraTexto = () => new Date().toLocaleDateString('pt-BR') + ' às ' + new Date().toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' });
 
-      colinhas.unshift(nova);
+    function confirmarCriacao() {
+      const cargos = criacao.cargos.map(x => ({ id: x.id, nome: x.nome.trim(), digitos: x.digitos }));
+      if (!cargos.length || cargos.some(x => !x.nome)) {
+        mostrarCustomAlert(cargos.length ? 'Falta o nome do cargo' : 'Nenhum cargo', cargos.length ? 'Escreva o nome de cada cargo ou tire os que estão vazios.' : 'Adicione pelo menos um cargo para criar a lista.', 'blue');
+        return;
+      }
+      const titulo = document.getElementById('newListaName').value.trim() || `Lista ${listas.length + 1}`;
+      const c = listas.find(x => x.id === editandoId);
+      if (c) {
+        const dados = {};
+        cargos.forEach(x => { if (c.dados[x.id]) dados[x.id] = limparNumero(c.dados[x.id], x.digitos); });
+        Object.assign(c, { titulo, tipo: criacao.tipo, turno: criacao.turno, cargos, dados, data: agoraTexto() });
+        salvarMemoria();
+        abrirLista(c.id);
+        return;
+      }
+      const nova = { id: Date.now(), titulo, tipo: criacao.tipo, turno: criacao.turno, cargos, data: agoraTexto(), dados: {} };
+      listas.unshift(nova);
       salvarMemoria();
-      abrirColinha(nova.id);
+      abrirLista(nova.id);
     }
 
-    function abrirColinha(id) {
-      const c = colinhas.find(x => x.id === id);
+    function abrirLista(id) {
+      const c = listas.find(x => x.id === id);
       if (!c) return;
 
-      colinhaAtivaId = c.id;
+      if (listaAtivaId !== c.id) guardarAtual();
+      editandoId = null;
+      listaAtivaId = c.id;
       fecharDrawer();
 
       document.getElementById('screenWelcome').style.display = 'none';
@@ -1527,82 +1551,92 @@
       screenVoting.style.display = 'flex';
 
       document.getElementById('appTitle').textContent = c.titulo;
-      document.getElementById('appSubTitle').textContent = `${c.turno}º Turno • Toque para renomear`;
+      document.getElementById('appSubTitle').textContent = `${rotuloLista(c)} • Toque para renomear`;
 
-      aplicarVisualTurno(c.turno);
+      montarCartoes(c);
       preencherDadosForm(c.dados || {});
 
       setTimeout(() => {
-        const first = document.querySelector('.card:not(.hidden-turno) .digit-box');
+        const first = document.querySelector('.digit-box');
         if (first) first.focus();
       }, 50);
     }
 
-    function aplicarVisualTurno(turno) {
-      const cardsTurno1 = document.querySelectorAll('.card[data-turno="1"]');
-      const tagGov = document.getElementById('tag_gov');
-      const tagPres = document.getElementById('tag_pres');
-
-      if (turno === 2) {
-        cardsTurno1.forEach(card => card.classList.add('hidden-turno'));
-        tagGov.textContent = '1º a votar';
-        tagPres.textContent = '2º a votar';
-      } else {
-        cardsTurno1.forEach(card => card.classList.remove('hidden-turno'));
-        tagGov.textContent = '5º a votar';
-        tagPres.textContent = '6º a votar';
-      }
-    }
-
-    // Parte dos dados já salvos para não perder cargos ocultos (2º turno)
     function coletarDadosForm(base) {
       const dados = Object.assign({}, base || {});
-      document.querySelectorAll('.card:not(.hidden-turno)').forEach(card => {
-        dados[card.dataset.cargo] = Array.from(card.querySelectorAll('.digit-box')).map(i => i.value || '').join('');
+      document.querySelectorAll('#cartoes .card').forEach(card => {
+        dados[card.dataset.cargo] = limparNumero(Array.from(card.querySelectorAll('.digit-box')).map(i => i.value || '_').join(''));
       });
       return dados;
     }
+
+    // Guarda sem perguntar o que está na tela (ao trocar de lista ou sair do app)
+    function guardarAtual() {
+      const c = listas.find(x => x.id === listaAtivaId);
+      if (!c) return;
+      const dados = coletarDadosForm(c.dados);
+      if (JSON.stringify(dados) === JSON.stringify(c.dados)) return;
+      c.dados = dados;
+      c.data = agoraTexto();
+      salvarMemoria();
+    }
+    document.addEventListener('visibilitychange', () => { if (document.hidden) guardarAtual(); });
 
     function preencherDadosForm(dados) {
       document.querySelectorAll('.card').forEach(card => {
         const val = dados[card.dataset.cargo] || '';
         card.querySelectorAll('.digit-box').forEach((input, idx) => {
-          input.value = val[idx] || '';
+          input.value = /\d/.test(val[idx] || '') ? val[idx] : '';
         });
       });
     }
 
     function limparCampos() {
-      document.querySelectorAll('.digit-box').forEach(i => i.value = '');
-      const first = document.querySelector('.card:not(.hidden-turno) .digit-box');
-      if (first) first.focus();
+      const campos = Array.from(document.querySelectorAll('.digit-box'));
+      if (!campos.some(i => i.value)) return;
+      document.getElementById('deleteModalTitle').textContent = 'Limpar os números';
+      document.getElementById('deleteModalMsg').textContent = 'Apagar todos os números desta lista? Os cargos continuam.';
+      acaoExclusaoConfirmada = () => {
+        campos.forEach(i => i.value = '');
+        guardarAtual();
+        fecharModalDelete();
+        campos[0].focus();
+      };
+      abrirModalDelete();
     }
 
-    function salvarColinhaAtual() {
-      if (!colinhaAtivaId) return;
-      const c = colinhas.find(x => x.id === colinhaAtivaId);
+    function salvarListaAtual() {
+      if (!listaAtivaId) return;
+      const c = listas.find(x => x.id === listaAtivaId);
       if (!c) return;
 
       c.dados = coletarDadosForm(c.dados);
       c.data = new Date().toLocaleDateString('pt-BR') + ' às ' + new Date().toLocaleTimeString('pt-BR', { hour:'2-digit', minute:'2-digit' });
       salvarMemoria();
-      mostrarCustomAlert('Colinha Salva', `A colinha "${c.titulo}" foi guardada com sucesso!`);
+      mostrarCustomAlert('Lista Salva', `A lista "${c.titulo}" foi guardada com sucesso!`);
     }
 
-    function renomearColinhaAtual() {
-      if (!colinhaAtivaId) return;
-      const c = colinhas.find(x => x.id === colinhaAtivaId);
+    function renomearListaAtual() {
+      if (!listaAtivaId) return;
+      const c = listas.find(x => x.id === listaAtivaId);
       if (!c) return;
 
-      mostrarCustomPrompt('Renomear Colinha', c.titulo, (novoNome) => {
+      mostrarCustomPrompt('Renomear Lista', c.titulo, (novoNome) => {
         c.titulo = novoNome;
         salvarMemoria();
         document.getElementById('appTitle').textContent = c.titulo;
       });
     }
 
+    const nativo = () => (window.Capacitor && window.Capacitor.Plugins && window.Capacitor.Plugins.AppInfo) || null;
+
     function salvarMemoria() {
-      Storage.set('colinhas_db', JSON.stringify(colinhas));
+      const em = Date.now(), texto = JSON.stringify(listas);
+      Storage.set('listas_db', texto);
+      Storage.set('listas_salvo_em', String(em));
+      // O navegador interno demora segundos para gravar em disco; o lado nativo confirma na hora
+      const P = nativo();
+      if (P && P.guardar) P.guardar({ texto: JSON.stringify({ em, listas: texto }) }).catch(() => {});
     }
 
     function abrirDrawer() {
@@ -1618,18 +1652,18 @@
 
     function renderizarListaSalvas() {
       const container = document.getElementById('savedList');
-      if (colinhas.length === 0) {
+      if (listas.length === 0) {
         container.innerHTML = `
           <div style="text-align:center; padding:30px 10px; color:var(--text-muted); font-size:0.75rem;">
-            Nenhuma colinha salva na memória.<br>Toque no botão acima para criar a primeira.
+            Nenhuma lista salva na memória.<br>Toque no botão acima para criar a primeira.
           </div>
         `;
         atualizarBarraSelecao();
         return;
       }
 
-      container.innerHTML = colinhas.map((c, index) => {
-        const isAtiva = c.id === colinhaAtivaId;
+      container.innerHTML = listas.map((c, index) => {
+        const isAtiva = c.id === listaAtivaId;
         const isSelected = selecionados.has(c.id);
 
         const dadosObj = c.dados || {};
@@ -1637,9 +1671,9 @@
 
         let gridHtml = '';
         if (preenchida) {
-          gridHtml = cargosDaColinha(c).map(x => `
+          gridHtml = cargosDaLista(c).map(x => `
             <div>
-              <div class="grid-cell-label">${x.curto}</div>
+              <div class="grid-cell-label">${esc(x.curto)}</div>
               <div class="grid-cell-val">${esc(dadosObj[x.id]) || '—'}</div>
             </div>
           `).join('');
@@ -1666,8 +1700,8 @@
               <span class="drag-handle" title="Arraste para reposicionar">
                 <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="9" cy="12" r="1"/><circle cx="9" cy="5" r="1"/><circle cx="9" cy="19" r="1"/><circle cx="15" cy="12" r="1"/><circle cx="15" cy="5" r="1"/><circle cx="15" cy="19" r="1"/></svg>
               </span>
-              <span class="saved-title" onclick="abrirColinha(${c.id})">${esc(c.titulo)}</span>
-              <span class="cargo-tag">${c.turno}º Turno</span>
+              <span class="saved-title" onclick="abrirLista(${c.id})">${esc(c.titulo)}</span>
+              <span class="cargo-tag">${c.turno ? c.turno + "º Turno" : "Própria"}</span>
             </div>
 
             <div class="saved-date">${dataTexto}</div>
@@ -1677,15 +1711,15 @@
             </div>
 
             <div class="saved-card-actions">
-              <button class="btn-saved-open" onclick="abrirColinha(${c.id})">
+              <button class="btn-saved-open" onclick="abrirLista(${c.id})">
                 ${isAtiva ? 'Em Edição' : 'Abrir / Editar'}
               </button>
               <button class="btn-saved-icon" onclick="moverItem(${index}, -1)" title="Subir">▲</button>
               <button class="btn-saved-icon" onclick="moverItem(${index}, 1)" title="Descer">▼</button>
-              <button class="btn-saved-icon" onclick="compartilharColinhaUnica(${c.id})" title="Compartilhar">
+              <button class="btn-saved-icon" onclick="compartilharListaUnica(${c.id})" title="Compartilhar">
                 <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
               </button>
-              <button class="btn-saved-icon" onclick="imprimirColinhaUnica(${c.id})" title="Imprimir">
+              <button class="btn-saved-icon" onclick="imprimirListaUnica(${c.id})" title="Imprimir">
                 <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
               </button>
               <button class="btn-saved-del" onclick="solicitarExclusaoUnica(${c.id})" title="Excluir">
@@ -1714,8 +1748,8 @@
       e.preventDefault();
       if (draggingItemIndex === null || draggingItemIndex === targetIndex) return;
 
-      const item = colinhas.splice(draggingItemIndex, 1)[0];
-      colinhas.splice(targetIndex, 0, item);
+      const item = listas.splice(draggingItemIndex, 1)[0];
+      listas.splice(targetIndex, 0, item);
       salvarMemoria();
       renderizarListaSalvas();
     }
@@ -1727,10 +1761,10 @@
 
     function moverItem(index, direcao) {
       const novoIndex = index + direcao;
-      if (novoIndex < 0 || novoIndex >= colinhas.length) return;
+      if (novoIndex < 0 || novoIndex >= listas.length) return;
 
-      const item = colinhas.splice(index, 1)[0];
-      colinhas.splice(novoIndex, 0, item);
+      const item = listas.splice(index, 1)[0];
+      listas.splice(novoIndex, 0, item);
       salvarMemoria();
       renderizarListaSalvas();
     }
@@ -1743,7 +1777,7 @@
 
     function alternarSelecionarTodas(marcar) {
       if (marcar) {
-        colinhas.forEach(c => selecionados.add(c.id));
+        listas.forEach(c => selecionados.add(c.id));
       } else {
         selecionados.clear();
       }
@@ -1758,7 +1792,7 @@
       if (selecionados.size > 0) {
         bar.classList.remove('hidden');
         count.textContent = `${selecionados.size} sel.`;
-        chkAll.checked = (selecionados.size === colinhas.length && colinhas.length > 0);
+        chkAll.checked = (selecionados.size === listas.length && listas.length > 0);
       } else {
         bar.classList.add('hidden');
         chkAll.checked = false;
@@ -1768,18 +1802,18 @@
     let acaoExclusaoConfirmada = null;
 
     function solicitarExclusaoUnica(id) {
-      const c = colinhas.find(x => x.id === id);
+      const c = listas.find(x => x.id === id);
       if (!c) return;
 
-      document.getElementById('deleteModalTitle').textContent = 'Excluir Colinha';
+      document.getElementById('deleteModalTitle').textContent = 'Excluir Lista';
       document.getElementById('deleteModalMsg').textContent = `Deseja realmente apagar a "${c.titulo}"?`;
       acaoExclusaoConfirmada = () => {
-        colinhas = colinhas.filter(x => x.id !== id);
+        listas = listas.filter(x => x.id !== id);
         selecionados.delete(id);
         salvarMemoria();
         fecharModalDelete();
 
-        if (colinhaAtivaId === id || colinhas.length === 0) {
+        if (listaAtivaId === id || listas.length === 0) {
           mostrarTelaCriacao();
         } else {
           renderizarListaSalvas();
@@ -1792,16 +1826,16 @@
       if (selecionados.size === 0) return;
 
       document.getElementById('deleteModalTitle').textContent = 'Excluir Selecionadas';
-      document.getElementById('deleteModalMsg').textContent = `Deseja excluir ${selecionados.size} colinha(s) selecionada(s)?`;
+      document.getElementById('deleteModalMsg').textContent = `Deseja excluir ${selecionados.size} lista(s) selecionada(s)?`;
       acaoExclusaoConfirmada = () => {
         const ids = Array.from(selecionados);
-        colinhas = colinhas.filter(c => !ids.includes(c.id));
-        const excluiuAtiva = ids.includes(colinhaAtivaId);
+        listas = listas.filter(c => !ids.includes(c.id));
+        const excluiuAtiva = ids.includes(listaAtivaId);
         selecionados.clear();
         salvarMemoria();
         fecharModalDelete();
 
-        if (excluiuAtiva || colinhas.length === 0) {
+        if (excluiuAtiva || listas.length === 0) {
           mostrarTelaCriacao();
         } else {
           renderizarListaSalvas();
@@ -1820,7 +1854,7 @@
     }
 
     const LINHA = '━━━━━━━━━━━━━━━━━━';
-    const NUM_EMOJI = ['1️⃣', '2️⃣', '3️⃣', '4️⃣', '5️⃣', '6️⃣'];
+    const NUM_EMOJI = ['1️⃣', '2️⃣', '3️⃣', '4️⃣', '5️⃣', '6️⃣', '7️⃣', '8️⃣', '9️⃣', '🔟'];
 
     // Dígitos separados por espaço; posições vazias aparecem como "_"
     function digitosTexto(valor, qtd) {
@@ -1830,13 +1864,13 @@
       return out.join(' ');
     }
 
-    // Bloco de uma colinha. Negrito com *...* (WhatsApp/Telegram); nos demais apps o texto continua legível.
-    function formatarTextoColinha(c) {
-      let t = `*${c.titulo}* · ${c.turno}º Turno\n`;
+    // Bloco de uma lista. Negrito com *...* (WhatsApp/Telegram); nos demais apps o texto continua legível.
+    function formatarTextoLista(c) {
+      let t = `*${c.titulo}* · ${rotuloLista(c)}\n`;
       if (c.data) t += `📅 ${c.data}\n`;
       t += `${LINHA}\n`;
-      cargosDaColinha(c).forEach((x, idx) => {
-        t += `${NUM_EMOJI[idx]} *${x.nome}*\n`;
+      cargosDaLista(c).forEach((x, idx) => {
+        t += `${NUM_EMOJI[idx] || (idx + 1) + 'º'} *${x.nome}*\n`;
         t += `      ▸ ${digitosTexto((c.dados || {})[x.id], x.digitos)}\n\n`;
       });
       t += `${LINHA}`;
@@ -1844,29 +1878,29 @@
     }
 
     function textoCompartilhamento(lista) {
-      const titulo = lista.length > 1 ? `🗳️ *COLINHAS ELEITORAIS* (${lista.length})` : '🗳️ *COLINHA ELEITORAL*';
-      const corpo = lista.map(formatarTextoColinha).join('\n\n');
+      const titulo = lista.length > 1 ? `🗳️ *MEUS NÚMEROS* (${lista.length})` : '🗳️ *MEUS NÚMEROS*';
+      const corpo = lista.map(formatarTextoLista).join('\n\n');
       return `${titulo}\n\n${corpo}\nℹ️ Confira sempre o número na urna antes de confirmar.`;
     }
 
     function abrirCompartilharAtual() {
-      if (!colinhaAtivaId) return;
-      const c = colinhas.find(x => x.id === colinhaAtivaId);
+      if (!listaAtivaId) return;
+      const c = listas.find(x => x.id === listaAtivaId);
       if (!c) return;
       c.dados = coletarDadosForm(c.dados);
       salvarMemoria();
       pedirFormatoCompartilhar([c]);
     }
 
-    function compartilharColinhaUnica(id) {
-      const c = colinhas.find(x => x.id === id);
+    function compartilharListaUnica(id) {
+      const c = listas.find(x => x.id === id);
       if (!c) return;
       pedirFormatoCompartilhar([c]);
     }
 
     function compartilharSelecionadas() {
       if (selecionados.size === 0) return;
-      const lista = colinhas.filter(c => selecionados.has(c.id));
+      const lista = listas.filter(c => selecionados.has(c.id));
       pedirFormatoCompartilhar(lista);
     }
 
@@ -1933,7 +1967,7 @@
       for (let k = qtd - 1; k >= 0; k--) {
         const x = direitaX - (qtd - k) * w - (qtd - 1 - k) * gap;
         pg.rect(x, topoY, w, h, w * 0.14, { fill: '#f1f5f9', stroke: '#0f172a', lw });
-        if (v[k]) {
+        if (/\d/.test(v[k] || '')) {
           const larg = 0.556 * tam * 25.4 / 72;           // dígitos Helvetica têm largura fixa (556)
           const capH = 0.72 * tam * 25.4 / 72;
           pg.texto(x + (w - larg) / 2, topoY + h / 2 + capH / 2, v[k], tam, true, '#0f172a');
@@ -1942,7 +1976,7 @@
     }
 
     function pdfCabecalho(pg, titulo, sub, turno) {
-      pg.texto(10, 16, 'COLINHA ELEITORAL', 8.5, true, '#475569', 1.6);
+      pg.texto(10, 16, 'URNAPAD', 8.5, true, '#475569', 1.6);
       const tam = larguraAprox(titulo, 22) > 135 ? 15 : 22;
       pg.texto(10, 26, titulo, tam, true, '#0f172a');
       if (sub) pg.texto(10, 32, sub, 9, false, '#475569');
@@ -1962,34 +1996,42 @@
     }
 
     function pdfFolhaIndividual(c) {
-      const pg = pdfPagina();
-      pdfCabecalho(pg, c.titulo, c.data || '', c.turno);
+      let pg = pdfPagina();
+      const paginas = [pg];
+      const sub = `Votação ${TIPOS[c.tipo].nome.toLowerCase()}${c.data ? '  ·  ' + c.data : ''}`;
+      pdfCabecalho(pg, c.titulo, sub, c.turno);
       let y = 44;
-      cargosDaColinha(c).forEach((x, idx) => {
+      cargosDaLista(c).forEach((x, idx) => {
+        if (y + 29 > 258) { pg = pdfPagina(); paginas.push(pg); pdfCabecalho(pg, c.titulo, sub, c.turno); y = 44; }
         pg.rect(10, y, 190, 29, 3, { stroke: '#0f172a', lw: 0.4 });
         pg.rect(16, y + 9.75, 9.5, 9.5, 4.75, { fill: '#0f172a' });
         const ordem = (idx + 1) + 'º';
         pg.texto(16 + (9.5 - 921 * 11 / 1000 * 25.4 / 72) / 2, y + 14.5 + 1.4, ordem, 11, true, '#ffffff');
-        pg.texto(30.5, y + 13, x.nome, 15, true, '#0f172a');
-        pg.texto(30.5, y + 19.5, x.digitos + ' dígitos', 8.5, false, '#64748b');
-        pdfDigitos(pg, 194, y + 5.5, (c.dados || {})[x.id], x.digitos, 14, 18, 2.5, 25, 0.5);
+        const muitos = x.digitos > 5, sobra = 194 - 33 - x.digitos * (muitos ? 11 : 16.5);
+        pg.texto(30.5, y + 13, x.nome, Math.min(15, 15 * sobra / larguraAprox(x.nome, 15)), true, '#0f172a');
+        pg.texto(30.5, y + 19.5, x.digitos + (x.digitos === 1 ? ' dígito' : ' dígitos'), 8.5, false, '#64748b');
+        if (muitos) pdfDigitos(pg, 194, y + 8, (c.dados || {})[x.id], x.digitos, 9.5, 13, 1.5, 18, 0.5);
+        else pdfDigitos(pg, 194, y + 5.5, (c.dados || {})[x.id], x.digitos, 14, 18, 2.5, 25, 0.5);
         y += 35;
       });
-      pdfRodape(pg, 262, 'Ordem de votação na urna eletrônica');
-      return [pg];
+      paginas.forEach((p) => pdfRodape(p, 262, rodapeLista(c)));
+      return paginas;
     }
 
+    const rodapeLista = (c) => c.tipo === 'outra' ? 'Anotação pessoal, na ordem escolhida' : 'Ordem de votação na urna eletrônica';
+
     function pdfMini(pg, x, y, c) {
-      const cargos = cargosDaColinha(c);
+      const cargos = cargosDaLista(c);
       const h = 10 + cargos.length * 9.6 + 8;
       pg.rect(x, y, 92, h, 3, { stroke: '#0f172a', lw: 0.4 });
       pg.texto(x + 4, y + 7, c.titulo.length > 22 ? c.titulo.slice(0, 21) + '...' : c.titulo, 11, true, '#0f172a');
-      pg.texto(x + 92 - 4 - 4754 * 8 / 1000 * 25.4 / 72, y + 6.8, c.turno + 'º TURNO', 8, true, '#475569');
+      if (c.turno) pg.texto(x + 92 - 4 - 4754 * 8 / 1000 * 25.4 / 72, y + 6.8, c.turno + 'º TURNO', 8, true, '#475569');
       pg.linha(x + 4, y + 10, x + 88, y + 10, 0.25, '#cbd5e1');
       cargos.forEach((cg, i) => {
         const ry = y + 12 + i * 9.6;
         pg.texto(x + 4, ry + 5.6, cg.curto, 8.5, true, '#0f172a');
-        pdfDigitos(pg, x + 88, ry, (c.dados || {})[cg.id], cg.digitos, 6.5, 8, 1.2, 12, 0.3);
+        if (cg.digitos > 5) pdfDigitos(pg, x + 88, ry + 0.5, (c.dados || {})[cg.id], cg.digitos, 4.6, 7, 0.8, 10, 0.3);
+        else pdfDigitos(pg, x + 88, ry, (c.dados || {})[cg.id], cg.digitos, 6.5, 8, 1.2, 12, 0.3);
       });
       if (c.data) pg.texto(x + 4, y + h - 3, c.data, 7, false, '#64748b');
       return h;
@@ -1998,11 +2040,11 @@
     function pdfFolhaLote(lista) {
       const paginas = [];
       let pg = pdfPagina();
-      pdfCabecalho(pg, lista.length + ' colinhas', '', 0);
+      pdfCabecalho(pg, lista.length + ' listas', '', 0);
       paginas.push(pg);
       let y = 44, col = 0, alturaLinha = 0;
       for (const c of lista) {
-        const h = 10 + cargosDaColinha(c).length * 9.6 + 8;
+        const h = 10 + cargosDaLista(c).length * 9.6 + 8;
         if (col === 0 && y + h > 268) {
           pg = pdfPagina(); paginas.push(pg); y = 12;
         }
@@ -2011,7 +2053,7 @@
         col++;
         if (col === 2) { col = 0; y += alturaLinha + 6; alturaLinha = 0; }
       }
-      paginas.forEach((p) => pdfRodape(p, 285, 'Ordem de votação na urna eletrônica'));
+      paginas.forEach((p) => pdfRodape(p, 285, 'Confira sempre o número na urna antes de confirmar'));
       return paginas;
     }
 
@@ -2050,14 +2092,14 @@
       const bin = gerarPdf(lista);
       const dataHoje = new Date().toISOString().slice(0, 10);
       const slug = lista.length === 1
-        ? lista[0].titulo.normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-zA-Z0-9]+/g, '_').replace(/^_|_$/g, '').toLowerCase() || 'colinha'
-        : 'colinhas';
+        ? lista[0].titulo.normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-zA-Z0-9]+/g, '_').replace(/^_|_$/g, '').toLowerCase() || 'lista'
+        : 'listas';
       const nome = `${slug}_${dataHoje}.pdf`;
       try {
         const cap = window.Capacitor && window.Capacitor.Plugins;
         if (cap && cap.Filesystem && cap.Share) {
           const arq = await cap.Filesystem.writeFile({ path: nome, data: btoa(bin), directory: 'CACHE' });
-          await cap.Share.share({ title: 'Colinha Eleitoral', files: [arq.uri], dialogTitle: 'Compartilhar PDF' });
+          await cap.Share.share({ title: 'Urnapad', files: [arq.uri], dialogTitle: 'Compartilhar PDF' });
           return;
         }
         // Fora do app (navegador): abre o PDF em nova aba
@@ -2075,7 +2117,7 @@
     function pedirFormatoCompartilhar(lista) {
       listaParaCompartilhar = lista;
       document.getElementById('formatoModalMsg').textContent =
-        lista.length === 1 ? `"${lista[0].titulo}"` : `${lista.length} colinhas selecionadas`;
+        lista.length === 1 ? `"${lista[0].titulo}"` : `${lista.length} listas selecionadas`;
       document.getElementById('formatoModal').classList.add('active');
     }
     function fecharModalFormato() {
@@ -2100,9 +2142,9 @@
         mostrarModalShare(texto);
       };
       if (S) {
-        S.share({ title: 'Colinha Eleitoral', text: texto, dialogTitle: 'Compartilhar colinha' }).catch(aoFalhar);
+        S.share({ title: 'Urnapad', text: texto, dialogTitle: 'Compartilhar lista' }).catch(aoFalhar);
       } else if (navigator.share) {
-        navigator.share({ title: 'Colinha Eleitoral', text: texto }).catch(aoFalhar);
+        navigator.share({ title: 'Urnapad', text: texto }).catch(aoFalhar);
       } else {
         mostrarModalShare(texto);
       }
@@ -2134,7 +2176,7 @@
     function imprimirPagina() {
       const P = window.Capacitor && window.Capacitor.Plugins && window.Capacitor.Plugins.Print;
       if (P) {
-        P.print({ name: 'Colinha Eleitoral' }).catch(() => window.print());
+        P.print({ name: 'Urnapad' }).catch(() => window.print());
       } else {
         window.print();
       }
@@ -2148,7 +2190,7 @@
     function digitosHtml(valor, qtd) {
       const v = String(valor || '');
       let h = '';
-      for (let k = 0; k < qtd; k++) h += `<span class="ps-d">${esc(v[k] || '')}</span>`;
+      for (let k = 0; k < qtd; k++) h += `<span class="ps-d">${/\d/.test(v[k] || '') ? v[k] : ''}</span>`;
       return h;
     }
 
@@ -2157,43 +2199,44 @@
       return `<div class="ps-foot"><span>${extra}</span><span>Impresso em ${agora}</span></div>`;
     }
 
-    // Folha cheia (1 colinha por página)
-    function folhaColinha(c) {
-      const linhas = cargosDaColinha(c).map((x, idx) => `
+    // Folha cheia (1 lista por página)
+    function folhaLista(c) {
+      const linhas = cargosDaLista(c).map((x, idx) => `
         <div class="ps-row">
           <div class="ps-order">${idx + 1}º</div>
-          <div class="ps-cargo">${x.nome}<span class="ps-sub">${x.digitos} dígitos</span></div>
-          <div class="ps-digits">${digitosHtml((c.dados || {})[x.id], x.digitos)}</div>
+          <div class="ps-cargo">${esc(x.nome)}<span class="ps-sub">${x.digitos} ${x.digitos === 1 ? "dígito" : "dígitos"}</span></div>
+          <div class="ps-digits${x.digitos > 5 ? " ps-muitos" : ""}">${digitosHtml((c.dados || {})[x.id], x.digitos)}</div>
         </div>`).join('');
       return `
         <section class="ps-page">
           <div class="ps-head">
             <div>
-              <div class="ps-brand">Colinha Eleitoral</div>
+              <div class="ps-brand">Urnapad</div>
               <div class="ps-title">${esc(c.titulo)}</div>
             </div>
             <div class="ps-meta">
-              <div class="ps-turno">${c.turno}º TURNO</div>
+              ${c.turno ? `<div class="ps-turno">${c.turno}º TURNO</div>` : ""}
+              <div>Votação ${TIPOS[c.tipo].nome.toLowerCase()}</div>
               <div>${esc(c.data || '')}</div>
             </div>
           </div>
           ${linhas}
-          ${rodapeFolha('Ordem de votação na urna eletrônica')}
+          ${rodapeFolha(rodapeLista(c))}
         </section>`;
     }
 
-    // Cartão compacto (várias colinhas por página)
-    function miniColinha(c) {
-      const linhas = cargosDaColinha(c).map(x => `
+    // Cartão compacto (várias listas por página)
+    function miniLista(c) {
+      const linhas = cargosDaLista(c).map(x => `
         <div class="ps-mini-row">
-          <span class="ps-mini-cargo">${x.curto}</span>
-          <span class="ps-digits">${digitosHtml((c.dados || {})[x.id], x.digitos)}</span>
+          <span class="ps-mini-cargo">${esc(x.curto)}</span>
+          <span class="ps-digits${x.digitos > 5 ? " ps-muitos" : ""}">${digitosHtml((c.dados || {})[x.id], x.digitos)}</span>
         </div>`).join('');
       return `
         <div class="ps-mini">
           <div class="ps-mini-head">
             <span class="ps-mini-title">${esc(c.titulo)}</span>
-            <span class="ps-mini-turno">${c.turno}º TURNO</span>
+            <span class="ps-mini-turno">${c.turno ? c.turno + "º TURNO" : ""}</span>
           </div>
           ${linhas}
           <div class="ps-mini-date">${esc(c.data || '')}</div>
@@ -2207,45 +2250,45 @@
       setTimeout(imprimirPagina, 150);
     }
 
-    function imprimirColinhaAtual() {
-      if (!colinhaAtivaId) return;
-      const c = colinhas.find(x => x.id === colinhaAtivaId);
+    function imprimirListaAtual() {
+      if (!listaAtivaId) return;
+      const c = listas.find(x => x.id === listaAtivaId);
       if (!c) return;
-      imprimirFolha(folhaColinha(Object.assign({}, c, { dados: coletarDadosForm(c.dados) })));
+      imprimirFolha(folhaLista(Object.assign({}, c, { dados: coletarDadosForm(c.dados) })));
     }
 
-    function imprimirColinhaUnica(id) {
-      const c = colinhas.find(x => x.id === id);
-      if (c) imprimirFolha(folhaColinha(c));
+    function imprimirListaUnica(id) {
+      const c = listas.find(x => x.id === id);
+      if (c) imprimirFolha(folhaLista(c));
     }
 
     function imprimirSelecionadas() {
       if (selecionados.size === 0) return;
-      const lista = colinhas.filter(c => selecionados.has(c.id));
-      if (lista.length === 1) { imprimirFolha(folhaColinha(lista[0])); return; }
+      const lista = listas.filter(c => selecionados.has(c.id));
+      if (lista.length === 1) { imprimirFolha(folhaLista(lista[0])); return; }
       imprimirFolha(`
         <section class="ps-page">
           <div class="ps-head">
             <div>
-              <div class="ps-brand">Colinha Eleitoral</div>
-              <div class="ps-title">${lista.length} colinhas</div>
+              <div class="ps-brand">Urnapad</div>
+              <div class="ps-title">${lista.length} listas</div>
             </div>
           </div>
-          <div class="ps-grid">${lista.map(miniColinha).join('')}</div>
-          ${rodapeFolha('Ordem de votação na urna eletrônica')}
+          <div class="ps-grid">${lista.map(miniLista).join('')}</div>
+          ${rodapeFolha('Confira sempre o número na urna antes de confirmar')}
         </section>`);
     }
 
     /* EXPORTAÇÃO E IMPORTAÇÃO NATIVAS (CAPACITOR SHARE + GAVETA ANDROID) */
     async function exportarBackup() {
-      if (colinhas.length === 0) {
-        mostrarCustomAlert('Aviso', 'Nenhuma colinha salva para exportar.', 'blue');
+      if (listas.length === 0) {
+        mostrarCustomAlert('Aviso', 'Nenhuma lista salva para exportar.', 'blue');
         return;
       }
 
-      const dadosJson = JSON.stringify(colinhas, null, 2);
+      const dadosJson = JSON.stringify(listas, null, 2);
       const dataHoje = new Date().toISOString().slice(0, 10);
-      const nomeArquivo = `backup_colinhas_${dataHoje}.json`;
+      const nomeArquivo = `urnapad_backup_${dataHoje}.json`;
 
       try {
         // Integração Capacitor Nativa
@@ -2265,7 +2308,7 @@
 
           if (Share) {
             await Share.share({
-              title: 'Salvar Backup da Colinha',
+              title: 'Salvar Backup da Lista',
               text: 'Selecione onde deseja salvar o backup:',
               url: fileUri,
               dialogTitle: 'Salvar ou Compartilhar Backup'
@@ -2317,17 +2360,17 @@
           return;
         }
         if (lista.length === 0) {
-          mostrarCustomAlert('Arquivo Inválido', 'O arquivo selecionado não contém colinhas válidas.', 'red');
+          mostrarCustomAlert('Arquivo Inválido', 'O arquivo selecionado não contém listas válidas.', 'red');
           return;
         }
-        if (colinhas.length === 0) {
+        if (listas.length === 0) {
           importPendente = lista;
           confirmarImportacao('substituir');
           return;
         }
         importPendente = lista;
         document.getElementById('importModalMsg').textContent =
-          `O arquivo tem ${lista.length} colinha(s) e você já tem ${colinhas.length} salva(s). O que deseja fazer?`;
+          `O arquivo tem ${lista.length} lista(s) e você já tem ${listas.length} salva(s). O que deseja fazer?`;
         document.getElementById('importModal').classList.add('active');
       };
       reader.readAsText(file);
@@ -2346,39 +2389,44 @@
 
       let adicionadas = lista.length;
       if (modo === 'mesclar') {
-        const ids = new Set(colinhas.map(c => c.id));
+        const ids = new Set(listas.map(c => c.id));
         const novas = lista.filter(c => !ids.has(c.id));
         adicionadas = novas.length;
-        colinhas = colinhas.concat(novas);
+        listas = listas.concat(novas);
       } else {
         // guarda cópia das atuais antes de substituir
-        if (colinhas.length > 0) Storage.set('colinhas_db_antes_import', JSON.stringify(colinhas));
-        colinhas = lista;
+        if (listas.length > 0) Storage.set('listas_db_antes_import', JSON.stringify(listas));
+        listas = lista;
       }
       selecionados.clear();
       salvarMemoria();
       renderizarListaSalvas();
-      abrirColinha(colinhas[0].id);
+      abrirLista(listas[0].id);
       mostrarCustomAlert('Backup Importado', modo === 'mesclar'
-        ? `${adicionadas} colinha(s) adicionada(s). As repetidas foram ignoradas.`
-        : `${colinhas.length} colinha(s) restaurada(s).`);
+        ? `${adicionadas} lista(s) adicionada(s). As repetidas foram ignoradas.`
+        : `${listas.length} lista(s) restaurada(s).`);
     }
 
     function alternarTema() {
       const b = document.body;
       const novo = b.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
       b.setAttribute('data-theme', novo);
-      Storage.set('colinha_theme', novo);
+      Storage.set('urnapad_theme', novo);
+      pintarBarras(novo);
     }
 
-    const tSalvo = Storage.get('colinha_theme') || 'dark';
+    const tSalvo = Storage.get('urnapad_theme') || 'dark';
     document.body.setAttribute('data-theme', tSalvo);
+    // Barras do Android na cor do tema
+    function pintarBarras(tema) { const P = nativo(); if (P && P.barras) P.barras({ escuro: tema !== 'light', cor: tema === 'light' ? '#f8fafc' : '#090d16' }).catch(() => {}); }
+    pintarBarras(tSalvo);
 
 
     /* ---------- SOBRE O APP / ATUALIZAÇÃO ---------- */
     const FASE_APP = 'Beta';                       // Beta → Release Candidate → Estável
     const BUILD_DATE = '__BUILD_DATE__';           // preenchido pelo build.sh
     const CHANGELOG = [
+      { v: '2.0', t: 'Novo nome: Urnapad. Escolha do tipo de votação: geral, municipal ou personalizada, com os cargos e a quantidade de números que você quiser. Cada número é guardado na hora em que você digita. Número com espaço vazio no meio não se junta mais.' },
       { v: '1.9', t: 'Textos de privacidade revisados e materiais de publicação na Google Play.' },
       { v: '1.8', t: 'Tela "Sobre o app" com informações da versão e atualização interna por APK.' },
       { v: '1.7', t: 'Compartilhar em PDF (A4) ou texto, com escolha do formato.' },
@@ -2386,9 +2434,9 @@
       { v: '1.5', t: 'Nova folha de impressão em A4 (individual e em lote).' },
       { v: '1.4', t: 'Impressão pelo gerenciador de impressão do Android.' },
       { v: '1.3', t: 'Edição de dígitos corrigida, substituição automática e botão limpar por cargo.' },
-      { v: '1.2', t: 'Recuperação automática das colinhas a partir da cópia de segurança.' },
+      { v: '1.2', t: 'Recuperação automática das listas a partir da cópia de segurança.' },
       { v: '1.1', t: 'Importação segura (mesclar ou substituir), proteção contra HTML nos títulos e dados por cargo estáveis.' },
-      { v: '1.0', t: 'Primeira versão: colinhas por turno, backup, tema claro/escuro.' }
+      { v: '1.0', t: 'Primeira versão: listas por turno, backup, tema claro/escuro.' }
     ];
     let infoApp = null;
     let apkPendente = null;
@@ -2426,7 +2474,7 @@
       document.getElementById('aboutDevice').innerHTML =
         linhaSobre('Android', info ? `${info.androidVersion} (API ${info.sdk})` : '—') +
         linhaSobre('Aparelho', info ? info.device : '—') +
-        linhaSobre('Colinhas salvas', String(colinhas.length)) +
+        linhaSobre('Listas salvas', String(listas.length)) +
         linhaSobre('Armazenamento', 'Local, neste aparelho');
 
       document.getElementById('aboutChangelog').innerHTML = CHANGELOG.map(
@@ -2474,7 +2522,7 @@
         const igual = apk.versionCode === apk.atualVersionCode;
         statusAtualizacao(igual
           ? `Este APK tem a mesma versão instalada (v${apk.versionName}). Deseja reinstalar?`
-          : `Atualizar para a versão v${apk.versionName}? Suas colinhas serão mantidas.`);
+          : `Atualizar para a versão v${apk.versionName}? Suas listas serão mantidas.`);
         document.getElementById('aboutUpdateButtons').hidden = true;
         document.getElementById('aboutConfirmButtons').hidden = false;
       } catch (err) {
@@ -2504,33 +2552,49 @@
     // Cópia de segurança: se o localStorage vier vazio (dados limpos pelo sistema), tenta recuperar do IndexedDB
     function restaurarDoIndexedDB() {
       try {
-        const req = indexedDB.open('ColinhaEleitoralDB', 1);
+        const req = indexedDB.open('UrnapadDB', 1);
         req.onupgradeneeded = (e) => e.target.result.createObjectStore('dados');
         req.onsuccess = (e) => {
           const db = e.target.result;
           if (!db.objectStoreNames.contains('dados')) return;
-          const get = db.transaction('dados', 'readonly').objectStore('dados').get('colinhas_db');
+          const get = db.transaction('dados', 'readonly').objectStore('dados').get('listas_db');
           get.onsuccess = () => {
-            if (colinhas.length > 0 || !get.result) return;
+            if (listas.length > 0 || !get.result) return;
             let lista = [];
             try { lista = normalizarLista(JSON.parse(get.result)); } catch (err) { return; }
             if (lista.length === 0) return;
-            colinhas = lista;
+            listas = lista;
             salvarMemoria();
-            abrirColinha(colinhas[0].id);
-            mostrarCustomAlert('Colinhas Recuperadas', `${colinhas.length} colinha(s) restaurada(s) da cópia de segurança.`, 'blue');
+            abrirLista(listas[0].id);
+            mostrarCustomAlert('Listas Recuperadas', `${listas.length} lista(s) restaurada(s) da cópia de segurança.`, 'blue');
           };
         };
       } catch (err) {}
     }
 
-    if (colinhas.length > 0) {
-      salvarMemoria(); // grava já no formato normalizado (migra colinhas antigas)
-      abrirColinha(colinhas[0].id);
-    } else {
-      mostrarTelaCriacao();
-      restaurarDoIndexedDB();
+    // Botão voltar do Android: devolve true se havia algo para fechar
+    window.voltarApp = function () {
+      const abertas = document.querySelectorAll('.modal.active');
+      if (abertas.length) { abertas.forEach(m => m.classList.remove('active')); return true; }
+      if (document.getElementById('drawer').classList.contains('active')) { fecharDrawer(); return true; }
+      if (editandoId) { abrirLista(editandoId); return true; }
+      if (!listaAtivaId && listas.length) { abrirLista(listas[0].id); return true; }
+      return false;
+    };
+
+    // Abre a cópia mais nova: a do navegador interno ou a do lado nativo
+    async function iniciar() {
+      const P = nativo();
+      if (P && P.ler) {
+        try {
+          const copia = JSON.parse((await P.ler()).texto || 'null');
+          if (copia && copia.em > (Number(Storage.get('listas_salvo_em')) || 0)) listas = normalizarLista(JSON.parse(copia.listas));
+        } catch (err) { /* sem cópia nativa: segue com a do navegador */ }
+      }
+      if (listas.length > 0) abrirLista(listas[0].id);
+      else { mostrarTelaCriacao(); restaurarDoIndexedDB(); }
     }
+    iniciar();
   </script>
 </body>
 </html>

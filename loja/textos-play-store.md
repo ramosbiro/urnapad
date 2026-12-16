@@ -1,8 +1,8 @@
 # Textos e respostas para o Google Play Console
 
 ## Identificação
-- **Nome do app (máx. 30):** `Colinha Eleitoral`  (17)
-- **Pacote:** `br.com.ramos.colinha` (não pode mudar depois de publicar)
+- **Nome do app (máx. 30):** `Urnapad: números para votar`  (28)
+- **Pacote:** `br.com.ramos.urnapad` (não pode mudar depois de publicar)
 - **Categoria sugerida:** Ferramentas (ou Estilo de vida). Tipo: Aplicativo. Gratuito.
 
 ## Descrição curta (máx. 80)
@@ -10,14 +10,21 @@
 
 ## Descrição completa (máx. 4000)
 ```
-Leve sua colinha de votação organizada e sempre à mão.
+Seus números para votar, organizados na ordem da urna.
 
-O Colinha Eleitoral é um caderno digital para anotar, antes de votar, os números que você pretende digitar na urna — na mesma ordem em que os cargos aparecem: Deputado Federal, Deputado Estadual, Senador (1ª e 2ª vagas), Governador e Presidente da República.
+O Urnapad é um caderno digital para anotar, antes de votar, os números que você pretende digitar na urna na mesma ordem em que os cargos aparecem.
+
+ESCOLHA O TIPO DE VOTAÇÃO
+• Geral: deputados, senador, governador e presidente
+• Municipal: vereador e prefeito
+• Personalizada: você cria os cargos e a quantidade de dígitos
+
+O celular não pode entrar na cabine de votação: imprima a lista ou copie no papel.
 
 PRINCIPAIS RECURSOS
 • Campos de dígitos por cargo, com avanço automático e substituição fácil
 • Suporte a 1º e 2º turno
-• Várias colinhas salvas (para você, familiares ou amigos), com nome, ordem personalizada e seleção em lote
+• Várias listas salvas (para você, familiares ou amigos), com nome, ordem personalizada e seleção em lote
 • Compartilhe como texto bem formatado ou como arquivo PDF, para qualquer aplicativo
 • Impressão em folha A4 pelo gerenciador de impressão do Android (individual ou em lote)
 • Backup em arquivo: exporte e importe, mesclando ou substituindo
@@ -26,10 +33,10 @@ PRINCIPAIS RECURSOS
 PRIVACIDADE EM PRIMEIRO LUGAR
 • Funciona sem internet
 • Sem cadastro, sem anúncios e sem rastreadores
-• Suas colinhas ficam armazenadas apenas no seu aparelho; o app não as envia a nenhum servidor
+• Suas listas ficam armazenadas apenas no seu aparelho; o app não as envia a nenhum servidor
 
 IMPORTANTE
-O Colinha Eleitoral é um aplicativo independente e não possui vínculo com a Justiça Eleitoral, o TSE, partidos políticos ou candidatos. Ele não simula a urna eletrônica nem registra voto. Confira sempre o número do candidato na urna antes de confirmar.
+O Urnapad é um aplicativo independente e não possui vínculo com a Justiça Eleitoral, o TSE, partidos políticos ou candidatos. Ele não simula a urna eletrônica nem registra voto. Confira sempre o número do candidato na urna antes de confirmar.
 ```
 
 ## Materiais gráficos (nesta pasta)

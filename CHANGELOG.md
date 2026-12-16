@@ -2,6 +2,14 @@
 
 Formato inspirado em [Keep a Changelog](https://keepachangelog.com/pt-BR/). Fase atual: **Beta**.
 
+## [2.0] — 2026-12-16 (build 11)
+- **Novo nome: Urnapad** (antes, Colinha Eleitoral), com ícone e cores próprios. O pacote passou a ser `br.com.ramos.urnapad`.
+- **Tipo de votação**: geral, municipal ou personalizada. Na personalizada, a pessoa cria os cargos e escolhe de 1 a 8 dígitos para cada um; a geral e a municipal também podem ser ajustadas.
+- Número com espaço vazio no meio não se junta mais (1_34 era salvo como 134).
+- Cada número é guardado na hora em que é digitado, mesmo que o celular feche o app em seguida. Limpar a lista agora pede confirmação.
+- Aviso de que o celular não pode entrar na cabine de votação.
+- PDF e impressão em mais de uma página quando há muitos cargos.
+
 ## [1.9] — 2026-10-05 (build 10)
 - Textos de privacidade revisados; tela "Sobre" informa o backup automático do Android.
 - Materiais de publicação na Google Play (política, textos, ícone, gráfico, capturas) e site do projeto.
