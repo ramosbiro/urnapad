@@ -3,9 +3,9 @@
 Formato inspirado em [Keep a Changelog](https://keepachangelog.com/pt-BR/). Fase atual: **Beta**.
 
 ## [3.0] — 2026-12-16 (build 13)
-- **Para o mundo inteiro:** o app sugere o país pela rede do celular, pelo chip ou pela região do aparelho, sem usar a localização, e já traz as votações de lá. Dá para trocar.
+- **Para o mundo inteiro:** o app sugere o país pela rede do celular, pelo chip ou pela região do aparelho, sem usar a localização, e já traz as votações de lá. Dá para trocar. São 33 países prontos; nos demais, a pessoa cria os votos.
 - **Seis formas de votar:** número, um nome, vários nomes, ordem de preferência, partido com preferências, sim ou não.
-- **Idiomas:** o app segue o idioma do aparelho e pode ser trocado no menu, inclusive os que se escrevem da direita para a esquerda.
+- **52 idiomas:** o app segue o idioma do aparelho e pode ser trocado no menu, inclusive os que se escrevem da direita para a esquerda.
 - Cada país mostra a regra sobre celular e anotação na cabine, com o link da fonte oficial.
 - PDF em qualquer alfabeto. As listas das versões anteriores continuam iguais.
 

@@ -1,0 +1,146 @@
+minhas	Chaguo zangu
+na_ordem	Kwa mpangilio wa kupiga kura
+pronto	Uko tayari kupiga kura?
+pronto_sub	Chagua aina ya uchaguzi na uandike chaguo zako kwa mpangilio utakaotumia kupiga kura.
+criar	Orodha mpya
+criar_abrir	Unda na ufungue
+nome_lista	Jina la orodha
+lista_n	Orodha {0}
+pais	Nchi ya uchaguzi
+pais_buscar	Tafuta nchi
+conferido	Tayari kutumika
+idioma	Lugha
+idioma_aparelho	Sawa na ya kifaa
+tipo	Aina ya uchaguzi
+propria	Maalum
+propria_sub	Unaunda kura mwenyewe
+turno	Duru
+turno_n	Duru ya {0}
+votos_ordem	Kura, kwa mpangilio wa kupiga
+votos_n	Kura: {0}
+mudar_votos	Badilisha, ondoa au ongeza kura
+add_voto	+ Ongeza kura
+voto_ph	Mfano: Bodi ya shule
+voto_nome	Jina la kura {0}
+voto_n	Kura {0}
+tirar	Ondoa
+menos	Punguza
+mais	Ongeza
+como_marca	Jinsi unavyopiga kura
+f_num	Ninaweka nambari
+f_nome	Ninachagua mmoja
+f_varios	Ninachagua kadhaa
+f_ordem	Ninapanga kwa upendeleo
+f_lista	Chama na mapendeleo
+f_sim	Ndiyo au hapana
+q_digitos	Tarakimu: {0}
+q_max	Hadi {0}
+ph_nome	Mgombea, chama au orodha ya chama
+ph_lista	Chama au orodha ya chama
+ph_pref	Pendeleo la {0}
+ph_escolha	Chaguo la {0}
+sim	Ndiyo
+nao	Hapana
+subir	Sogeza juu
+descer	Sogeza chini
+a_votar	Kura ya {0}
+limpar	Futa maandishi
+ajustar	Rekebisha kura na aina ya uchaguzi
+ajustar_t	Rekebisha orodha
+ajustar_sub	Badilisha kura na jinsi ya kupiga kura. Ulichokwisha kuandika kitabaki.
+salvar_ajustes	Hifadhi mabadiliko
+cancelar	Ghairi
+compartilhar	Shiriki
+salvar	Hifadhi
+imprimir	Chapisha
+excluir	Futa
+fechar	Funga
+voltar	Rudi
+entendi	Nimeelewa
+menu	Fungua menyu
+tema	Hali ya mwangaza au giza
+r_cel_nao	Simu haiwezi kutumiwa kwenye kibanda cha kupigia kura.
+r_cel_sim	Simu inaruhusiwa kwenye kibanda cha kupigia kura, lakini usipige picha ya kura yako.
+r_nota_sim	Unaweza kubeba maandishi yako kwenye karatasi.
+r_nota_nao	Hairuhusiwi kubeba maandishi: tumia Urnapad kujiandaa nyumbani pekee.
+r_confira	Uliza tume ya uchaguzi iwapo simu au maandishi yanaruhusiwa.
+r_varia	Karatasi ya kura hutofautiana kulingana na mahali. Rekebisha kura zilingane na yako.
+r_sem_ficha	Bado hatujakagua chaguzi za nchi hii. Unda kura kwa njia yako.
+r_fonte	Chanzo rasmi
+confira	Kagua kila wakati kabla ya kuthibitisha kura yako.
+pessoal	Maandishi ya binafsi, kwa mpangilio wa kupiga kura
+impresso	Imechapishwa tarehe {0}
+falta_nome	Kuna kura isiyo na jina
+falta_nome_m	Andika jina la kila kura au uondoe zilizo tupu.
+nenhum_voto	Ongeza angalau kura moja ili uunde orodha.
+renomear	Badilisha jina la orodha
+toque_renomear	Gusa ili ubadilishe jina
+limpar_t	Futa yaliyo kwenye orodha
+limpar_m	Ungependa kufuta kila kitu kilichoandikwa kwenye orodha hii? Kura zitabaki.
+salva	Orodha imehifadhiwa
+salva_m	"{0}" imehifadhiwa kwenye kifaa hiki.
+listas	Orodha zilizohifadhiwa
+so_aqui	Zimehifadhiwa kwenye kifaa hiki pekee
+exportar	Hamisha nakala
+importar	Ingiza nakala
+nenhuma	Hakuna orodha zilizohifadhiwa. Gusa kitufe kilicho juu ili uunde ya kwanza.
+vazia	Bado haijajazwa
+em_uso	INATUMIKA
+abrir	Fungua
+editando	Inahaririwa
+selecionar	Chagua zote
+excluir_m	Ungependa kufuta "{0}"? Huwezi kutendua hatua hii.
+excluir_n	Ungependa kufuta orodha ulizochagua ({0})? Huwezi kutendua hatua hii.
+comp_como	Shiriki kama
+comp_texto	Maandishi
+comp_pdf	Faili ya PDF
+listas_n	Orodha: {0}
+copiar	Nakili maandishi
+copiado	Maandishi yamenakiliwa
+erro_pdf	Imeshindwa kuunda PDF.
+erro	Hitilafu fulani imetokea
+nada_exportar	Hakuna orodha za kuhamisha.
+erro_ler	Faili hii si nakala ya Urnapad.
+importar_m	Orodha kwenye faili: {0}. Orodha kwenye kifaa hiki: {1}. Ungependa kufanya nini?
+juntar	Unganisha na zilizopo
+substituir	Badilisha zote
+importado	Nakala imeingizwa
+recuperadas	Orodha zimerejeshwa kutoka kwenye nakala rudufu.
+sobre	Kuhusu
+frase	Chaguo zako za kupiga kura, zimehifadhiwa na ziko kwa mpangilio sahihi.
+o_que_faz	Kazi za Urnapad
+faz_1	Inakuja na chaguzi za nchi yako na inakubali utakazounda mwenyewe.
+faz_2	Inachapisha kwenye A4 na kushiriki kama PDF au maandishi, ili uweze kubeba kwenye karatasi.
+faz_3	Inahifadhi kila chaguo papo hapo, kwenye kifaa chako pekee.
+atualizacao	Masasisho
+atu_sozinho	Sasisha kiotomatiki
+atu_sozinho_m	Hupakua toleo jipya na kulisakinisha unapotoka kwenye programu
+atu_procurar	Angalia masasisho
+atu_procurando	Inatafuta toleo jipya…
+atu_baixando	Inapakua toleo la {0}: {1}%
+atu_instalando	Inasakinisha toleo la {0}. Programu itafungwa, kisha unaweza kuifungua tena.
+atu_pronta	Toleo la {0} liko tayari. Litasakinishwa utakapotoka kwenye programu.
+atu_permitir	Toleo la {0} limepakuliwa. Ruhusu Urnapad isakinishe masasisho.
+atu_em_dia	Una toleo jipya zaidi.
+atu_sem_rede	Hakuna muunganisho wa intaneti kwa sasa. Programu itaendelea kufanya kazi.
+atu_falhou	Usakinishaji haukukamilika. Jaribu tena.
+atu_ligada	Urnapad huangalia yenyewe iwapo kuna toleo jipya.
+atu_desligada	Masasisho ya kiotomatiki yamezimwa.
+instalar	Sakinisha
+permitir	Ruhusu
+atu_feita	Urnapad imesasishwa kuwa toleo la {0}.
+ver_mudou	Angalia yaliyobadilika
+historico	Historia ya matoleo
+atual	La sasa
+versao	Toleo la {0}
+privacidade	Faragha na ilani
+priv_1	Urnapad haikusanyi wala kutuma unachoandika. Orodha hubaki kwenye kifaa; Android inaweza kuzijumuisha kwenye nakala rudufu ya akaunti yako ya Google.
+priv_pais	Nchi hupendekezwa kulingana na mtandao wa simu au eneo lililowekwa kwenye kifaa, bila kutumia mahali ulipo. Unaweza kuibadilisha.
+priv_rede	Mawasiliano pekee ya intaneti ni na GitHub, ili kujua iwapo kuna toleo jipya. Unaweza kuyazima hapo juu.
+priv_2	Hii ni programu huru, isiyo na uhusiano na mamlaka za uchaguzi, serikali, vyama wala wagombea. Chanzo rasmi cha kila nchi huonyeshwa kwenye orodha.
+l_site	Tovuti ya Urnapad
+l_priv	Sera ya faragha
+l_sugestao	Tuma pendekezo au tatizo
+l_codigo	Msimbo kwenye GitHub
+tecnicos	Maelezo ya kiufundi
+feito	Imetengenezwa na {0}

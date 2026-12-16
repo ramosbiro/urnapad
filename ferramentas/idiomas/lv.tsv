@@ -1,0 +1,146 @@
+minhas	Manas izvēles
+na_ordem	Balsošanas secībā
+pronto	Vai viss gatavs balsošanai?
+pronto_sub	Izvēlieties vēlēšanu veidu un pierakstiet savas izvēles tādā secībā, kādā balsosiet.
+criar	Jauns saraksts
+criar_abrir	Izveidot un atvērt
+nome_lista	Saraksta nosaukums
+lista_n	Saraksts {0}
+pais	Balsošanas valsts
+pais_buscar	Meklēt valsti
+conferido	Gatavs lietošanai
+idioma	Valoda
+idioma_aparelho	Tāda pati kā ierīcē
+tipo	Vēlēšanu veids
+propria	Pielāgots
+propria_sub	Balsojumus veidojat jūs
+turno	Kārta
+turno_n	{0}. kārta
+votos_ordem	Balsojumi balsošanas secībā
+votos_n	Balsojumi: {0}
+mudar_votos	Mainīt, noņemt vai pievienot balsojumus
+add_voto	+ Pievienot balsojumu
+voto_ph	Piem.: skolas padome
+voto_nome	{0}. balsojuma nosaukums
+voto_n	{0}. balsojums
+tirar	Noņemt
+menos	Mazāk
+mais	Vairāk
+como_marca	Kā jūs balsojat
+f_num	Ievadu numuru
+f_nome	Izvēlos vienu
+f_varios	Izvēlos vairākus
+f_ordem	Sakārtoju pēc prioritātes
+f_lista	Partija un prioritātes
+f_sim	Jā vai nē
+q_digitos	Cipari: {0}
+q_max	Līdz {0}
+ph_nome	Kandidāts, partija vai saraksts
+ph_lista	Partija vai saraksts
+ph_pref	{0}. prioritāte
+ph_escolha	{0}. izvēle
+sim	Jā
+nao	Nē
+subir	Pārvietot augšup
+descer	Pārvietot lejup
+a_votar	{0}. pēc kārtas
+limpar	Notīrīt
+ajustar	Pielāgot balsojumus un vēlēšanu veidu
+ajustar_t	Pielāgot sarakstu
+ajustar_sub	Mainiet balsojumus un balsošanas veidu. Jau pierakstītais saglabāsies.
+salvar_ajustes	Saglabāt izmaiņas
+cancelar	Atcelt
+compartilhar	Kopīgot
+salvar	Saglabāt
+imprimir	Drukāt
+excluir	Dzēst
+fechar	Aizvērt
+voltar	Atpakaļ
+entendi	Labi
+menu	Atvērt izvēlni
+tema	Gaišais vai tumšais režīms
+r_cel_nao	Balsošanas kabīnē nedrīkst lietot tālruni.
+r_cel_sim	Balsošanas kabīnē tālrunis ir atļauts, taču nefotografējiet savu balsojumu.
+r_nota_sim	Savas piezīmes varat ņemt līdzi uz papīra.
+r_nota_nao	Piezīmes ņemt līdzi nav atļauts: izmantojiet Urnapad tikai, lai sagatavotos mājās.
+r_confira	Noskaidrojiet vēlēšanu komisijā, vai ir atļauts tālrunis un piezīmes.
+r_varia	Vēlēšanu zīmes dažādās vietās atšķiras. Pielāgojiet balsojumus savai zīmei.
+r_sem_ficha	Šīs valsts vēlēšanas vēl neesam pārbaudījuši. Izveidojiet balsojumus pēc saviem ieskatiem.
+r_fonte	Oficiālais avots
+confira	Vienmēr pārbaudiet, pirms apstiprināt savu balsojumu.
+pessoal	Personiskas piezīmes balsošanas secībā
+impresso	Izdrukāts: {0}
+falta_nome	Trūkst balsojuma nosaukuma
+falta_nome_m	Ierakstiet katra balsojuma nosaukumu vai noņemiet tukšos.
+nenhum_voto	Lai izveidotu sarakstu, pievienojiet vismaz vienu balsojumu.
+renomear	Pārdēvēt sarakstu
+toque_renomear	Pieskarieties, lai pārdēvētu
+limpar_t	Notīrīt sarakstu
+limpar_m	Vai dzēst visu, kas pierakstīts šajā sarakstā? Balsojumi saglabāsies.
+salva	Saraksts saglabāts
+salva_m	"{0}" ir saglabāts šajā ierīcē.
+listas	Saglabātie saraksti
+so_aqui	Saglabāti tikai šajā ierīcē
+exportar	Eksportēt kopiju
+importar	Importēt kopiju
+nenhuma	Nav saglabātu sarakstu. Pieskarieties pogai augšā, lai izveidotu pirmo.
+vazia	Vēl nav aizpildīts
+em_uso	TIEK LIETOTS
+abrir	Atvērt
+editando	Tiek rediģēts
+selecionar	Atlasīt visus
+excluir_m	Vai dzēst "{0}"? Šo darbību nevar atsaukt.
+excluir_n	Vai dzēst atlasītos sarakstus ({0})? Šo darbību nevar atsaukt.
+comp_como	Kopīgot kā
+comp_texto	Teksts
+comp_pdf	PDF fails
+listas_n	Saraksti: {0}
+copiar	Kopēt tekstu
+copiado	Teksts nokopēts
+erro_pdf	Neizdevās izveidot PDF.
+erro	Radās problēma
+nada_exportar	Nav sarakstu, ko eksportēt.
+erro_ler	Šis fails nav Urnapad kopija.
+importar_m	Saraksti failā: {0}. Saraksti šajā ierīcē: {1}. Ko vēlaties darīt?
+juntar	Apvienot ar esošajiem
+substituir	Aizstāt visu
+importado	Kopija importēta
+recuperadas	Saraksti atjaunoti no dublējuma.
+sobre	Par lietotni
+frase	Jūsu izvēles balsošanai: saglabātas un pareizā secībā.
+o_que_faz	Ko dara Urnapad
+faz_1	Ietver jūsu valsts vēlēšanas un ļauj izveidot arī savas.
+faz_2	Drukā A4 formātā un kopīgo kā PDF vai tekstu, lai varat to ņemt līdzi uz papīra.
+faz_3	Katru izvēli saglabā uzreiz un tikai jūsu ierīcē.
+atualizacao	Atjauninājumi
+atu_sozinho	Atjaunināt automātiski
+atu_sozinho_m	Lejupielādē jauno versiju un instalē to, kad izejat no lietotnes
+atu_procurar	Meklēt atjauninājumus
+atu_procurando	Meklē jaunu versiju…
+atu_baixando	Lejupielādē versiju {0}: {1}%
+atu_instalando	Instalē versiju {0}. Lietotne tiks aizvērta, un pēc tam to varēs atvērt no jauna.
+atu_pronta	Versija {0} ir gatava. Tā tiks instalēta, kad iziesiet no lietotnes.
+atu_permitir	Versija {0} ir lejupielādēta. Atļaujiet Urnapad instalēt atjauninājumus.
+atu_em_dia	Jums ir jaunākā versija.
+atu_sem_rede	Pašlaik nav interneta savienojuma. Lietotne turpina darboties.
+atu_falhou	Instalēšana netika pabeigta. Mēģiniet vēlreiz.
+atu_ligada	Urnapad pats pārbauda, vai ir jauna versija.
+atu_desligada	Automātiskā atjaunināšana ir izslēgta.
+instalar	Instalēt
+permitir	Atļaut
+atu_feita	Urnapad ir atjaunināts uz versiju {0}.
+ver_mudou	Skatīt izmaiņas
+historico	Versiju vēsture
+atual	Pašreizējā
+versao	Versija {0}
+privacidade	Konfidencialitāte un paziņojums
+priv_1	Urnapad nevāc un nesūta to, ko pierakstāt. Saraksti paliek ierīcē; Android var tos iekļaut jūsu Google konta dublējumā.
+priv_pais	Valsts tiek ieteikta pēc mobilā tīkla vai ierīces reģiona, neizmantojot atrašanās vietu. Varat to mainīt.
+priv_rede	Vienīgais interneta pieprasījums ir uz GitHub, lai uzzinātu, vai ir jauna versija. To var izslēgt augstāk.
+priv_2	Šī ir neatkarīga lietotne, kas nav saistīta ar vēlēšanu iestādēm, valdībām, partijām vai kandidātiem. Katras valsts oficiālais avots ir norādīts sarakstā.
+l_site	Urnapad vietne
+l_priv	Konfidencialitātes politika
+l_sugestao	Nosūtīt ieteikumu vai problēmu
+l_codigo	Kods platformā GitHub
+tecnicos	Tehniskā informācija
+feito	Autors: {0}

@@ -12,7 +12,7 @@ gh release view "v$V" -R $REPO >/dev/null 2>&1 && { echo "v$V já foi publicada"
 "$B/apksigner" verify --print-certs "$A" | grep -q 2507f8037de51b7b070e74bea8f64e2c4ea861c0125dffffb86858a437564536 || { echo "assinatura diferente"; exit 1; }
 SHA=$(sha256sum "$A" | cut -d' ' -f1)
 for R in "$APP" .; do git -C "$R" add -A; git -C "$R" diff --cached --quiet || git -C "$R" commit -qm "Urnapad $V"; git -C "$R" push -q origin main; done
-{ awk -v v="[$V]" '/^## /{p=($2==v)} p && /^- /' CHANGELOG.md; printf '\n**Como instalar:** baixe o `Urnapad-%s.apk`, abra e permita a instalação. Quem já usa a 2.1 ou mais nova recebe sozinho.\n\nAplicativo independente, sem vínculo com a Justiça Eleitoral, o TSE, partidos ou candidatos.\n\nSHA-256 `%s`\n' "$V" "$SHA"; } > /tmp/urnapad-notas.md
+{ awk -v v="[$V]" '/^## /{p=($2==v)} p && /^- /' CHANGELOG.md; printf '\n**Como instalar:** baixe o `Urnapad-%s.apk`, abra e permita a instalação. Quem já usa a 2.1 ou mais nova recebe sozinho.\n\nAplicativo independente, sem vínculo com autoridades eleitorais, governos, partidos ou candidatos.\n\nSHA-256 `%s`\n' "$V" "$SHA"; } > /tmp/urnapad-notas.md
 gh release create "v$V" "$A" -R $REPO --target main -t "Urnapad $V" -F /tmp/urnapad-notas.md
 python3 - "$V" "$COD" "$(date +%d/%m/%Y)" "$SHA" "$(stat -c %s "$A")" > versao.json <<'P'
 import json,sys; v,c,d,s,t=sys.argv[1:]

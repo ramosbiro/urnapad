@@ -1,0 +1,146 @@
+minhas	Mga pinili ko
+na_ordem	Ayon sa pagkakasunod ng pagboto
+pronto	Handa ka na bang bumoto?
+pronto_sub	Piliin ang uri ng halalan at isulat ang mga pinili mo ayon sa pagkakasunod ng pagboto mo.
+criar	Bagong listahan
+criar_abrir	Gawin at buksan
+nome_lista	Pangalan ng listahan
+lista_n	Listahan {0}
+pais	Bansa ng halalan
+pais_buscar	Maghanap ng bansa
+conferido	Handa nang gamitin
+idioma	Wika
+idioma_aparelho	Kapareho ng sa device
+tipo	Uri ng halalan
+propria	Custom
+propria_sub	Ikaw ang gagawa ng mga boto
+turno	Round
+turno_n	Round {0}
+votos_ordem	Mga boto, ayon sa pagkakasunod
+votos_n	Mga boto: {0}
+mudar_votos	Baguhin, alisin, o dagdagan ang mga boto
+add_voto	+ Magdagdag ng boto
+voto_ph	Hal.: Lupon ng paaralan
+voto_nome	Pangalan ng boto {0}
+voto_n	Boto {0}
+tirar	Alisin
+menos	Bawasan
+mais	Dagdagan
+como_marca	Paano ka boboto
+f_num	Maglalagay ako ng numero
+f_nome	Pipili ako ng isa
+f_varios	Pipili ako ng ilan
+f_ordem	Iraranggo ko ayon sa gusto
+f_lista	Partido at mga preference
+f_sim	Oo o hindi
+q_digitos	Mga digit: {0}
+q_max	Hanggang {0}
+ph_nome	Kandidato, partido, o party-list
+ph_lista	Partido o party-list
+ph_pref	Preference {0}
+ph_escolha	Pinili {0}
+sim	Oo
+nao	Hindi
+subir	Itaas
+descer	Ibaba
+a_votar	Ika-{0} boto
+limpar	I-clear
+ajustar	Ayusin ang mga boto at uri ng halalan
+ajustar_t	Ayusin ang listahan
+ajustar_sub	Baguhin ang mga boto at ang paraan ng pagboto. Mananatili ang mga naisulat mo na.
+salvar_ajustes	I-save ang mga pagbabago
+cancelar	Kanselahin
+compartilhar	Ibahagi
+salvar	I-save
+imprimir	I-print
+excluir	I-delete
+fechar	Isara
+voltar	Bumalik
+entendi	OK
+menu	Buksan ang menu
+tema	Maliwanag o madilim na mode
+r_cel_nao	Hindi puwedeng gumamit ng cellphone sa voting booth.
+r_cel_sim	Puwede ang cellphone sa voting booth, pero huwag kunan ng litrato ang boto mo.
+r_nota_sim	Puwede mong dalhin ang tala mo sa papel.
+r_nota_nao	Hindi puwedeng magdala ng tala: gamitin lang ang Urnapad para maghanda sa bahay.
+r_confira	Alamin sa komisyon sa halalan kung puwede ang cellphone o ang pagdadala ng tala.
+r_varia	Iba-iba ang balota depende sa lugar. Iayon ang mga boto sa balota mo.
+r_sem_ficha	Hindi pa namin nasusuri ang mga halalan ng bansang ito. Gawin ang mga boto sa paraang gusto mo.
+r_fonte	Opisyal na source
+confira	Palaging suriin bago kumpirmahin ang boto mo.
+pessoal	Personal na tala, ayon sa pagkakasunod ng pagboto
+impresso	Na-print noong {0}
+falta_nome	May botong walang pangalan
+falta_nome_m	Isulat ang pangalan ng bawat boto o alisin ang mga walang laman.
+nenhum_voto	Magdagdag ng kahit isang boto para magawa ang listahan.
+renomear	Palitan ang pangalan ng listahan
+toque_renomear	I-tap para palitan ang pangalan
+limpar_t	I-clear ang listahan
+limpar_m	Burahin ang lahat ng naisulat sa listahang ito? Mananatili ang mga boto.
+salva	Na-save ang listahan
+salva_m	Naka-save sa device na ito ang "{0}".
+listas	Mga naka-save na listahan
+so_aqui	Sa device na ito lang naka-save
+exportar	Mag-export ng kopya
+importar	Mag-import ng kopya
+nenhuma	Walang naka-save na listahan. I-tap ang button sa itaas para gawin ang una.
+vazia	Hindi pa napupunan
+em_uso	GINAGAMIT
+abrir	Buksan
+editando	Ine-edit
+selecionar	Piliin lahat
+excluir_m	I-delete ang "{0}"? Hindi na ito maa-undo.
+excluir_n	I-delete ang mga napiling listahan ({0})? Hindi na ito maa-undo.
+comp_como	Ibahagi bilang
+comp_texto	Text
+comp_pdf	PDF file
+listas_n	Mga listahan: {0}
+copiar	Kopyahin ang text
+copiado	Nakopya ang text
+erro_pdf	Hindi nagawa ang PDF.
+erro	Nagkaroon ng problema
+nada_exportar	Walang listahang mae-export.
+erro_ler	Hindi kopya ng Urnapad ang file na ito.
+importar_m	Mga listahan sa file: {0}. Mga listahan sa device na ito: {1}. Ano ang gusto mong gawin?
+juntar	Isama sa mga kasalukuyan
+substituir	Palitan lahat
+importado	Na-import ang kopya
+recuperadas	Na-recover ang mga listahan mula sa backup na kopya.
+sobre	Tungkol dito
+frase	Ang mga pinili mo sa pagboto, naka-save at nasa tamang pagkakasunod.
+o_que_faz	Ang nagagawa ng Urnapad
+faz_1	Kasama na ang mga halalan ng bansa mo, at puwede ka ring gumawa ng sarili mo.
+faz_2	Nagpi-print sa A4 at nagbabahagi bilang PDF o text, para madala mo sa papel.
+faz_3	Sine-save agad ang bawat pinili, sa device mo lang.
+atualizacao	Update
+atu_sozinho	Awtomatikong mag-update
+atu_sozinho_m	Dina-download ang bagong bersyon at ini-install kapag lumabas ka sa app
+atu_procurar	Tingnan kung may update
+atu_procurando	Naghahanap ng bagong bersyon…
+atu_baixando	Dina-download ang bersyon {0}: {1}%
+atu_instalando	Ini-install ang bersyon {0}. Magsasara ang app at puwede na itong buksan ulit.
+atu_pronta	Handa na ang bersyon {0}. Mai-install ito kapag lumabas ka sa app.
+atu_permitir	Na-download ang bersyon {0}. Payagan ang Urnapad na mag-install ng mga update.
+atu_em_dia	Nasa iyo ang pinakabagong bersyon.
+atu_sem_rede	Walang koneksyon sa internet ngayon. Patuloy na gagana ang app.
+atu_falhou	Hindi natapos ang pag-install. Subukan ulit.
+atu_ligada	Kusang tinitingnan ng Urnapad kung may bagong bersyon.
+atu_desligada	Naka-off ang awtomatikong pag-update.
+instalar	I-install
+permitir	Payagan
+atu_feita	Na-update ang Urnapad sa {0}.
+ver_mudou	Tingnan ang mga nagbago
+historico	History ng bersyon
+atual	Kasalukuyan
+versao	Bersyon {0}
+privacidade	Privacy at paunawa
+priv_1	Hindi kinokolekta o ipinapadala ng Urnapad ang mga isinusulat mo. Nananatili sa device ang mga listahan; posibleng isama ng Android ang mga ito sa backup ng Google account mo.
+priv_pais	Iminumungkahi ang bansa batay sa mobile network o rehiyon ng device, nang hindi ginagamit ang lokasyon. Puwede mo itong palitan.
+priv_rede	Sa GitHub lang kumokonekta sa internet, para malaman kung may bagong bersyon. Puwede mo itong i-off sa itaas.
+priv_2	Independent na app ito, walang kaugnayan sa mga awtoridad sa halalan, pamahalaan, partido, o kandidato. Makikita sa listahan ang opisyal na source ng bawat bansa.
+l_site	Website ng Urnapad
+l_priv	Patakaran sa privacy
+l_sugestao	Magpadala ng mungkahi o problema
+l_codigo	Code sa GitHub
+tecnicos	Mga teknikal na detalye
+feito	Gawa ni {0}

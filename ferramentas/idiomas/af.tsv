@@ -1,0 +1,146 @@
+minhas	My keuses
+na_ordem	In stemvolgorde
+pronto	Gereed om te stem?
+pronto_sub	Kies die soort verkiesing en skryf jou keuses neer in die volgorde waarin jy gaan stem.
+criar	Nuwe lys
+criar_abrir	Skep en maak oop
+nome_lista	Naam van lys
+lista_n	Lys {0}
+pais	Land waar jy stem
+pais_buscar	Soek land
+conferido	Gereed vir gebruik
+idioma	Taal
+idioma_aparelho	Dieselfde as toestel
+tipo	Soort verkiesing
+propria	Gepasmaak
+propria_sub	Jy skep self die stemme
+turno	Rondte
+turno_n	Rondte {0}
+votos_ordem	Stemme, in stemvolgorde
+votos_n	Stemme: {0}
+mudar_votos	Verander, verwyder of voeg stemme by
+add_voto	+ Voeg stem by
+voto_ph	Bv.: Skoolbeheerliggaam
+voto_nome	Naam van stem {0}
+voto_n	Stem {0}
+tirar	Verwyder
+menos	Minder
+mais	Meer
+como_marca	Hoe jy stem
+f_num	Ek voer ’n nommer in
+f_nome	Ek kies een
+f_varios	Ek kies verskeie
+f_ordem	Ek rangskik volgens voorkeur
+f_lista	Party en voorkeure
+f_sim	Ja of nee
+q_digitos	Syfers: {0}
+q_max	Tot {0}
+ph_nome	Kandidaat, party of partylys
+ph_lista	Party of partylys
+ph_pref	Voorkeur {0}
+ph_escolha	Keuse {0}
+sim	Ja
+nao	Nee
+subir	Skuif op
+descer	Skuif af
+a_votar	Stem {0}
+limpar	Vee uit
+ajustar	Pas stemme en soort verkiesing aan
+ajustar_t	Pas die lys aan
+ajustar_sub	Verander die stemme en hoe jy stem. Wat jy reeds geskryf het, bly behoue.
+salvar_ajustes	Stoor veranderinge
+cancelar	Kanselleer
+compartilhar	Deel
+salvar	Stoor
+imprimir	Druk
+excluir	Skrap
+fechar	Maak toe
+voltar	Terug
+entendi	Het dit
+menu	Maak kieslys oop
+tema	Ligte of donker modus
+r_cel_nao	Selfone mag nie in die stemhokkie gebruik word nie.
+r_cel_sim	Selfone word in die stemhokkie toegelaat, maar moenie jou stem afneem nie.
+r_nota_sim	Jy mag jou notas op papier saamneem.
+r_nota_nao	Notas word nie toegelaat nie: gebruik Urnapad net om tuis voor te berei.
+r_confira	Vra die verkiesingskommissie of selfone of notas toegelaat word.
+r_varia	Stembriewe verskil van plek tot plek. Pas die stemme aan om by joune te pas.
+r_sem_ficha	Ons het nog nie hierdie land se verkiesings nagegaan nie. Skep die stemme op jou eie manier.
+r_fonte	Amptelike bron
+confira	Maak altyd seker voordat jy jou stem bevestig.
+pessoal	Persoonlike nota, in stemvolgorde
+impresso	Gedruk op {0}
+falta_nome	’n Stem het nie ’n naam nie
+falta_nome_m	Skryf ’n naam vir elke stem of verwyder die leës.
+nenhum_voto	Voeg minstens een stem by om die lys te skep.
+renomear	Hernoem die lys
+toque_renomear	Tik om te hernoem
+limpar_t	Vee die lys uit
+limpar_m	Vee alles uit wat in hierdie lys geskryf is? Die stemme bly behoue.
+salva	Lys gestoor
+salva_m	"{0}" is op hierdie toestel gestoor.
+listas	Gestoorde lyste
+so_aqui	Net op hierdie toestel gestoor
+exportar	Voer kopie uit
+importar	Voer kopie in
+nenhuma	Geen gestoorde lyste nie. Tik op die knoppie hierbo om die eerste een te skep.
+vazia	Nog nie ingevul nie
+em_uso	IN GEBRUIK
+abrir	Maak oop
+editando	Wysig tans
+selecionar	Kies alles
+excluir_m	Skrap "{0}"? Dit kan nie ontdoen word nie.
+excluir_n	Skrap die gekose lyste ({0})? Dit kan nie ontdoen word nie.
+comp_como	Deel as
+comp_texto	Teks
+comp_pdf	PDF-lêer
+listas_n	Lyste: {0}
+copiar	Kopieer teks
+copiado	Teks gekopieer
+erro_pdf	Kon nie die PDF skep nie.
+erro	Iets is fout
+nada_exportar	Geen lyste om uit te voer nie.
+erro_ler	Hierdie lêer is nie ’n Urnapad-kopie nie.
+importar_m	Lyste in die lêer: {0}. Lyste op hierdie toestel: {1}. Wat wil jy doen?
+juntar	Voeg by huidiges
+substituir	Vervang alles
+importado	Kopie ingevoer
+recuperadas	Lyste is uit die rugsteunkopie herstel.
+sobre	Meer oor
+frase	Jou stemkeuses, gestoor en in die regte volgorde.
+o_que_faz	Wat Urnapad doen
+faz_1	Kom met jou land se verkiesings en aanvaar dié wat jy self skep.
+faz_2	Druk op A4 en deel as PDF of teks, sodat jy dit op papier kan saamneem.
+faz_3	Stoor elke keuse dadelik, net op jou toestel.
+atualizacao	Opdaterings
+atu_sozinho	Dateer outomaties op
+atu_sozinho_m	Laai die nuwe weergawe af en installeer dit wanneer jy die app verlaat
+atu_procurar	Kyk vir opdaterings
+atu_procurando	Soek tans na ’n nuwe weergawe…
+atu_baixando	Laai tans weergawe {0} af: {1}%
+atu_instalando	Installeer tans weergawe {0}. Die app sal toemaak en kan dan weer oopgemaak word.
+atu_pronta	Weergawe {0} is gereed. Dit sal geïnstalleer word wanneer jy die app verlaat.
+atu_permitir	Weergawe {0} is afgelaai. Laat Urnapad toe om opdaterings te installeer.
+atu_em_dia	Jy het die nuutste weergawe.
+atu_sem_rede	Geen internetverbinding op die oomblik nie. Die app werk steeds.
+atu_falhou	Die installering is nie voltooi nie. Probeer weer.
+atu_ligada	Urnapad kyk self of daar ’n nuwe weergawe is.
+atu_desligada	Outomatiese opdaterings is af.
+instalar	Installeer
+permitir	Laat toe
+atu_feita	Urnapad is na {0} opgedateer.
+ver_mudou	Kyk wat verander het
+historico	Weergawegeskiedenis
+atual	Huidige
+versao	Weergawe {0}
+privacidade	Privaatheid en kennisgewing
+priv_1	Urnapad versamel of stuur nie wat jy skryf nie. Lyste bly op die toestel; Android kan dit by jou Google-rekening se rugsteun insluit.
+priv_pais	Die land word voorgestel volgens die selfoonnetwerk of toestel se streek, sonder om ligging te gebruik. Jy kan dit verander.
+priv_rede	Die enigste internetversoek is aan GitHub, om te kyk of daar ’n nuwe weergawe is. Jy kan dit hierbo afskakel.
+priv_2	Dit is ’n onafhanklike app, sonder enige verbintenis met verkiesingsowerhede, regerings, partye of kandidate. Elke land se amptelike bron word in die lys gewys.
+l_site	Urnapad-webwerf
+l_priv	Privaatheidsbeleid
+l_sugestao	Stuur ’n voorstel of probleem
+l_codigo	Kode op GitHub
+tecnicos	Tegniese besonderhede
+feito	Gemaak deur {0}
