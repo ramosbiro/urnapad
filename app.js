@@ -265,7 +265,7 @@ function regraDoPais(p) {
   const r = [];
   if (f.celular === 'proibido') r.push(t('r_cel_nao')); else if (f.celular === 'permitido') r.push(t('r_cel_sim'));
   if (f.anotacao === 'permitida') r.push(t('r_nota_sim')); else if (f.anotacao === 'proibida') r.push(t('r_nota_nao'));
-  if (r.length < 2) r.push(t('r_confira'));
+  if (f.anotacao === 'nao_definido') r.push(t('r_confira'));
   return { texto: r.join(' '), fonte: f.fonte || '' };
 }
 const htmlFonte = (u) => u ? ` <a href="${esc(u)}" target="_blank" rel="noopener">${esc(t('r_fonte'))}</a>` : '';

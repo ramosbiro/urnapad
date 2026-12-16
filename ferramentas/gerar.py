@@ -40,4 +40,6 @@ for p in sorted((R/'paises').glob('??.json')):
 if erros: sys.exit('\n'.join(erros))
 js = lambda v: json.dumps(v, ensure_ascii=False, separators=(',', ':'))
 (R.parent/'dados.js').write_text('// Gerado por ferramentas/gerar.py. Não editar à mão.\nconst TEXTOS = ' + js(T) + ';\nconst PAISES = ' + js(P) + ';\nconst NOVIDADES = ' + js(json.loads((R/'novidades.json').read_text())) + ';\n')
+# o site mostra as mesmas fichas do app
+(R.parent/'docs/paises.js').write_text('// Gerado por ferramentas/gerar.py. Não editar à mão.\nconst PAISES = ' + js(P) + ';\nconst FORMAS = ' + js({i: {k: T[i][k] for k in T[i] if k[:2] in ('f_', 'q_', 'r_')} for i in ('pt', 'en')}) + ';\nconst IDIOMAS = ' + js(sorted(T)) + ';\n')
 print(len(T), 'idiomas,', len(T['pt']), 'textos,', len(P), 'países:', ' '.join(P))
