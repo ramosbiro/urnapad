@@ -8,7 +8,7 @@ O **Urnapad** ("app") é um aplicativo independente que ajuda o eleitor a anotar
 - O app **não coleta, não envia e não compartilha** dados pessoais com o desenvolvedor nem com terceiros.
 - Tudo o que você digita fica **armazenado apenas no seu aparelho**.
 - O app **não tem anúncios, não usa ferramentas de análise (analytics) nem rastreadores** de terceiros e não exige cadastro ou login.
-- O app funciona **sem conexão com a internet**.
+- O app funciona **sem conexão com a internet**. Na versão baixada do site, ele consulta o GitHub para saber se há versão nova e baixá-la; nada do que você anota vai nessa consulta. Como em qualquer acesso a um site, o GitHub recebe o endereço de internet (IP) do aparelho. Você pode desligar em "Sobre".
 
 ## 2. Dados que você insere
 Os títulos e os números das listas ficam salvos localmente (armazenamento do próprio aplicativo no aparelho). O desenvolvedor **não tem acesso** a essas informações. Os números anotados podem, dependendo de como você os usar, refletir suas escolhas de voto; por isso o app **não os transmite a ninguém**.
@@ -22,7 +22,7 @@ Os títulos e os números das listas ficam salvos localmente (armazenamento do p
 O Android pode incluir os dados do app no backup automático da sua conta Google, conforme as configurações do seu aparelho. Esse recurso é controlado pelo sistema e por você; o desenvolvedor não recebe esses dados.
 
 ## 5. Permissões
-O app não solicita acesso a contatos, localização, câmera, microfone, fotos ou arquivos. Na versão distribuída fora da Google Play (APK direto), existe uma permissão opcional do Android para instalar atualizações escolhidas por você; ela só é usada quando você toca em "Buscar APK e atualizar".
+O app não solicita acesso a contatos, localização, câmera, microfone, fotos ou arquivos. Na versão distribuída fora da Google Play (APK direto), existe a permissão do Android para instalar aplicativos; ela é usada só para instalar as atualizações do próprio Urnapad. A versão da Google Play não tem essa permissão: lá, quem atualiza é a loja.
 
 ## 6. Crianças
 O app não é direcionado a menores de 16 anos e não coleta dados de ninguém, inclusive de crianças.

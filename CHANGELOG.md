@@ -2,6 +2,10 @@
 
 Formato inspirado em [Keep a Changelog](https://keepachangelog.com/pt-BR/). Fase atual: **Beta**.
 
+## [2.1] — 2026-12-16 (build 12)
+- **Atualização automática** na versão baixada do site: o app confere o `versao.json` deste repositório, baixa o APK, confere o SHA-256 e instala quando a pessoa sai do app. Dá para desligar em Sobre. Na versão da Google Play, quem atualiza é a loja.
+- **Tela Sobre** refeita, no padrão dos outros aplicativos.
+
 ## [2.0] — 2026-12-16 (build 11)
 - **Novo nome: Urnapad** (antes, Colinha Eleitoral), com ícone e cores próprios. O pacote passou a ser `br.com.ramos.urnapad`.
 - **Tipo de votação**: geral, municipal ou personalizada. Na personalizada, a pessoa cria os cargos e escolhe de 1 a 8 dígitos para cada um; a geral e a municipal também podem ser ajustadas.

@@ -30,7 +30,7 @@ Status em 05/10/2026: **v2.0 (build 11) em fase Beta**. Itens marcados já estã
 5. Compartilhar → PDF → conferir o arquivo
 6. Imprimir (individual e lote): o gerenciador abre, A4, margens
 7. Exportar backup, importar com *Mesclar* e *Substituir*
-8. Menu → Sobre o app → conferir versão, fase, canal; **Buscar APK e atualizar** com um APK de versão maior
+8. Menu → Sobre o app → conferir versão, fase, canal; **Atualização**: com uma versão anterior instalada, sair do app e ver se ele se atualiza
 9. 2º turno: só Governador e Presidente; alternar tema claro/escuro
 
 ## Fluxo de release
