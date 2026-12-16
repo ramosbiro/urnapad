@@ -1,0 +1,171 @@
+{
+ "c": "US",
+ "idiomas": [
+  "en"
+ ],
+ "tipos": [
+  {
+   "id": "geral",
+   "nome": {
+    "en": "General election (November)"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "pres",
+     "oficio": "presidente",
+     "nome": {
+      "en": "President and Vice President"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "sen",
+     "oficio": "senado",
+     "nome": {
+      "en": "U.S. Senator"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "rep",
+     "oficio": "camara",
+     "nome": {
+      "en": "U.S. Representative"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "gov",
+     "oficio": "governador",
+     "nome": {
+      "en": "Governor"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "ssen",
+     "oficio": "assembleia",
+     "nome": {
+      "en": "State Senator"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "srep",
+     "oficio": "assembleia",
+     "nome": {
+      "en": "State Representative"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "cond",
+     "oficio": "distrito",
+     "nome": {
+      "en": "County Commissioner"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "juiz",
+     "oficio": "juiz",
+     "nome": {
+      "en": "Judge"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "med",
+     "oficio": "referendo",
+     "nome": {
+      "en": "State or local ballot measure"
+     },
+     "voto": "sim"
+    }
+   ]
+  },
+  {
+   "id": "local",
+   "nome": {
+    "en": "City and school district election"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "pref",
+     "oficio": "prefeito",
+     "nome": {
+      "en": "Mayor"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "cons",
+     "oficio": "vereador",
+     "nome": {
+      "en": "Council Member"
+     },
+     "voto": "varios",
+     "max": 2
+    },
+    {
+     "id": "esc",
+     "oficio": "outro",
+     "nome": {
+      "en": "School Board Member"
+     },
+     "voto": "varios",
+     "max": 4
+    },
+    {
+     "id": "med",
+     "oficio": "referendo",
+     "nome": {
+      "en": "City or school district question"
+     },
+     "voto": "sim"
+    }
+   ]
+  }
+ ],
+ "varia": true,
+ "celular": "nao_definido",
+ "anotacao": "permitida",
+ "regra": "O portal oficial USA.gov diz que a pessoa pode levar anotações, guia do eleitor ou cédula de amostra para a cabine; alguns locais restringem o celular, então o conselho é levar em papel e conferir com o escritório eleitoral local.",
+ "fontes": [
+  {
+   "o": "autoridade eleitoral",
+   "url": "https://www.usa.gov/voting-and-elections"
+  },
+  {
+   "o": "anotação e celular na cabine",
+   "url": "https://www.usa.gov/who-you-can-vote-for"
+  },
+  {
+   "o": "eleições para o Congresso",
+   "url": "https://www.usa.gov/midterm-elections"
+  },
+  {
+   "o": "cargos estaduais e locais",
+   "url": "https://www.usa.gov/state-local-elections"
+  },
+  {
+   "o": "cédula-modelo: ordem e forma de voto (Minnesota, 2022)",
+   "url": "https://www.sos.mn.gov/media/4904/2022-primary-general-judicial-example-ballots.pdf"
+  },
+  {
+   "o": "cédula-modelo municipal e escolar (Minnesota, 2025)",
+   "url": "https://sos.mn.gov/media/ch5joli2/2025-city-and-school-district-general-election-example-ballot.pdf"
+  },
+  {
+   "o": "exemplo estadual de celular proibido (Texas)",
+   "url": "https://www.sos.state.tx.us/elections/laws/advisory2024-09.shtml"
+  },
+  {
+   "o": "exemplo estadual de celular aceito sem foto (Carolina do Norte)",
+   "url": "https://ncsbe.gov/about-elections/election-security/phone-usage-polls"
+  }
+ ],
+ "duvidas": "Não há cédula nacional: cargos, ordem e número de escolhas mudam por estado, condado e cidade. A ordem (federal, estadual, condado, juízes) e os máximos (2 no conselho, 4 no conselho escolar) vêm da cédula-modelo de Minnesota e são só exemplo. Presidente só a cada 4 anos (o voto popular escolhe os delegados do Colégio Eleitoral). Celular depende do estado: o Texas proíbe (lido em trecho de busca), a Carolina do Norte aceita sem foto nem comunicação. Não conferidos: estados com segundo turno (runoff) ou voto por ordem de preferência. Primárias ficaram de fora."
+}

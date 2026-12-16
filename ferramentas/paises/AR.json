@@ -1,0 +1,184 @@
+{
+ "c": "AR",
+ "idiomas": [
+  "es"
+ ],
+ "tipos": [
+  {
+   "id": "presidencial",
+   "nome": {
+    "en": "Presidential and legislative election",
+    "es": "Elecciones presidenciales"
+   },
+   "turnos": 2,
+   "cargos": [
+    {
+     "id": "pres",
+     "oficio": "presidente",
+     "nome": {
+      "en": "President and Vice President",
+      "es": "Presidente y Vicepresidente"
+     },
+     "voto": "nome",
+     "segundo": true
+    },
+    {
+     "id": "sen",
+     "oficio": "senado",
+     "nome": {
+      "en": "National Senators",
+      "es": "Senadores nacionales"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "dip",
+     "oficio": "camara",
+     "nome": {
+      "en": "National Deputies",
+      "es": "Diputados nacionales"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "psn",
+     "oficio": "outro",
+     "nome": {
+      "en": "Mercosur Parliament (national)",
+      "es": "Parlasur distrito nacional"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "psr",
+     "oficio": "outro",
+     "nome": {
+      "en": "Mercosur Parliament (regional)",
+      "es": "Parlasur distrito regional"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "legislativa",
+   "nome": {
+    "en": "Midterm legislative election",
+    "es": "Elecciones legislativas"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "sen",
+     "oficio": "senado",
+     "nome": {
+      "en": "National Senators",
+      "es": "Senadores nacionales"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "dip",
+     "oficio": "camara",
+     "nome": {
+      "en": "National Deputies",
+      "es": "Diputados nacionales"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "provincial",
+   "nome": {
+    "en": "Provincial and municipal election",
+    "es": "Elecciones provinciales y municipales"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "gov",
+     "oficio": "governador",
+     "nome": {
+      "en": "Governor and Vice Governor",
+      "es": "Gobernador y Vicegobernador"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "leg",
+     "oficio": "assembleia",
+     "nome": {
+      "en": "Provincial legislators",
+      "es": "Legisladores provinciales"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "int",
+     "oficio": "prefeito",
+     "nome": {
+      "en": "Mayor",
+      "es": "Intendente"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "con",
+     "oficio": "vereador",
+     "nome": {
+      "en": "City councillors",
+      "es": "Concejales"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "consulta",
+   "nome": {
+    "en": "Popular consultation",
+    "es": "Consulta popular"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "cons",
+     "oficio": "referendo",
+     "nome": {
+      "en": "Consultation question",
+      "es": "Pregunta de la consulta"
+     },
+     "voto": "sim"
+    }
+   ]
+  }
+ ],
+ "varia": true,
+ "celular": "nao_definido",
+ "anotacao": "nao_definido",
+ "regra": "O Código Eleitoral (art. 71, inciso g, pela Lei 27.781, de 2024) proíbe ao eleitor fotografar a Boleta Única durante a votação; não fala em proibir o porte do celular nem em anotação de papel.",
+ "fontes": [
+  {
+   "o": "autoridade eleitoral",
+   "url": "https://www.argentina.gob.ar/dine"
+  },
+  {
+   "o": "Código Eleitoral Nacional atualizado: Boleta Única (arts. 62 a 62 ter), proibições (71) e emissão do voto (94)",
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/15000-19999/19442/texact.htm"
+  },
+  {
+   "o": "Boleta Única de Papel",
+   "url": "https://www.argentina.gob.ar/boleta-unica"
+  },
+  {
+   "o": "perguntas frequentes da votação 2025",
+   "url": "https://www.argentina.gob.ar/sites/default/files/preguntas_frecuentes_2025.pdf"
+  },
+  {
+   "o": "consulta popular, Lei 25.432",
+   "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/65000-69999/67518/norma.htm"
+  }
+ ],
+ "duvidas": "A Boleta Única Papel vale para as eleições nacionais: uma marca por categoria, sem casa de lista completa. A ordem dos cargos segue o art. 62 bis; a ordem das linhas na cédula presidencial não foi confirmada (ela ainda não foi usada para presidente). Eleições provinciais e municipais têm lei própria (cédula, cargos e, em alguns lugares, segundo turno): os cargos listados são o modelo comum, sem conferência província a província. As PASO (primárias) ficaram de fora: o Senado aprovou a suspensão para 2027 em novembro de 2026 e a votação nos Deputados não foi confirmada. Parlasur está no Código, mas depende de convocação."
+}

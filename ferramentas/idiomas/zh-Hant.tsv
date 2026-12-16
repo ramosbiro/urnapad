@@ -1,0 +1,146 @@
+minhas	我的選擇
+na_ordem	依投票順序
+pronto	準備好投票了嗎？
+pronto_sub	選擇選舉類型，並依投票順序記下您的選擇。
+criar	新增清單
+criar_abrir	建立並開啟
+nome_lista	清單名稱
+lista_n	清單 {0}
+pais	投票國家/地區
+pais_buscar	搜尋國家/地區
+conferido	可直接使用
+idioma	語言
+idioma_aparelho	與裝置相同
+tipo	選舉類型
+propria	自訂
+propria_sub	自行建立投票項目
+turno	輪次
+turno_n	第 {0} 輪
+votos_ordem	投票項目（依投票順序）
+votos_n	投票項目：{0}
+mudar_votos	變更、移除或新增投票項目
+add_voto	+ 新增投票項目
+voto_ph	例如：里長
+voto_nome	投票項目 {0} 的名稱
+voto_n	投票項目 {0}
+tirar	移除
+menos	減少
+mais	增加
+como_marca	投票方式
+f_num	輸入號碼
+f_nome	選一個
+f_varios	選多個
+f_ordem	依偏好排序
+f_lista	政黨與偏好
+f_sim	同意或不同意
+q_digitos	位數：{0}
+q_max	最多 {0}
+ph_nome	候選人、政黨或名單
+ph_lista	政黨或名單
+ph_pref	偏好 {0}
+ph_escolha	選擇 {0}
+sim	同意
+nao	不同意
+subir	上移
+descer	下移
+a_votar	第 {0} 項
+limpar	清除
+ajustar	調整投票項目和選舉類型
+ajustar_t	調整清單
+ajustar_sub	可變更投票項目和投票方式，已記下的內容會保留。
+salvar_ajustes	儲存變更
+cancelar	取消
+compartilhar	分享
+salvar	儲存
+imprimir	列印
+excluir	刪除
+fechar	關閉
+voltar	返回
+entendi	我知道了
+menu	開啟選單
+tema	淺色或深色模式
+r_cel_nao	圈票處內不得使用手機。
+r_cel_sim	圈票處內可以使用手機，但不得拍攝選票。
+r_nota_sim	您可以攜帶紙本筆記。
+r_nota_nao	不得攜帶筆記：請只在家中使用 Urnapad 做準備。
+r_confira	請向選舉委員會確認是否可以使用手機或攜帶筆記。
+r_varia	選票因地區而異。請依您的選票調整投票項目。
+r_sem_ficha	我們尚未查核這個國家/地區的選舉。請自行建立投票項目。
+r_fonte	官方來源
+confira	確認投票前，請務必核對。
+pessoal	個人筆記，依投票順序
+impresso	列印日期：{0}
+falta_nome	投票項目缺少名稱
+falta_nome_m	請為每個投票項目填寫名稱，或移除空白項目。
+nenhum_voto	請至少新增一個投票項目，才能建立清單。
+renomear	重新命名清單
+toque_renomear	輕觸即可重新命名
+limpar_t	清除清單
+limpar_m	要清除這份清單中記下的所有內容嗎？投票項目會保留。
+salva	已儲存清單
+salva_m	「{0}」已儲存在這部裝置上。
+listas	已儲存的清單
+so_aqui	只儲存在這部裝置上
+exportar	匯出副本
+importar	匯入副本
+nenhuma	沒有已儲存的清單。輕觸上方按鈕即可建立第一份清單。
+vazia	尚未填寫
+em_uso	使用中
+abrir	開啟
+editando	編輯中
+selecionar	全選
+excluir_m	要刪除「{0}」嗎？這項操作無法復原。
+excluir_n	要刪除所選清單（{0}）嗎？這項操作無法復原。
+comp_como	分享格式
+comp_texto	文字
+comp_pdf	PDF 檔案
+listas_n	清單：{0}
+copiar	複製文字
+copiado	已複製文字
+erro_pdf	無法產生 PDF。
+erro	發生錯誤
+nada_exportar	沒有可匯出的清單。
+erro_ler	這個檔案不是 Urnapad 副本。
+importar_m	檔案中的清單：{0}。這部裝置上的清單：{1}。您要如何處理？
+juntar	與現有清單合併
+substituir	全部取代
+importado	已匯入副本
+recuperadas	已從備份還原清單。
+sobre	關於
+frase	您的投票選擇，妥善保存，順序正確。
+o_que_faz	Urnapad 的功能
+faz_1	內建您所在國家/地區的選舉，也可自行建立。
+faz_2	可列印成 A4，也能以 PDF 或文字分享，方便攜帶紙本。
+faz_3	每項選擇都會立即儲存，而且只存在您的裝置上。
+atualizacao	更新
+atu_sozinho	自動更新
+atu_sozinho_m	下載新版本，並在您離開應用程式時安裝
+atu_procurar	檢查更新
+atu_procurando	正在檢查新版本…
+atu_baixando	正在下載 {0} 版：{1}%
+atu_instalando	正在安裝 {0} 版。應用程式會關閉，之後可重新開啟。
+atu_pronta	{0} 版已準備就緒，將在您離開應用程式時安裝。
+atu_permitir	{0} 版已下載。請允許 Urnapad 安裝更新。
+atu_em_dia	您使用的是最新版本。
+atu_sem_rede	目前沒有網路連線。應用程式仍可正常使用。
+atu_falhou	安裝未完成。請再試一次。
+atu_ligada	Urnapad 會自動檢查新版本。
+atu_desligada	自動更新已關閉。
+instalar	安裝
+permitir	允許
+atu_feita	Urnapad 已更新至 {0} 版。
+ver_mudou	查看更新內容
+historico	版本記錄
+atual	目前
+versao	{0} 版
+privacidade	隱私權與聲明
+priv_1	Urnapad 不會收集或傳送您記下的內容。清單會留在裝置上；Android 可能會將其納入您的 Google 帳戶備份。
+priv_pais	國家/地區是依行動網路或裝置地區建議，不會使用位置資訊。您可以變更。
+priv_rede	唯一的網路要求是連線至 GitHub，確認是否有新版本。您可以在上方關閉。
+priv_2	這是獨立的應用程式，與選舉機關、政府、政黨或候選人均無關聯。各國家/地區的官方來源會顯示在清單中。
+l_site	Urnapad 網站
+l_priv	隱私權政策
+l_sugestao	提出建議或回報問題
+l_codigo	GitHub 上的程式碼
+tecnicos	技術詳細資料
+feito	由 {0} 製作

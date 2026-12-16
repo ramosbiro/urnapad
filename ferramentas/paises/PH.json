@@ -1,0 +1,331 @@
+{
+ "c": "PH",
+ "idiomas": [
+  "fil",
+  "en"
+ ],
+ "tipos": [
+  {
+   "id": "presidencial",
+   "nome": {
+    "en": "Presidential, national and local",
+    "fil": "Halalang Pampanguluhan"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "presidente",
+     "oficio": "presidente",
+     "nome": {
+      "en": "President",
+      "fil": "Pangulo"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "vice",
+     "oficio": "presidente",
+     "nome": {
+      "en": "Vice President",
+      "fil": "Pangalawang Pangulo"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "senador",
+     "oficio": "senado",
+     "nome": {
+      "en": "Senator",
+      "fil": "Senador"
+     },
+     "voto": "varios",
+     "max": 12
+    },
+    {
+     "id": "kinatawan",
+     "oficio": "camara",
+     "nome": {
+      "en": "Member, House of Representatives",
+      "fil": "Kinatawan ng Distrito"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "governador",
+     "oficio": "governador",
+     "nome": {
+      "en": "Governor",
+      "fil": "Gobernador"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "vice_gov",
+     "oficio": "governador",
+     "nome": {
+      "en": "Vice Governor",
+      "fil": "Bise Gobernador"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "panlalawigan",
+     "oficio": "assembleia",
+     "nome": {
+      "en": "Provincial Board member",
+      "fil": "Sangguniang Panlalawigan"
+     },
+     "voto": "varios",
+     "max": 10
+    },
+    {
+     "id": "prefeito",
+     "oficio": "prefeito",
+     "nome": {
+      "en": "Mayor",
+      "fil": "Alkalde"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "vice_pref",
+     "oficio": "prefeito",
+     "nome": {
+      "en": "Vice Mayor",
+      "fil": "Bise Alkalde"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "konsehal",
+     "oficio": "vereador",
+     "nome": {
+      "en": "City/Municipal Councilor",
+      "fil": "Konsehal (Sangguniang Bayan/Panlungsod)"
+     },
+     "voto": "varios",
+     "max": 12
+    },
+    {
+     "id": "partylist",
+     "oficio": "camara",
+     "nome": {
+      "en": "Party-list",
+      "fil": "Party-list"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "midterm",
+   "nome": {
+    "en": "Midterm, national and local",
+    "fil": "Halalang Pambansa at Lokal (midterm)"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "senador",
+     "oficio": "senado",
+     "nome": {
+      "en": "Senator",
+      "fil": "Senador"
+     },
+     "voto": "varios",
+     "max": 12
+    },
+    {
+     "id": "kinatawan",
+     "oficio": "camara",
+     "nome": {
+      "en": "Member, House of Representatives",
+      "fil": "Kinatawan ng Distrito"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "governador",
+     "oficio": "governador",
+     "nome": {
+      "en": "Governor",
+      "fil": "Gobernador"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "vice_gov",
+     "oficio": "governador",
+     "nome": {
+      "en": "Vice Governor",
+      "fil": "Bise Gobernador"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "panlalawigan",
+     "oficio": "assembleia",
+     "nome": {
+      "en": "Provincial Board member",
+      "fil": "Sangguniang Panlalawigan"
+     },
+     "voto": "varios",
+     "max": 10
+    },
+    {
+     "id": "prefeito",
+     "oficio": "prefeito",
+     "nome": {
+      "en": "Mayor",
+      "fil": "Alkalde"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "vice_pref",
+     "oficio": "prefeito",
+     "nome": {
+      "en": "Vice Mayor",
+      "fil": "Bise Alkalde"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "konsehal",
+     "oficio": "vereador",
+     "nome": {
+      "en": "City/Municipal Councilor",
+      "fil": "Konsehal (Sangguniang Bayan/Panlungsod)"
+     },
+     "voto": "varios",
+     "max": 12
+    },
+    {
+     "id": "partylist",
+     "oficio": "camara",
+     "nome": {
+      "en": "Party-list",
+      "fil": "Party-list"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "barangay",
+   "nome": {
+    "en": "Barangay",
+    "fil": "Halalang Pambarangay"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "punong",
+     "oficio": "distrito",
+     "nome": {
+      "en": "Punong Barangay (Barangay Captain)",
+      "fil": "Punong Barangay"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "kagawad",
+     "oficio": "distrito",
+     "nome": {
+      "en": "Sangguniang Barangay member (Kagawad)",
+      "fil": "Kagawad ng Barangay"
+     },
+     "voto": "varios",
+     "max": 7
+    }
+   ]
+  },
+  {
+   "id": "sk",
+   "nome": {
+    "en": "Youth council (SK)",
+    "fil": "Sangguniang Kabataan (SK)"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "sk_chair",
+     "oficio": "outro",
+     "nome": {
+      "en": "SK Chairperson",
+      "fil": "Tagapangulo ng SK"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "sk_kagawad",
+     "oficio": "outro",
+     "nome": {
+      "en": "SK member",
+      "fil": "Kagawad ng SK"
+     },
+     "voto": "varios",
+     "max": 7
+    }
+   ]
+  },
+  {
+   "id": "plebisito",
+   "nome": {
+    "en": "Plebiscite",
+    "fil": "Plebisito"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "pergunta",
+     "oficio": "referendo",
+     "nome": {
+      "en": "Plebiscite question",
+      "fil": "Tanong sa plebisito"
+     },
+     "voto": "sim"
+    }
+   ]
+  }
+ ],
+ "varia": true,
+ "celular": "nao_definido",
+ "anotacao": "nao_definido",
+ "regra": "É proibido usar celular ou câmera para copiar o conteúdo da cédula (Resolução COMELEC 11076/2024, art. 36, f); a COMELEC orienta levar a própria lista ('kodigo') em papel, e a resolução não proíbe de forma expressa apenas portar o celular.",
+ "fontes": [
+  {
+   "o": "autoridade eleitoral",
+   "url": "https://comelec.gov.ph/"
+  },
+  {
+   "o": "condutas proibidas ao votar e celular (Resolução COMELEC 11076)",
+   "url": "https://www.lawphil.net/administ/comelec/comres2024/comres_11076_2024.pdf"
+  },
+  {
+   "o": "cargos e datas (RA 7166)",
+   "url": "https://lawphil.net/statutes/repacts/ra1991/ra_7166_1991.html"
+  },
+  {
+   "o": "voto de party-list (RA 7941, art. 10)",
+   "url": "https://lawphil.net/statutes/repacts/ra1995/ra_7941_1995.html"
+  },
+  {
+   "o": "próxima eleição de barangay e SK: nov/2028 (RA 12326, de 24/09/2026)",
+   "url": "https://lawphil.net/statutes/repacts/ra2026/ra_12326_2026.html"
+  },
+  {
+   "o": "ordem da cédula de 2025 (imagem da COMELEC reproduzida por universidade)",
+   "url": "https://halalan2025.thebenildean.org/election-ballot-face.html"
+  },
+  {
+   "o": "lista pessoal 'kodigo' (imprensa citando a COMELEC)",
+   "url": "https://www.inquirer.net/?p=434866"
+  },
+  {
+   "o": "votos no Parlamento de Bangsamoro (imprensa)",
+   "url": "https://www.gmanetwork.com/news/topstories/nation/1001679/barmm-2026-elections-a-guide-to-the-parliamentary-voting-process/story/"
+  }
+ ],
+ "duvidas": "Anotação: a orientação do 'kodigo' é da COMELEC, mas só foi lida na imprensa. Celular: a imprensa traz falas do presidente da COMELEC ora admitindo consultar a lista no aparelho, ora desaconselhando; por isso nao_definido. Ordem confirmada na cédula de Manila de 2025 (senador, deputado, prefeito, vice, conselheiros; party-list no verso); a posição de governador, vice e conselho provincial entre deputado e prefeito, e a de presidente e vice no topo, não foi vista em documento oficial. O número de vagas locais muda por lugar: 10 (conselho provincial) e 12 (conselheiros) são tetos estimados; em muitas cidades não se vota para governador. Em barangay e SK a cédula é de papel e o eleitor ESCREVE os nomes (SK só de 15 a 30 anos; 7 vagas, conferido na imprensa). Em Bangsamoro os 6 votos setoriais são 2 para colonos e 1 cada para mulheres, jovens, ulamá e líderes tradicionais (um por setor, não 6 livres). Vice-presidente e vices são votos separados."
+}

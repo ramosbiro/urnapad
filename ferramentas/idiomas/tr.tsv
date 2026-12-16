@@ -1,0 +1,146 @@
+minhas	Seçimlerim
+na_ordem	Oy verme sırasına göre
+pronto	Oy vermeye hazır mısınız?
+pronto_sub	Seçim türünü belirleyin ve tercihlerinizi oy vereceğiniz sırayla yazın.
+criar	Yeni liste
+criar_abrir	Oluştur ve aç
+nome_lista	Liste adı
+lista_n	Liste {0}
+pais	Oy verilecek ülke
+pais_buscar	Ülke ara
+conferido	Kullanıma hazır
+idioma	Dil
+idioma_aparelho	Cihazla aynı
+tipo	Seçim türü
+propria	Özel
+propria_sub	Oyları siz oluşturursunuz
+turno	Tur
+turno_n	{0}. tur
+votos_ordem	Oylar, oy verme sırasıyla
+votos_n	Oylar: {0}
+mudar_votos	Oyları değiştir, kaldır veya ekle
+add_voto	+ Oy ekle
+voto_ph	Örn.: Mahalle muhtarı
+voto_nome	{0}. oyun adı
+voto_n	{0}. oy
+tirar	Kaldır
+menos	Daha az
+mais	Daha çok
+como_marca	Nasıl oy veriyorsunuz
+f_num	Numara giriyorum
+f_nome	Birini seçiyorum
+f_varios	Birkaçını seçiyorum
+f_ordem	Tercih sırasına koyuyorum
+f_lista	Parti ve tercihler
+f_sim	Evet veya hayır
+q_digitos	Basamak: {0}
+q_max	En fazla {0}
+ph_nome	Aday, parti veya liste
+ph_lista	Parti veya liste
+ph_pref	{0}. tercih
+ph_escolha	{0}. seçim
+sim	Evet
+nao	Hayır
+subir	Yukarı taşı
+descer	Aşağı taşı
+a_votar	{0}. sırada
+limpar	Temizle
+ajustar	Oyları ve seçim türünü düzenle
+ajustar_t	Listeyi düzenle
+ajustar_sub	Oyları ve oy verme şeklini değiştirin. Yazdıklarınız korunur.
+salvar_ajustes	Değişiklikleri kaydet
+cancelar	İptal
+compartilhar	Paylaş
+salvar	Kaydet
+imprimir	Yazdır
+excluir	Sil
+fechar	Kapat
+voltar	Geri
+entendi	Anladım
+menu	Menüyü aç
+tema	Açık veya koyu mod
+r_cel_nao	Oy verme kabininde telefon kullanılamaz.
+r_cel_sim	Oy verme kabininde telefona izin verilir, ancak oyunuzun fotoğrafını çekmeyin.
+r_nota_sim	Notlarınızı kâğıt üzerinde yanınızda götürebilirsiniz.
+r_nota_nao	Not götürmeye izin verilmez: Urnapad'i yalnızca evde hazırlanmak için kullanın.
+r_confira	Telefon kullanmaya veya not götürmeye izin verilip verilmediğini seçim kurulundan öğrenin.
+r_varia	Oy pusulası yere göre değişir. Oyları kendi pusulanıza göre düzenleyin.
+r_sem_ficha	Bu ülkenin seçimlerini henüz kontrol etmedik. Oyları istediğiniz gibi oluşturun.
+r_fonte	Resmî kaynak
+confira	Oyunuzu onaylamadan önce mutlaka kontrol edin.
+pessoal	Kişisel not, oy verme sırasına göre
+impresso	Yazdırma tarihi: {0}
+falta_nome	Oyun adı eksik
+falta_nome_m	Her oya bir ad yazın veya boş olanları kaldırın.
+nenhum_voto	Listeyi oluşturmak için en az bir oy ekleyin.
+renomear	Listeyi yeniden adlandır
+toque_renomear	Yeniden adlandırmak için dokunun
+limpar_t	Listeyi temizle
+limpar_m	Bu listeye yazılan her şey silinsin mi? Oylar kalır.
+salva	Liste kaydedildi
+salva_m	"{0}" bu cihazda saklanıyor.
+listas	Kayıtlı listeler
+so_aqui	Yalnızca bu cihazda saklanır
+exportar	Kopyayı dışa aktar
+importar	Kopyayı içe aktar
+nenhuma	Kayıtlı liste yok. İlkini oluşturmak için yukarıdaki düğmeye dokunun.
+vazia	Henüz doldurulmadı
+em_uso	KULLANIMDA
+abrir	Aç
+editando	Düzenleniyor
+selecionar	Tümünü seç
+excluir_m	"{0}" silinsin mi? Bu işlem geri alınamaz.
+excluir_n	Seçilen listeler ({0}) silinsin mi? Bu işlem geri alınamaz.
+comp_como	Paylaşım biçimi
+comp_texto	Metin
+comp_pdf	PDF dosyası
+listas_n	Listeler: {0}
+copiar	Metni kopyala
+copiado	Metin kopyalandı
+erro_pdf	PDF oluşturulamadı.
+erro	Bir sorun oluştu
+nada_exportar	Dışa aktarılacak liste yok.
+erro_ler	Bu dosya bir Urnapad kopyası değil.
+importar_m	Dosyadaki listeler: {0}. Bu cihazdaki listeler: {1}. Ne yapmak istersiniz?
+juntar	Mevcutlarla birleştir
+substituir	Tümünü değiştir
+importado	Kopya içe aktarıldı
+recuperadas	Listeler yedekten kurtarıldı.
+sobre	Hakkında
+frase	Oy verme tercihleriniz, kayıtlı ve doğru sırada.
+o_que_faz	Urnapad ne yapar
+faz_1	Ülkenizin seçimleriyle gelir, sizin oluşturduklarınızı da kabul eder.
+faz_2	A4'e yazdırır, PDF veya metin olarak paylaşır; böylece kâğıt üzerinde götürebilirsiniz.
+faz_3	Her tercihi anında, yalnızca cihazınıza kaydeder.
+atualizacao	Güncellemeler
+atu_sozinho	Otomatik güncelle
+atu_sozinho_m	Yeni sürümü indirir ve uygulamadan çıktığınızda yükler
+atu_procurar	Güncellemeleri denetle
+atu_procurando	Yeni sürüm aranıyor…
+atu_baixando	{0} sürümü indiriliyor: %{1}
+atu_instalando	{0} sürümü yükleniyor. Uygulama kapanacak, sonra yeniden açabilirsiniz.
+atu_pronta	{0} sürümü hazır. Uygulamadan çıktığınızda yüklenecek.
+atu_permitir	{0} sürümü indirildi. Urnapad'in güncelleme yüklemesine izin verin.
+atu_em_dia	En son sürümü kullanıyorsunuz.
+atu_sem_rede	Şu anda internet bağlantısı yok. Uygulama çalışmaya devam eder.
+atu_falhou	Yükleme tamamlanmadı. Tekrar deneyin.
+atu_ligada	Urnapad yeni sürümleri kendisi denetler.
+atu_desligada	Otomatik güncelleme kapalı.
+instalar	Yükle
+permitir	İzin ver
+atu_feita	Urnapad {0} sürümüne güncellendi.
+ver_mudou	Değişiklikleri gör
+historico	Sürüm geçmişi
+atual	Geçerli
+versao	Sürüm {0}
+privacidade	Gizlilik ve bilgilendirme
+priv_1	Urnapad yazdıklarınızı toplamaz ve göndermez. Listeler cihazda kalır; Android bunları Google hesabınızın yedeğine dahil edebilir.
+priv_pais	Ülke, konum kullanılmadan mobil şebekeye veya cihazın bölgesine göre önerilir. Değiştirebilirsiniz.
+priv_rede	İnternete yapılan tek istek, yeni sürüm olup olmadığını öğrenmek için GitHub'a gider. Bunu yukarıdan kapatabilirsiniz.
+priv_2	Bu bağımsız bir uygulamadır; seçim kurumlarıyla, hükûmetlerle, partilerle veya adaylarla bağlantısı yoktur. Her ülkenin resmî kaynağı listede gösterilir.
+l_site	Urnapad web sitesi
+l_priv	Gizlilik politikası
+l_sugestao	Öneri veya sorun bildir
+l_codigo	GitHub'daki kod
+tecnicos	Teknik ayrıntılar
+feito	Geliştiren: {0}

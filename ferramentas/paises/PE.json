@@ -1,0 +1,142 @@
+{
+ "c": "PE",
+ "idiomas": [
+  "es"
+ ],
+ "tipos": [
+  {
+   "id": "geral",
+   "nome": {
+    "en": "General election",
+    "es": "Elecciones generales"
+   },
+   "turnos": 2,
+   "cargos": [
+    {
+     "id": "pres",
+     "oficio": "presidente",
+     "nome": {
+      "en": "President and Vice Presidents",
+      "es": "Presidente y Vicepresidentes"
+     },
+     "voto": "nome",
+     "segundo": true
+    },
+    {
+     "id": "senn",
+     "oficio": "senado",
+     "nome": {
+      "en": "Senators (national)",
+      "es": "Senadores a nivel nacional"
+     },
+     "voto": "lista",
+     "max": 2
+    },
+    {
+     "id": "senr",
+     "oficio": "senado",
+     "nome": {
+      "en": "Senators (regional)",
+      "es": "Senadores a nivel regional"
+     },
+     "voto": "lista",
+     "max": 1
+    },
+    {
+     "id": "dip",
+     "oficio": "camara",
+     "nome": {
+      "en": "Deputies",
+      "es": "Diputados"
+     },
+     "voto": "lista",
+     "max": 2
+    },
+    {
+     "id": "pa",
+     "oficio": "outro",
+     "nome": {
+      "en": "Andean Parliament",
+      "es": "Parlamento Andino"
+     },
+     "voto": "lista",
+     "max": 2
+    }
+   ]
+  },
+  {
+   "id": "regional_municipal",
+   "nome": {
+    "en": "Regional and municipal election",
+    "es": "Elecciones regionales y municipales"
+   },
+   "turnos": 2,
+   "cargos": [
+    {
+     "id": "gov",
+     "oficio": "governador",
+     "nome": {
+      "en": "Regional Governor and Vice Governor",
+      "es": "Gobernador y Vicegobernador Regional"
+     },
+     "voto": "nome",
+     "segundo": true
+    },
+    {
+     "id": "cor",
+     "oficio": "assembleia",
+     "nome": {
+      "en": "Regional Councillor",
+      "es": "Consejero Regional"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "prov",
+     "oficio": "prefeito",
+     "nome": {
+      "en": "Provincial municipality",
+      "es": "Municipal Provincial"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "dist",
+     "oficio": "distrito",
+     "nome": {
+      "en": "District municipality",
+      "es": "Municipal Distrital"
+     },
+     "voto": "nome"
+    }
+   ]
+  }
+ ],
+ "varia": true,
+ "celular": "proibido",
+ "anotacao": "nao_definido",
+ "regra": "A ONPE proíbe celular e câmera dentro da câmara secreta, com aviso na própria cabine (Resolução Jefatural 000155-2026, art. 11); sobre o papel, o chefe da ONPE disse em 2026 que não se descarta entrar com os números anotados.",
+ "fontes": [
+  {
+   "o": "autoridade eleitoral",
+   "url": "https://www.onpe.gob.pe/"
+  },
+  {
+   "o": "cédula das eleições gerais 2026: ordem, colunas e voto preferencial",
+   "url": "https://busquedas.elperuano.pe/dispositivo/NL/2477923-1"
+  },
+  {
+   "o": "cédulas regionais e municipais 2026",
+   "url": "https://busquedas.elperuano.pe/dispositivo/NL/2526932-1"
+  },
+  {
+   "o": "celular na câmara secreta, RJ 000155-2026-JN/ONPE",
+   "url": "https://busquedas.elperuano.pe/dispositivo/NL/2556732-1"
+  },
+  {
+   "o": "anotação em papel (chefe da ONPE, diário oficial El Peruano)",
+   "url": "https://elperuano.pe/noticia/293269-elecciones-2026-sigue-estas-recomendaciones-de-la-onpe-para-electores-y-miembros-de-mesa"
+  }
+ ],
+ "duvidas": "Anotação: é declaração do chefe da ONPE noticiada no jornal oficial, não norma escrita. Voto preferencial é opcional: marca-se o símbolo do partido e se ESCREVE o número do candidato. A ordem dos cargos é a das colunas da cédula. Há seis modelos de cédula regional e municipal: alguns lugares votam só para o município. O voto municipal é numa lista só, com prefeito e vereadores. Referendo não foi conferido na lei. Quéchua e aimará também são oficiais onde predominam; os termos oficiais não foram procurados."
+}

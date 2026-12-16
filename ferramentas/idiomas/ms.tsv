@@ -1,0 +1,146 @@
+minhas	Pilihan saya
+na_ordem	Mengikut urutan mengundi
+pronto	Sedia untuk mengundi?
+pronto_sub	Pilih jenis pilihan raya dan catat pilihan anda mengikut urutan anda akan mengundi.
+criar	Senarai baharu
+criar_abrir	Cipta dan buka
+nome_lista	Nama senarai
+lista_n	Senarai {0}
+pais	Negara mengundi
+pais_buscar	Cari negara
+conferido	Sedia digunakan
+idioma	Bahasa
+idioma_aparelho	Sama seperti peranti
+tipo	Jenis pilihan raya
+propria	Tersuai
+propria_sub	Anda mencipta undi sendiri
+turno	Pusingan
+turno_n	Pusingan {0}
+votos_ordem	Undi, mengikut urutan mengundi
+votos_n	Undi: {0}
+mudar_votos	Tukar, alih keluar atau tambah undi
+add_voto	+ Tambah undi
+voto_ph	Contoh: Jawatankuasa PIBG
+voto_nome	Nama undi {0}
+voto_n	Undi {0}
+tirar	Alih keluar
+menos	Kurang
+mais	Lebih
+como_marca	Cara anda mengundi
+f_num	Memasukkan nombor
+f_nome	Memilih satu
+f_varios	Memilih beberapa
+f_ordem	Menyusun mengikut keutamaan
+f_lista	Parti dan keutamaan
+f_sim	Ya atau tidak
+q_digitos	Digit: {0}
+q_max	Hingga {0}
+ph_nome	Calon, parti atau senarai
+ph_lista	Parti atau senarai
+ph_pref	Keutamaan {0}
+ph_escolha	Pilihan {0}
+sim	Ya
+nao	Tidak
+subir	Alih ke atas
+descer	Alih ke bawah
+a_votar	Urutan {0}
+limpar	Kosongkan
+ajustar	Laraskan undi dan jenis pilihan raya
+ajustar_t	Laraskan senarai
+ajustar_sub	Tukar undi dan cara mengundi. Catatan anda akan kekal.
+salvar_ajustes	Simpan perubahan
+cancelar	Batal
+compartilhar	Kongsi
+salvar	Simpan
+imprimir	Cetak
+excluir	Padam
+fechar	Tutup
+voltar	Kembali
+entendi	Faham
+menu	Buka menu
+tema	Mod cerah atau gelap
+r_cel_nao	Telefon tidak boleh digunakan di petak mengundi.
+r_cel_sim	Telefon dibenarkan di petak mengundi, tetapi jangan ambil gambar undi anda.
+r_nota_sim	Anda boleh membawa catatan di atas kertas.
+r_nota_nao	Catatan tidak dibenarkan: gunakan Urnapad hanya untuk membuat persediaan di rumah.
+r_confira	Semak dengan suruhanjaya pilihan raya sama ada telefon atau catatan dibenarkan.
+r_varia	Kertas undi berbeza mengikut tempat. Laraskan undi supaya sepadan dengan kertas undi anda.
+r_sem_ficha	Kami belum menyemak pilihan raya negara ini. Cipta undi mengikut cara anda.
+r_fonte	Sumber rasmi
+confira	Sentiasa semak sebelum mengesahkan undi anda.
+pessoal	Catatan peribadi, mengikut urutan mengundi
+impresso	Dicetak pada {0}
+falta_nome	Nama undi belum diisi
+falta_nome_m	Tulis nama untuk setiap undi atau alih keluar yang kosong.
+nenhum_voto	Tambah sekurang-kurangnya satu undi untuk mencipta senarai.
+renomear	Namakan semula senarai
+toque_renomear	Ketik untuk menamakan semula
+limpar_t	Kosongkan senarai
+limpar_m	Padamkan semua catatan dalam senarai ini? Undi akan kekal.
+salva	Senarai disimpan
+salva_m	"{0}" disimpan pada peranti ini.
+listas	Senarai yang disimpan
+so_aqui	Disimpan pada peranti ini sahaja
+exportar	Eksport salinan
+importar	Import salinan
+nenhuma	Tiada senarai yang disimpan. Ketik butang di atas untuk mencipta yang pertama.
+vazia	Belum diisi
+em_uso	DIGUNAKAN
+abrir	Buka
+editando	Mengedit
+selecionar	Pilih semua
+excluir_m	Padamkan "{0}"? Tindakan ini tidak boleh dibuat asal.
+excluir_n	Padamkan senarai yang dipilih ({0})? Tindakan ini tidak boleh dibuat asal.
+comp_como	Kongsi sebagai
+comp_texto	Teks
+comp_pdf	Fail PDF
+listas_n	Senarai: {0}
+copiar	Salin teks
+copiado	Teks disalin
+erro_pdf	Tidak dapat mencipta PDF.
+erro	Ada masalah berlaku
+nada_exportar	Tiada senarai untuk dieksport.
+erro_ler	Fail ini bukan salinan Urnapad.
+importar_m	Senarai dalam fail: {0}. Senarai pada peranti ini: {1}. Apakah yang anda mahu lakukan?
+juntar	Gabung dengan yang ada
+substituir	Gantikan semua
+importado	Salinan diimport
+recuperadas	Senarai dipulihkan daripada sandaran.
+sobre	Perihal
+frase	Pilihan undi anda, disimpan dan dalam urutan yang betul.
+o_que_faz	Fungsi Urnapad
+faz_1	Disertakan dengan pilihan raya negara anda dan menerima yang anda cipta sendiri.
+faz_2	Mencetak pada A4 dan berkongsi sebagai PDF atau teks, supaya anda boleh membawanya di atas kertas.
+faz_3	Menyimpan setiap pilihan serta-merta, pada peranti anda sahaja.
+atualizacao	Kemas kini
+atu_sozinho	Kemas kini automatik
+atu_sozinho_m	Memuat turun versi baharu dan memasangnya apabila anda keluar daripada apl
+atu_procurar	Semak kemas kini
+atu_procurando	Menyemak versi baharu…
+atu_baixando	Memuat turun versi {0}: {1}%
+atu_instalando	Memasang versi {0}. Apl akan ditutup dan boleh dibuka semula.
+atu_pronta	Versi {0} sedia. Versi ini akan dipasang apabila anda keluar daripada apl.
+atu_permitir	Versi {0} telah dimuat turun. Benarkan Urnapad memasang kemas kini.
+atu_em_dia	Anda mempunyai versi terbaharu.
+atu_sem_rede	Tiada sambungan Internet sekarang. Apl masih berfungsi.
+atu_falhou	Pemasangan tidak selesai. Cuba lagi.
+atu_ligada	Urnapad menyemak versi baharu secara automatik.
+atu_desligada	Kemas kini automatik dimatikan.
+instalar	Pasang
+permitir	Benarkan
+atu_feita	Urnapad telah dikemas kini kepada versi {0}.
+ver_mudou	Lihat perubahan
+historico	Sejarah versi
+atual	Semasa
+versao	Versi {0}
+privacidade	Privasi dan notis
+priv_1	Urnapad tidak mengumpul atau menghantar catatan anda. Senarai kekal pada peranti; Android mungkin memasukkannya dalam sandaran Akaun Google anda.
+priv_pais	Negara dicadangkan berdasarkan rangkaian mudah alih atau rantau peranti, tanpa menggunakan lokasi. Anda boleh menukarnya.
+priv_rede	Satu-satunya permintaan Internet adalah kepada GitHub, untuk menyemak versi baharu. Anda boleh mematikannya di atas.
+priv_2	Ini ialah apl bebas, tiada kaitan dengan badan pilihan raya, kerajaan, parti atau calon. Sumber rasmi setiap negara dipaparkan dalam senarai.
+l_site	Laman web Urnapad
+l_priv	Dasar privasi
+l_sugestao	Hantar cadangan atau masalah
+l_codigo	Kod di GitHub
+tecnicos	Butiran teknikal
+feito	Dibuat oleh {0}

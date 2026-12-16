@@ -1,0 +1,101 @@
+{
+ "c": "ZA",
+ "idiomas": [
+  "en"
+ ],
+ "tipos": [
+  {
+   "id": "nacional",
+   "nome": {
+    "en": "National and provincial elections"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "nacional",
+     "oficio": "camara",
+     "nome": {
+      "en": "National ballot (National Assembly)"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "regional",
+     "oficio": "camara",
+     "nome": {
+      "en": "Regional ballot (National Assembly)"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "provincial",
+     "oficio": "assembleia",
+     "nome": {
+      "en": "Provincial legislature"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "municipal",
+   "nome": {
+    "en": "Municipal elections"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "ward",
+     "oficio": "vereador",
+     "nome": {
+      "en": "Ward councillor"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "pr",
+     "oficio": "vereador",
+     "nome": {
+      "en": "Municipal council (party, PR)"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "distrito",
+     "oficio": "distrito",
+     "nome": {
+      "en": "District council (party, PR)"
+     },
+     "voto": "nome"
+    }
+   ]
+  }
+ ],
+ "varia": true,
+ "celular": "nao_definido",
+ "anotacao": "nao_definido",
+ "regra": "A Comissão Eleitoral afirma que é proibido levar câmera ou equipamento fotográfico para a cabine e que fotografar a cédula marcada é crime (multa ou até 1 ano de prisão); o celular não é recolhido na entrada, e não há regra localizada sobre anotação em papel.",
+ "fontes": [
+  {
+   "o": "autoridade eleitoral",
+   "url": "https://www.elections.org.za/"
+  },
+  {
+   "o": "três cédulas nacionais e provinciais, um X em cada (IEC)",
+   "url": "https://www.elections.org.za/pw/Documents/Outreach/Factsheets/IEC%203%20Ballots%20Factsheet.pdf"
+  },
+  {
+   "o": "cédulas municipais de 2026 (governo)",
+   "url": "https://www.sanews.gov.za/south-africa/ready-vote-know-what-expect-election-day"
+  },
+  {
+   "o": "câmera na cabine e foto da cédula (nota da IEC, 2014)",
+   "url": "https://www.gov.za/news/media-statements/electoral-commission-calls-responsible-voting-selfies-05-may-2014"
+  },
+  {
+   "o": "foto da cédula ainda ilegal em nov/2026 (imprensa citando a IEC)",
+   "url": "https://www.ewn.co.za/2026/11/04/no-ballot-selfies-please-iec-shares-last-minute-voting-tips-ahead-of-elections"
+  }
+ ],
+ "duvidas": "Celular como 'proibido' é leitura da nota da IEC de 2014 (câmera na cabine); em 2026 a imprensa só confirma a proibição de fotografar a cédula, e o regulamento não foi lido. Nas cidades metropolitanas são 2 cédulas municipais (sem a do distrito). A ordem das cédulas é a do material da IEC, não uma ordem legal. O país tem 12 línguas oficiais; só inglês, africâner e zulu foram incluídos, e os termos nas duas últimas não foram conferidos em documento oficial. Referendo é possível pela Constituição, mas não há um em vigor e ficou de fora."
+}

@@ -1,0 +1,146 @@
+minhas	내 선택
+na_ordem	투표 순서대로
+pronto	투표할 준비가 되셨나요?
+pronto_sub	선거 종류를 고르고, 투표할 순서대로 선택을 적어 두세요.
+criar	새 목록
+criar_abrir	만들고 열기
+nome_lista	목록 이름
+lista_n	목록 {0}
+pais	투표 국가
+pais_buscar	국가 검색
+conferido	바로 사용 가능
+idioma	언어
+idioma_aparelho	기기와 동일
+tipo	선거 종류
+propria	맞춤 설정
+propria_sub	투표 항목을 직접 만듭니다
+turno	투표 차수
+turno_n	{0}차 투표
+votos_ordem	투표 항목(투표 순서)
+votos_n	투표 항목: {0}
+mudar_votos	투표 항목 변경, 제거 또는 추가
+add_voto	+ 투표 항목 추가
+voto_ph	예: 교육감
+voto_nome	투표 항목 {0} 이름
+voto_n	투표 항목 {0}
+tirar	제거
+menos	줄이기
+mais	늘리기
+como_marca	투표 방법
+f_num	번호 입력
+f_nome	하나 선택
+f_varios	여러 개 선택
+f_ordem	선호 순위 매기기
+f_lista	정당 및 선호 후보
+f_sim	찬성 또는 반대
+q_digitos	자릿수: {0}
+q_max	최대 {0}
+ph_nome	후보, 정당 또는 명부
+ph_lista	정당 또는 명부
+ph_pref	{0}순위
+ph_escolha	선택 {0}
+sim	찬성
+nao	반대
+subir	위로 이동
+descer	아래로 이동
+a_votar	{0}번째
+limpar	지우기
+ajustar	투표 항목 및 선거 종류 조정
+ajustar_t	목록 조정
+ajustar_sub	투표 항목과 투표 방법을 바꿀 수 있습니다. 적어 둔 내용은 그대로 유지됩니다.
+salvar_ajustes	변경사항 저장
+cancelar	취소
+compartilhar	공유
+salvar	저장
+imprimir	인쇄
+excluir	삭제
+fechar	닫기
+voltar	뒤로
+entendi	확인
+menu	메뉴 열기
+tema	밝은 모드 또는 어두운 모드
+r_cel_nao	기표소에서는 휴대전화를 사용할 수 없습니다.
+r_cel_sim	기표소에서 휴대전화를 사용할 수 있지만, 투표 내용을 촬영하지 마세요.
+r_nota_sim	메모를 종이로 가져갈 수 있습니다.
+r_nota_nao	메모를 가져갈 수 없습니다. Urnapad는 집에서 준비할 때만 사용하세요.
+r_confira	휴대전화 사용이나 메모 지참이 가능한지 선거관리위원회에 확인하세요.
+r_varia	투표용지는 지역마다 다릅니다. 내 투표용지에 맞게 투표 항목을 조정하세요.
+r_sem_ficha	이 국가의 선거는 아직 확인하지 못했습니다. 원하는 대로 투표 항목을 만드세요.
+r_fonte	공식 출처
+confira	투표를 확정하기 전에 항상 확인하세요.
+pessoal	개인 메모, 투표 순서대로
+impresso	인쇄일: {0}
+falta_nome	투표 항목 이름이 없습니다
+falta_nome_m	각 투표 항목의 이름을 입력하거나 빈 항목을 제거하세요.
+nenhum_voto	목록을 만들려면 투표 항목을 하나 이상 추가하세요.
+renomear	목록 이름 변경
+toque_renomear	탭하여 이름 변경
+limpar_t	목록 지우기
+limpar_m	이 목록에 적은 내용을 모두 지울까요? 투표 항목은 유지됩니다.
+salva	목록 저장됨
+salva_m	'{0}' 목록이 이 기기에 저장되어 있습니다.
+listas	저장된 목록
+so_aqui	이 기기에만 저장됨
+exportar	사본 내보내기
+importar	사본 가져오기
+nenhuma	저장된 목록이 없습니다. 위의 버튼을 탭하여 첫 목록을 만드세요.
+vazia	아직 작성하지 않음
+em_uso	사용 중
+abrir	열기
+editando	수정 중
+selecionar	모두 선택
+excluir_m	'{0}' 목록을 삭제할까요? 이 작업은 취소할 수 없습니다.
+excluir_n	선택한 목록({0})을 삭제할까요? 이 작업은 취소할 수 없습니다.
+comp_como	공유 형식
+comp_texto	텍스트
+comp_pdf	PDF 파일
+listas_n	목록: {0}
+copiar	텍스트 복사
+copiado	텍스트 복사됨
+erro_pdf	PDF를 만들 수 없습니다.
+erro	문제가 발생했습니다
+nada_exportar	내보낼 목록이 없습니다.
+erro_ler	이 파일은 Urnapad 사본이 아닙니다.
+importar_m	파일의 목록: {0}. 이 기기의 목록: {1}. 어떻게 할까요?
+juntar	현재 목록과 합치기
+substituir	모두 바꾸기
+importado	사본을 가져왔습니다
+recuperadas	백업에서 목록을 복구했습니다.
+sobre	앱 정보
+frase	내 투표 선택을 올바른 순서로 저장해 두세요.
+o_que_faz	Urnapad의 기능
+faz_1	내 국가의 선거가 준비되어 있고, 직접 만들 수도 있습니다.
+faz_2	A4로 인쇄하고 PDF나 텍스트로 공유하여 종이로 가져갈 수 있습니다.
+faz_3	선택할 때마다 내 기기에만 바로 저장합니다.
+atualizacao	업데이트
+atu_sozinho	자동 업데이트
+atu_sozinho_m	새 버전을 다운로드하고 앱에서 나갈 때 설치합니다
+atu_procurar	업데이트 확인
+atu_procurando	새 버전을 확인하는 중…
+atu_baixando	버전 {0} 다운로드 중: {1}%
+atu_instalando	버전 {0} 설치 중입니다. 앱이 닫히며 다시 열 수 있습니다.
+atu_pronta	버전 {0} 준비가 완료되었습니다. 앱에서 나가면 설치됩니다.
+atu_permitir	버전 {0} 다운로드가 완료되었습니다. Urnapad의 업데이트 설치를 허용해 주세요.
+atu_em_dia	최신 버전을 사용 중입니다.
+atu_sem_rede	지금은 인터넷에 연결되어 있지 않습니다. 앱은 계속 사용할 수 있습니다.
+atu_falhou	설치가 완료되지 않았습니다. 다시 시도하세요.
+atu_ligada	Urnapad가 새 버전을 자동으로 확인합니다.
+atu_desligada	자동 업데이트가 꺼져 있습니다.
+instalar	설치
+permitir	허용
+atu_feita	Urnapad가 버전 {0}(으)로 업데이트되었습니다.
+ver_mudou	변경사항 보기
+historico	버전 기록
+atual	현재
+versao	버전 {0}
+privacidade	개인정보 보호 및 안내
+priv_1	Urnapad는 적은 내용을 수집하거나 전송하지 않습니다. 목록은 기기에 남으며, Android가 Google 계정 백업에 포함할 수 있습니다.
+priv_pais	국가는 위치를 사용하지 않고 모바일 네트워크나 기기의 지역을 바탕으로 제안됩니다. 변경할 수 있습니다.
+priv_rede	인터넷 연결은 새 버전이 있는지 GitHub에 확인할 때만 사용합니다. 위에서 끌 수 있습니다.
+priv_2	이 앱은 독립적인 앱으로 선거 관리 기관, 정부, 정당 또는 후보와 관련이 없습니다. 각 국가의 공식 출처는 목록에 표시됩니다.
+l_site	Urnapad 웹사이트
+l_priv	개인정보처리방침
+l_sugestao	의견 또는 문제 보내기
+l_codigo	GitHub 코드
+tecnicos	기술 정보
+feito	제작: {0}

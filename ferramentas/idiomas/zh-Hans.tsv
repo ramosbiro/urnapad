@@ -1,0 +1,146 @@
+minhas	我的选择
+na_ordem	按投票顺序
+pronto	准备好投票了吗？
+pronto_sub	选择选举类型，并按投票顺序记下您的选择。
+criar	新建列表
+criar_abrir	创建并打开
+nome_lista	列表名称
+lista_n	列表 {0}
+pais	投票国家/地区
+pais_buscar	搜索国家/地区
+conferido	可直接使用
+idioma	语言
+idioma_aparelho	与设备一致
+tipo	选举类型
+propria	自定义
+propria_sub	自行创建投票项
+turno	轮次
+turno_n	第 {0} 轮
+votos_ordem	投票项（按投票顺序）
+votos_n	投票项：{0}
+mudar_votos	更改、移除或添加投票项
+add_voto	+ 添加投票项
+voto_ph	例如：居民委员会
+voto_nome	投票项 {0} 的名称
+voto_n	投票项 {0}
+tirar	移除
+menos	减少
+mais	增加
+como_marca	投票方式
+f_num	输入号码
+f_nome	选择一个
+f_varios	选择多个
+f_ordem	按偏好排序
+f_lista	政党和偏好
+f_sim	赞成或反对
+q_digitos	位数：{0}
+q_max	最多 {0}
+ph_nome	候选人、政党或名单
+ph_lista	政党或名单
+ph_pref	偏好 {0}
+ph_escolha	选择 {0}
+sim	赞成
+nao	反对
+subir	上移
+descer	下移
+a_votar	第 {0} 项
+limpar	清空
+ajustar	调整投票项和选举类型
+ajustar_t	调整列表
+ajustar_sub	可更改投票项和投票方式，已记下的内容会保留。
+salvar_ajustes	保存更改
+cancelar	取消
+compartilhar	分享
+salvar	保存
+imprimir	打印
+excluir	删除
+fechar	关闭
+voltar	返回
+entendi	知道了
+menu	打开菜单
+tema	浅色或深色模式
+r_cel_nao	投票间内不能使用手机。
+r_cel_sim	投票间内可以使用手机，但不得拍摄选票。
+r_nota_sim	您可以携带纸质笔记。
+r_nota_nao	不允许携带笔记：请仅在家中使用 Urnapad 做准备。
+r_confira	请向选举机构确认是否可以使用手机或携带笔记。
+r_varia	选票因地区而异。请按您的选票调整投票项。
+r_sem_ficha	我们尚未核实该国家/地区的选举。请自行创建投票项。
+r_fonte	官方来源
+confira	确认投票前，请务必核对。
+pessoal	个人笔记，按投票顺序
+impresso	打印日期：{0}
+falta_nome	投票项缺少名称
+falta_nome_m	请为每个投票项填写名称，或移除空白项。
+nenhum_voto	请至少添加一个投票项以创建列表。
+renomear	重命名列表
+toque_renomear	点按即可重命名
+limpar_t	清空列表
+limpar_m	要清除此列表中记下的所有内容吗？投票项会保留。
+salva	列表已保存
+salva_m	“{0}”已保存在此设备上。
+listas	已保存的列表
+so_aqui	仅保存在此设备上
+exportar	导出副本
+importar	导入副本
+nenhuma	没有已保存的列表。点按上方按钮创建第一个列表。
+vazia	尚未填写
+em_uso	使用中
+abrir	打开
+editando	编辑中
+selecionar	全选
+excluir_m	要删除“{0}”吗？此操作无法撤消。
+excluir_n	要删除所选列表（{0}）吗？此操作无法撤消。
+comp_como	分享格式
+comp_texto	文本
+comp_pdf	PDF 文件
+listas_n	列表：{0}
+copiar	复制文本
+copiado	文本已复制
+erro_pdf	无法生成 PDF。
+erro	出了点问题
+nada_exportar	没有可导出的列表。
+erro_ler	此文件不是 Urnapad 副本。
+importar_m	文件中的列表：{0}。此设备上的列表：{1}。您想如何处理？
+juntar	与现有列表合并
+substituir	全部替换
+importado	副本已导入
+recuperadas	已从备份中恢复列表。
+sobre	关于
+frase	您的投票选择，妥善保存，顺序无误。
+o_que_faz	Urnapad 的功能
+faz_1	内置您所在国家/地区的选举，也支持自行创建。
+faz_2	可打印到 A4 纸，也可以 PDF 或文本形式分享，方便携带纸质版。
+faz_3	每项选择即时保存，且仅保存在您的设备上。
+atualizacao	更新
+atu_sozinho	自动更新
+atu_sozinho_m	下载新版本，并在您离开应用时安装
+atu_procurar	检查更新
+atu_procurando	正在检查新版本…
+atu_baixando	正在下载版本 {0}：{1}%
+atu_instalando	正在安装版本 {0}。应用将关闭，之后可重新打开。
+atu_pronta	版本 {0} 已就绪，将在您离开应用时安装。
+atu_permitir	版本 {0} 已下载。请允许 Urnapad 安装更新。
+atu_em_dia	您使用的是最新版本。
+atu_sem_rede	目前没有网络连接。应用仍可正常使用。
+atu_falhou	安装未完成。请重试。
+atu_ligada	Urnapad 会自动检查新版本。
+atu_desligada	自动更新已关闭。
+instalar	安装
+permitir	允许
+atu_feita	Urnapad 已更新到 {0}。
+ver_mudou	查看更新内容
+historico	版本历史
+atual	当前
+versao	版本 {0}
+privacidade	隐私与声明
+priv_1	Urnapad 不会收集或发送您记下的内容。列表保留在设备上；Android 可能会将其纳入您的 Google 账号备份。
+priv_pais	国家/地区根据移动网络或设备区域推荐，不使用位置信息。您可以更改。
+priv_rede	唯一的联网请求是访问 GitHub，以检查是否有新版本。您可以在上方关闭。
+priv_2	这是一款独立应用，与选举机构、政府、政党或候选人均无关联。各国家/地区的官方来源会显示在列表中。
+l_site	Urnapad 网站
+l_priv	隐私权政策
+l_sugestao	提交建议或问题
+l_codigo	GitHub 上的代码
+tecnicos	技术详情
+feito	由 {0} 制作

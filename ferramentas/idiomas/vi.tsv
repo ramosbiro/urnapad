@@ -1,0 +1,146 @@
+minhas	Lựa chọn của tôi
+na_ordem	Theo thứ tự bỏ phiếu
+pronto	Bạn đã sẵn sàng bỏ phiếu chưa?
+pronto_sub	Chọn loại bầu cử và ghi lại lựa chọn của bạn theo thứ tự sẽ bỏ phiếu.
+criar	Danh sách mới
+criar_abrir	Tạo và mở
+nome_lista	Tên danh sách
+lista_n	Danh sách {0}
+pais	Quốc gia bỏ phiếu
+pais_buscar	Tìm quốc gia
+conferido	Sẵn sàng sử dụng
+idioma	Ngôn ngữ
+idioma_aparelho	Giống thiết bị
+tipo	Loại bầu cử
+propria	Tùy chỉnh
+propria_sub	Bạn tự tạo các mục bầu
+turno	Vòng
+turno_n	Vòng {0}
+votos_ordem	Các mục bầu, theo thứ tự bỏ phiếu
+votos_n	Mục bầu: {0}
+mudar_votos	Đổi, xóa hoặc thêm mục bầu
+add_voto	+ Thêm mục bầu
+voto_ph	Ví dụ: Trưởng thôn
+voto_nome	Tên mục bầu {0}
+voto_n	Mục bầu {0}
+tirar	Xóa
+menos	Bớt
+mais	Thêm
+como_marca	Cách bỏ phiếu
+f_num	Nhập một số
+f_nome	Chọn một
+f_varios	Chọn nhiều
+f_ordem	Xếp theo thứ tự ưu tiên
+f_lista	Đảng và thứ tự ưu tiên
+f_sim	Có hoặc không
+q_digitos	Số chữ số: {0}
+q_max	Tối đa {0}
+ph_nome	Ứng cử viên, đảng hoặc danh sách
+ph_lista	Đảng hoặc danh sách
+ph_pref	Ưu tiên {0}
+ph_escolha	Lựa chọn {0}
+sim	Có
+nao	Không
+subir	Chuyển lên
+descer	Chuyển xuống
+a_votar	Thứ tự {0}
+limpar	Xóa hết
+ajustar	Điều chỉnh mục bầu và loại bầu cử
+ajustar_t	Điều chỉnh danh sách
+ajustar_sub	Thay đổi các mục bầu và cách bỏ phiếu. Nội dung bạn đã ghi vẫn được giữ lại.
+salvar_ajustes	Lưu thay đổi
+cancelar	Hủy
+compartilhar	Chia sẻ
+salvar	Lưu
+imprimir	In
+excluir	Xóa
+fechar	Đóng
+voltar	Quay lại
+entendi	Đã hiểu
+menu	Mở trình đơn
+tema	Chế độ sáng hoặc tối
+r_cel_nao	Không được dùng điện thoại trong buồng bỏ phiếu.
+r_cel_sim	Được dùng điện thoại trong buồng bỏ phiếu, nhưng không được chụp ảnh lá phiếu.
+r_nota_sim	Bạn có thể mang theo ghi chú trên giấy.
+r_nota_nao	Không được mang theo ghi chú: chỉ dùng Urnapad để chuẩn bị ở nhà.
+r_confira	Hãy hỏi cơ quan phụ trách bầu cử xem có được dùng điện thoại hoặc mang theo ghi chú hay không.
+r_varia	Lá phiếu khác nhau tùy nơi. Hãy điều chỉnh các mục bầu theo lá phiếu của bạn.
+r_sem_ficha	Chúng tôi chưa kiểm tra các cuộc bầu cử của quốc gia này. Hãy tạo mục bầu theo cách của bạn.
+r_fonte	Nguồn chính thức
+confira	Luôn kiểm tra trước khi xác nhận phiếu bầu.
+pessoal	Ghi chú cá nhân, theo thứ tự bỏ phiếu
+impresso	In ngày {0}
+falta_nome	Mục bầu chưa có tên
+falta_nome_m	Hãy đặt tên cho từng mục bầu hoặc xóa các mục trống.
+nenhum_voto	Thêm ít nhất một mục bầu để tạo danh sách.
+renomear	Đổi tên danh sách
+toque_renomear	Nhấn để đổi tên
+limpar_t	Xóa nội dung danh sách
+limpar_m	Xóa mọi nội dung đã ghi trong danh sách này? Các mục bầu vẫn được giữ lại.
+salva	Đã lưu danh sách
+salva_m	"{0}" được lưu trên thiết bị này.
+listas	Danh sách đã lưu
+so_aqui	Chỉ lưu trên thiết bị này
+exportar	Xuất bản sao
+importar	Nhập bản sao
+nenhuma	Chưa có danh sách nào được lưu. Nhấn nút ở trên để tạo danh sách đầu tiên.
+vazia	Chưa điền
+em_uso	ĐANG DÙNG
+abrir	Mở
+editando	Đang sửa
+selecionar	Chọn tất cả
+excluir_m	Xóa "{0}"? Bạn không thể hoàn tác thao tác này.
+excluir_n	Xóa các danh sách đã chọn ({0})? Bạn không thể hoàn tác thao tác này.
+comp_como	Chia sẻ dưới dạng
+comp_texto	Văn bản
+comp_pdf	Tệp PDF
+listas_n	Danh sách: {0}
+copiar	Sao chép văn bản
+copiado	Đã sao chép văn bản
+erro_pdf	Không thể tạo tệp PDF.
+erro	Đã xảy ra lỗi
+nada_exportar	Không có danh sách nào để xuất.
+erro_ler	Tệp này không phải là bản sao của Urnapad.
+importar_m	Danh sách trong tệp: {0}. Danh sách trên thiết bị này: {1}. Bạn muốn làm gì?
+juntar	Gộp với danh sách hiện có
+substituir	Thay thế tất cả
+importado	Đã nhập bản sao
+recuperadas	Đã khôi phục danh sách từ bản sao lưu.
+sobre	Giới thiệu
+frase	Các lựa chọn bỏ phiếu của bạn, được lưu lại theo đúng thứ tự.
+o_que_faz	Urnapad làm được gì
+faz_1	Có sẵn các cuộc bầu cử của quốc gia bạn và cho phép bạn tự tạo thêm.
+faz_2	In ra giấy A4 và chia sẻ dưới dạng PDF hoặc văn bản để bạn mang theo bản giấy.
+faz_3	Lưu ngay từng lựa chọn, chỉ trên thiết bị của bạn.
+atualizacao	Cập nhật
+atu_sozinho	Tự động cập nhật
+atu_sozinho_m	Tải phiên bản mới xuống và cài đặt khi bạn thoát ứng dụng
+atu_procurar	Kiểm tra bản cập nhật
+atu_procurando	Đang kiểm tra phiên bản mới…
+atu_baixando	Đang tải phiên bản {0} xuống: {1}%
+atu_instalando	Đang cài đặt phiên bản {0}. Ứng dụng sẽ đóng và bạn có thể mở lại.
+atu_pronta	Phiên bản {0} đã sẵn sàng và sẽ được cài đặt khi bạn thoát ứng dụng.
+atu_permitir	Đã tải phiên bản {0} xuống. Hãy cho phép Urnapad cài đặt bản cập nhật.
+atu_em_dia	Bạn đang dùng phiên bản mới nhất.
+atu_sem_rede	Hiện không có kết nối Internet. Ứng dụng vẫn hoạt động.
+atu_falhou	Quá trình cài đặt chưa hoàn tất. Hãy thử lại.
+atu_ligada	Urnapad tự kiểm tra phiên bản mới.
+atu_desligada	Tính năng tự động cập nhật đang tắt.
+instalar	Cài đặt
+permitir	Cho phép
+atu_feita	Urnapad đã được cập nhật lên phiên bản {0}.
+ver_mudou	Xem nội dung thay đổi
+historico	Lịch sử phiên bản
+atual	Hiện tại
+versao	Phiên bản {0}
+privacidade	Quyền riêng tư và lưu ý
+priv_1	Urnapad không thu thập hay gửi đi nội dung bạn ghi. Danh sách nằm trên thiết bị; Android có thể đưa vào bản sao lưu của Tài khoản Google của bạn.
+priv_pais	Quốc gia được đề xuất theo mạng di động hoặc khu vực của thiết bị, không dùng thông tin vị trí. Bạn có thể thay đổi.
+priv_rede	Ứng dụng chỉ kết nối Internet với GitHub để kiểm tra phiên bản mới. Bạn có thể tắt ở phần trên.
+priv_2	Đây là ứng dụng độc lập, không liên kết với cơ quan bầu cử, chính phủ, đảng phái hay ứng cử viên nào. Nguồn chính thức của từng quốc gia được hiển thị trong danh sách.
+l_site	Trang web Urnapad
+l_priv	Chính sách quyền riêng tư
+l_sugestao	Gửi góp ý hoặc báo lỗi
+l_codigo	Mã nguồn trên GitHub
+tecnicos	Chi tiết kỹ thuật
+feito	Tạo bởi {0}

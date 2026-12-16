@@ -1,0 +1,140 @@
+{
+ "c": "CA",
+ "idiomas": [
+  "en",
+  "fr"
+ ],
+ "tipos": [
+  {
+   "id": "federal",
+   "nome": {
+    "en": "Federal general election",
+    "fr": "Élection générale fédérale"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "dep",
+     "oficio": "camara",
+     "nome": {
+      "en": "Member of Parliament",
+      "fr": "Député fédéral"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "provincial",
+   "nome": {
+    "en": "Provincial or territorial election",
+    "fr": "Élection provinciale ou territoriale"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "depp",
+     "oficio": "assembleia",
+     "nome": {
+      "en": "Member of the Legislature",
+      "fr": "Député provincial ou territorial"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "municipal",
+   "nome": {
+    "en": "Municipal and school board election",
+    "fr": "Élections municipales et scolaires"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "pref",
+     "oficio": "prefeito",
+     "nome": {
+      "en": "Mayor",
+      "fr": "Maire"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "cons",
+     "oficio": "vereador",
+     "nome": {
+      "en": "Councillor",
+      "fr": "Conseiller municipal"
+     },
+     "voto": "varios",
+     "max": 10
+    },
+    {
+     "id": "esc",
+     "oficio": "outro",
+     "nome": {
+      "en": "School trustee",
+      "fr": "Conseiller scolaire"
+     },
+     "voto": "varios",
+     "max": 9
+    }
+   ]
+  },
+  {
+   "id": "referendo",
+   "nome": {
+    "en": "Referendum",
+    "fr": "Référendum"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "ref",
+     "oficio": "referendo",
+     "nome": {
+      "en": "Referendum question",
+      "fr": "Question référendaire"
+     },
+     "voto": "sim"
+    }
+   ]
+  }
+ ],
+ "varia": true,
+ "celular": "nao_definido",
+ "anotacao": "nao_definido",
+ "regra": "Na eleição federal a lei não restringe o uso do celular pelo eleitor, mas a Elections Canada desaconselha o uso no local e só prevê o aparelho atrás do biombo como apoio a pessoas com deficiência; fotografar ou copiar a cédula marcada é ilegal. Não há regra publicada sobre levar anotação em papel.",
+ "fontes": [
+  {
+   "o": "autoridade eleitoral",
+   "url": "https://www.elections.ca/"
+  },
+  {
+   "o": "celular e foto da cédula (item Use of Mobile Devices)",
+   "url": "https://www.elections.ca/res/gui/app/2023-06/d/2023-06_e.pdf"
+  },
+  {
+   "o": "celular atrás do biombo",
+   "url": "https://www.elections.ca/content.aspx?section=emp&dir=trng/droop/man&document=p7&lang=e"
+  },
+  {
+   "o": "celular como apoio para ler a cédula",
+   "url": "https://www.elections.ca/content.aspx?section=vot&dir=spe/policy&document=index&lang=e"
+  },
+  {
+   "o": "eleição municipal e escolar (Ontário, 2026)",
+   "url": "https://www.ontario.ca/document/2026-voters-guide-ontario-municipal-council-and-school-board-elections"
+  },
+  {
+   "o": "vagas de cada cargo municipal (Vancouver, 2026)",
+   "url": "https://vancouver.ca/files/cov/2026-vancouver-election-declaration-of-election-by-voting.pdf"
+  },
+  {
+   "o": "regra provincial de celular (Quebec)",
+   "url": "https://www.electionsquebec.qc.ca/en/understand/understanding-voting/rules-to-follow-in-provincial-polling-places/"
+  }
+ ],
+ "duvidas": "Anotação em papel: nada encontrado em fonte oficial federal, nem a favor nem contra. Províncias e cidades têm regra própria de celular: o Quebec proíbe o uso na sala de votação, salvo se necessário para votar. Os máximos 10 e 9 são os de Vancouver (10 conselheiros, 9 conselheiros escolares, e lá também 7 do Park Board); onde há distrito, costuma ser 1. O site das leis federais recusou o acesso (403), então o texto da Canada Elections Act não foi lido direto. O termo do deputado provincial muda (MLA, MPP, MNA, MHA). A pergunta de referendo nem sempre é de sim ou não. O Senado não é eleito."
+}

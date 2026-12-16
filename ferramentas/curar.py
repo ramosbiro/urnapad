@@ -8,19 +8,23 @@ AUTORIDADE = {'FI': 'https://vaalit.fi/', 'SE': 'https://www.val.se/', 'NO': 'ht
  'US': 'https://www.usa.gov/voting-and-elections', 'CA': 'https://www.elections.ca/', 'MX': 'https://www.ine.mx/', 'AR': 'https://www.argentina.gob.ar/dine', 'CL': 'https://www.servel.cl/', 'CO': 'https://www.registraduria.gov.co/', 'PE': 'https://www.onpe.gob.pe/', 'UY': 'https://www.gub.uy/corte-electoral/',
  'IN': 'https://www.eci.gov.in/', 'ID': 'https://www.kpu.go.id/', 'PH': 'https://comelec.gov.ph/', 'JP': 'https://www.soumu.go.jp/senkyo/', 'KR': 'https://www.nec.go.kr/', 'AU': 'https://www.aec.gov.au/', 'NZ': 'https://elections.nz/', 'ZA': 'https://www.elections.org.za/'}
 # referendo cuja cédula a pesquisa não confirmou ser sim ou não
-SEM_REFERENDO = {'FI', 'SE', 'NO', 'CZ', 'RO', 'GR'}
-# regra de celular ou papel que era só dedução, não texto oficial
-SO_DEDUCAO = {'NL': 'celular', 'FR': 'anotacao'}
+SEM_REFERENDO = {'FI', 'SE', 'NO', 'CZ', 'RO', 'GR', 'PE', 'UY'}
+# regra de celular ou papel que era dedução, ou lida só na imprensa ou em fonte municipal
+SO_DEDUCAO = {'NL': 'celular', 'FR': 'anotacao', 'ZA': 'celular', 'AU': 'anotacao', 'PH': 'anotacao', 'JP': 'anotacao', 'PE': 'anotacao', 'MX': 'anotacao'}
+# eleição com cédula ainda não definida ou não confirmada
+FORA = {'MX': {'judicial'}, 'PH': {'barmm'}}
 # nomes traduzidos por nós, sem conferência
-SEM_IDIOMA = {'GB': 'cy', 'IE': 'ga'}
+SEM_IDIOMA = {'GB': ['cy'], 'IE': ['ga'], 'NZ': ['mi'], 'ZA': ['af', 'zu']}
 for p in sorted(D.glob('??.json')):
     f = json.loads(p.read_text()); c = f['c']
     if sys.argv[1:] and c not in sys.argv[1:]: continue
     if c in SEM_REFERENDO: f['tipos'] = [x for x in f['tipos'] if x['cargos'][0]['voto'] != 'sim']
+    f['tipos'] = [x for x in f['tipos'] if x['id'] not in FORA.get(c, ())]
     if c in SO_DEDUCAO: f[SO_DEDUCAO[c]] = 'nao_definido'
     if c in SEM_IDIOMA:
-        i = SEM_IDIOMA[c]; f['idiomas'] = [x for x in f['idiomas'] if x != i]
-        for x in f['tipos']: x['nome'].pop(i, None); [y['nome'].pop(i, None) for y in x['cargos']]
+        for i in SEM_IDIOMA[c]:
+            f['idiomas'] = [x for x in f['idiomas'] if x != i]
+            for x in f['tipos']: x['nome'].pop(i, None); [y['nome'].pop(i, None) for y in x['cargos']]
     if c in AUTORIDADE: f['fontes'] = [{'o': 'autoridade eleitoral', 'url': AUTORIDADE[c]}] + [u for u in f['fontes'] if u['url'] != AUTORIDADE[c]]
     for x in f['tipos']: # o app anota até 25 nomes por voto
         for y in x['cargos']:

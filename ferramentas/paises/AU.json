@@ -1,0 +1,157 @@
+{
+ "c": "AU",
+ "idiomas": [
+  "en"
+ ],
+ "tipos": [
+  {
+   "id": "federal",
+   "nome": {
+    "en": "Federal election"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "camara",
+     "oficio": "camara",
+     "nome": {
+      "en": "House of Representatives"
+     },
+     "voto": "ordem",
+     "max": 12
+    },
+    {
+     "id": "senado",
+     "oficio": "senado",
+     "nome": {
+      "en": "Senate"
+     },
+     "voto": "ordem",
+     "max": 12
+    }
+   ]
+  },
+  {
+   "id": "referendo",
+   "nome": {
+    "en": "Referendum"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "pergunta",
+     "oficio": "referendo",
+     "nome": {
+      "en": "Constitutional question"
+     },
+     "voto": "sim"
+    }
+   ]
+  },
+  {
+   "id": "estadual",
+   "nome": {
+    "en": "State or territory election"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "lower",
+     "oficio": "assembleia",
+     "nome": {
+      "en": "Legislative Assembly / House of Assembly"
+     },
+     "voto": "ordem",
+     "max": 12
+    },
+    {
+     "id": "upper",
+     "oficio": "assembleia",
+     "nome": {
+      "en": "Legislative Council (upper house)"
+     },
+     "voto": "ordem",
+     "max": 12
+    }
+   ]
+  },
+  {
+   "id": "local",
+   "nome": {
+    "en": "Local council election"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "mayor",
+     "oficio": "prefeito",
+     "nome": {
+      "en": "Mayor"
+     },
+     "voto": "ordem",
+     "max": 12
+    },
+    {
+     "id": "councillor",
+     "oficio": "vereador",
+     "nome": {
+      "en": "Councillor"
+     },
+     "voto": "ordem",
+     "max": 12
+    }
+   ]
+  }
+ ],
+ "varia": true,
+ "celular": "nao_definido",
+ "anotacao": "nao_definido",
+ "regra": "O eleitor pode seguir o cartão de 'como votar' que preferir (não pode deixá-lo na cabine); a Comissão Eleitoral proíbe ao público fotografar funcionários, listas, outros eleitores e votos alheios, mas não achamos regra sobre usar o celular ou fotografar a própria cédula.",
+ "fontes": [
+  {
+   "o": "autoridade eleitoral",
+   "url": "https://www.aec.gov.au/"
+  },
+  {
+   "o": "Câmara (todas as casas) e Senado (6 acima ou 12 abaixo da linha)",
+   "url": "https://www.aec.gov.au/election/fe25/files/official-guide/fe25-official-guide.pdf"
+  },
+  {
+   "o": "fotos e filmagem no local de votação",
+   "url": "https://www.aec.gov.au/media/polling-place-filming.htm"
+  },
+  {
+   "o": "cartões de como votar",
+   "url": "https://www.aec.gov.au/faqs/electoral-communication.htm"
+  },
+  {
+   "o": "infrações no local de votação",
+   "url": "https://www.aec.gov.au/about_aec/Publications/Backgrounders/polling-places-offences.htm"
+  },
+  {
+   "o": "referendo: escrever Yes ou No",
+   "url": "https://aec.gov.au/referendums/vote/completing-the-ballot-paper.html"
+  },
+  {
+   "o": "Vitória, regra de 2026",
+   "url": "https://www.vec.vic.gov.au/voting/learn-to-vote/how-to-fill-out-state-ballot-papers"
+  },
+  {
+   "o": "Nova Gales do Sul",
+   "url": "https://elections.nsw.gov.au/elections/how-voting-works/voting-in-new-south-wales/how-does-a-state-election-work"
+  },
+  {
+   "o": "Austrália Ocidental",
+   "url": "https://www.elections.wa.gov.au/vote/voting-state-election"
+  },
+  {
+   "o": "Queensland",
+   "url": "https://www.ecq.qld.gov.au/how-to-vote/voting-systems"
+  },
+  {
+   "o": "Tasmânia, eleição local de 2026",
+   "url": "https://www.tec.tas.gov.au/local-government/elections-2026/faq.html"
+  }
+ ],
+ "duvidas": "Câmara federal: numerar TODAS as casas. Senado: ao menos 6 grupos acima da linha ou ao menos 12 candidatos abaixo. Estados variam: em NSW basta o 1 (câmara e conselho); em Vitória, desde 2026, todas as casas na câmara e ao menos 5 acima ou abaixo no conselho; na Austrália Ocidental, todas na câmara e 1 acima ou 20 abaixo no conselho; em Queensland, todas as casas e sem câmara alta (territórios também não têm). Não foram conferidos: Austrália do Sul, Tasmânia (estadual), Território do Norte e ACT (neste, ao menos 5, só por busca). Nas locais o prefeito nem sempre é eleito direto e em Queensland há conselhos em que só se marca o candidato, sem ordenar. Anotação 'permitida' decorre da orientação sobre os cartões de como votar; não há frase oficial sobre papel pessoal. Na prática a foto da própria cédula não tem regra federal localizada."
+}

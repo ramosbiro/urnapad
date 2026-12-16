@@ -1,0 +1,184 @@
+{
+ "c": "JP",
+ "idiomas": [
+  "ja"
+ ],
+ "tipos": [
+  {
+   "id": "shugiin",
+   "nome": {
+    "en": "House of Representatives",
+    "ja": "衆議院議員総選挙"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "sho",
+     "oficio": "camara",
+     "nome": {
+      "en": "Single-member district",
+      "ja": "小選挙区（候補者名）"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "hirei",
+     "oficio": "camara",
+     "nome": {
+      "en": "Proportional block (party)",
+      "ja": "比例代表（政党名）"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "shinsa",
+     "oficio": "juiz",
+     "nome": {
+      "en": "Supreme Court justices to dismiss (×)",
+      "ja": "最高裁判所裁判官国民審査"
+     },
+     "voto": "varios",
+     "max": 15
+    }
+   ]
+  },
+  {
+   "id": "sangiin",
+   "nome": {
+    "en": "House of Councillors",
+    "ja": "参議院議員通常選挙"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "senkyoku",
+     "oficio": "senado",
+     "nome": {
+      "en": "Prefectural district",
+      "ja": "選挙区（候補者名）"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "hirei",
+     "oficio": "senado",
+     "nome": {
+      "en": "Proportional (candidate or party)",
+      "ja": "比例代表（候補者名か政党名）"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "todofuken",
+   "nome": {
+    "en": "Prefectural elections",
+    "ja": "都道府県の選挙"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "chiji",
+     "oficio": "governador",
+     "nome": {
+      "en": "Governor",
+      "ja": "知事"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "kengi",
+     "oficio": "assembleia",
+     "nome": {
+      "en": "Prefectural assembly member",
+      "ja": "都道府県議会議員"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "shikuchoson",
+   "nome": {
+    "en": "Municipal elections",
+    "ja": "市区町村の選挙"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "shicho",
+     "oficio": "prefeito",
+     "nome": {
+      "en": "Mayor",
+      "ja": "市区町村長"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "shigi",
+     "oficio": "vereador",
+     "nome": {
+      "en": "Municipal assembly member",
+      "ja": "市区町村議会議員"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "kokumin_tohyo",
+   "nome": {
+    "en": "Constitutional referendum",
+    "ja": "憲法改正国民投票"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "kaisei",
+     "oficio": "referendo",
+     "nome": {
+      "en": "Constitutional amendment",
+      "ja": "憲法改正案"
+     },
+     "voto": "sim"
+    }
+   ]
+  }
+ ],
+ "varia": false,
+ "celular": "nao_definido",
+ "anotacao": "nao_definido",
+ "regra": "A pessoa ESCREVE à mão o nome do candidato ou partido e pode levar anotação, sem mostrar a outros (orientação de Okayama); a lei nacional não proíbe diretamente fotografar, mas a mesa pode impedir e vários municípios proíbem usar celular no local (ex.: Nerima, em Tóquio).",
+ "fontes": [
+  {
+   "o": "autoridade eleitoral",
+   "url": "https://www.soumu.go.jp/senkyo/"
+  },
+  {
+   "o": "voto escrito à mão, câmaras e revisão de juízes",
+   "url": "https://www.soumu.go.jp/senkyo/senkyo_s/naruhodo/naruhodo04.html"
+  },
+  {
+   "o": "o que escrever em cada cédula (Ibaraki, 2026)",
+   "url": "https://www.pref.ibaraki.jp/somu/shichoson/senkyo/senkan/documents/tohyokisai2026.pdf"
+  },
+  {
+   "o": "anotação permitida (cidade de Okayama)",
+   "url": "https://www.city.okayama.jp/shisei/0000071790.html"
+  },
+  {
+   "o": "fotos no local de votação (província de Chiba, Q14)",
+   "url": "https://www.pref.chiba.lg.jp/senkan/documents/senkyoqa.html"
+  },
+  {
+   "o": "celular proibido em Nerima, Tóquio (fev/2026)",
+   "url": "https://www.call-center.jp/faq_nerima/faq.asp?faqno=NER07416"
+  },
+  {
+   "o": "referendo constitucional",
+   "url": "https://www.soumu.go.jp/senkyo/kokumin_touhyou/tohyou.html"
+  }
+ ],
+ "duvidas": "Celular: não há regra nacional única; cada município decide, então convém não usar. A permissão de anotação foi lida em fonte municipal, não nacional; o papel levado não pode ser depositado como cédula. Na revisão dos juízes marca-se × só em quem se quer afastar (vazio = manter) e o número de juízes muda a cada eleição (15 é o total da corte). No referendo circula-se 賛成 ou 反対. Algumas eleições locais usam cédula impressa com ○ ou urna eletrônica, por regra local. As eleições locais nem sempre coincidem; a ordem governador/assembleia e prefeito/câmara não é oficial."
+}

@@ -1,0 +1,143 @@
+{
+ "c": "IN",
+ "idiomas": [
+  "hi",
+  "en"
+ ],
+ "tipos": [
+  {
+   "id": "lok_sabha",
+   "nome": {
+    "en": "Lok Sabha (general election)",
+    "hi": "लोक सभा चुनाव"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "mp",
+     "oficio": "camara",
+     "nome": {
+      "en": "Member of Parliament (Lok Sabha)",
+      "hi": "लोक सभा सदस्य (सांसद)"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "vidhan_sabha",
+   "nome": {
+    "en": "State Legislative Assembly",
+    "hi": "विधान सभा चुनाव"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "mla",
+     "oficio": "assembleia",
+     "nome": {
+      "en": "Member of Legislative Assembly",
+      "hi": "विधान सभा सदस्य (विधायक)"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "panchayat",
+   "nome": {
+    "en": "Panchayat (rural local)",
+    "hi": "पंचायत चुनाव"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "panch",
+     "oficio": "vereador",
+     "nome": {
+      "en": "Gram Panchayat member (Panch)",
+      "hi": "ग्राम पंचायत सदस्य (पंच)"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "sarpanch",
+     "oficio": "prefeito",
+     "nome": {
+      "en": "Sarpanch (village head)",
+      "hi": "सरपंच"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "samiti",
+     "oficio": "distrito",
+     "nome": {
+      "en": "Panchayat Samiti (block) member",
+      "hi": "पंचायत समिति सदस्य"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "zila",
+     "oficio": "distrito",
+     "nome": {
+      "en": "Zila Parishad (district) member",
+      "hi": "जिला परिषद सदस्य"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "municipal",
+   "nome": {
+    "en": "Municipal (urban local)",
+    "hi": "नगर निकाय चुनाव"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "vereador",
+     "oficio": "vereador",
+     "nome": {
+      "en": "Ward councillor",
+      "hi": "वार्ड पार्षद"
+     },
+     "voto": "nome"
+    }
+   ]
+  }
+ ],
+ "varia": true,
+ "celular": "proibido",
+ "anotacao": "nao_definido",
+ "regra": "O eleitor não pode entrar na seção com celular: entrega o aparelho, desligado, no guarda-volumes da porta (nota ECI/PN/218/2025, de 23/05/2025; o responsável local pode isentar algumas seções); não foi achada regra oficial sobre anotação pessoal em papel.",
+ "fontes": [
+  {
+   "o": "autoridade eleitoral",
+   "url": "https://www.eci.gov.in/"
+  },
+  {
+   "o": "celular na seção (nota ECI/PN/218/2025)",
+   "url": "https://ceolakshadweep.gov.in/Users/download_pdf_draft_roll_2024/Tk5vUTAydkxDZS5wZGY="
+  },
+  {
+   "o": "forma de voto: um botão por candidato na urna eletrônica (EVM), com NOTA no fim",
+   "url": "https://www.eci.gov.in/faq/en/how-to-vote/"
+  },
+  {
+   "o": "manual da urna eletrônica 2026",
+   "url": "https://www.eci.gov.in/Documents/evm-manual-2026.pdf"
+  },
+  {
+   "o": "eleição direta dos panchayats (art. 243C) e municípios (art. 243R)",
+   "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/05/2023050195.pdf"
+  },
+  {
+   "o": "quatro cargos rurais com cédulas próprias (Haryana)",
+   "url": "https://secharyana.gov.in/?p=6580"
+  }
+ ],
+ "duvidas": "As eleições locais são feitas por cada comissão estadual e variam: cédula de papel ou EVM, chefe de aldeia ou prefeito eleito direto ou não, nomes dos cargos (a lista segue o modelo de Haryana; em Kerala são 3 votos rurais: grama, bloco e distrito). Algumas cidades têm mais de um vereador por distrito. A regra de celular é da ECI (Lok Sabha e assembleias); nas locais vale a da comissão do estado, não conferida. Anotação em papel: nada oficial encontrado. Termos em hindi são de uso corrente, sem conferência documento a documento. As fontes da FAQ da ECI, da Constituição e de Haryana foram lidas por resultado de busca, não na íntegra."
+}

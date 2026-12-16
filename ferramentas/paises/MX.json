@@ -1,0 +1,163 @@
+{
+ "c": "MX",
+ "idiomas": [
+  "es"
+ ],
+ "tipos": [
+  {
+   "id": "federal",
+   "nome": {
+    "en": "Federal election",
+    "es": "Elección federal"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "pres",
+     "oficio": "presidente",
+     "nome": {
+      "en": "President",
+      "es": "Presidencia de la República"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "sen",
+     "oficio": "senado",
+     "nome": {
+      "en": "Senators",
+      "es": "Senadurías"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "dip",
+     "oficio": "camara",
+     "nome": {
+      "en": "Federal Deputies",
+      "es": "Diputaciones federales"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "local",
+   "nome": {
+    "en": "State and municipal election",
+    "es": "Elección local"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "gov",
+     "oficio": "governador",
+     "nome": {
+      "en": "Governor",
+      "es": "Gubernatura"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "dipl",
+     "oficio": "assembleia",
+     "nome": {
+      "en": "State Deputies",
+      "es": "Diputaciones locales"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "ayu",
+     "oficio": "prefeito",
+     "nome": {
+      "en": "Municipal council (mayor and council)",
+      "es": "Ayuntamiento"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "consulta",
+   "nome": {
+    "en": "Popular consultation",
+    "es": "Consulta popular"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "cons",
+     "oficio": "referendo",
+     "nome": {
+      "en": "Consultation question",
+      "es": "Pregunta de la consulta"
+     },
+     "voto": "sim"
+    }
+   ]
+  },
+  {
+   "id": "revogacao",
+   "nome": {
+    "en": "Recall of the President",
+    "es": "Revocación de mandato"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "rev",
+     "oficio": "referendo",
+     "nome": {
+      "en": "Recall or remain in office",
+      "es": "Se revoque o siga en el cargo"
+     },
+     "voto": "nome"
+    }
+   ]
+  }
+ ],
+ "varia": true,
+ "celular": "permitido",
+ "anotacao": "nao_definido",
+ "regra": "Segundo o INE, a lei não dá base para proibir o celular na casilla, mas deixar fotografar a cédula para provar o voto pode ser crime eleitoral; levar a própria anotação não é crime, distribuir listas prontas (\"acordeones\") é proibido.",
+ "fontes": [
+  {
+   "o": "autoridade eleitoral",
+   "url": "https://www.ine.mx/"
+  },
+  {
+   "o": "celular na casilla e foto da cédula (INE, acordo do Conselho Geral, 30/04/2024)",
+   "url": "https://repositoriodocumental.ine.mx/xmlui/bitstream/handle/123456789/169995/CGor202404-30-ap-24.pdf"
+  },
+  {
+   "o": "anotação pessoal (Tribunal Electoral, boletim)",
+   "url": "https://www.te.gob.mx/front3/bulletins/detail/26344/0"
+  },
+  {
+   "o": "anotação pessoal não é crime (conselheiro do INE, imprensa, 2025)",
+   "url": "https://www.publimetro.com.mx/nacional/2025/06/01/eleccion-judicial-ine-asegura-que-no-es-delito-llevar-acordeon-o-anotaciones-a-las-casillas/"
+  },
+  {
+   "o": "eleição judicial: como se marcou em 2025 (INE)",
+   "url": "https://www.ine.mx/preguntas-frecuentes-eleccion-poder-judicial/"
+  },
+  {
+   "o": "reforma judicial de 02/06/2026 (DOF)",
+   "url": "https://gaceta.diputados.gob.mx/PDF/66/2026/may/DOF02JUN2026-VariosCPEUMreformaPoderJudicial.pdf"
+  },
+  {
+   "o": "reforma judicial de 02/06/2026 (síntese da Suprema Corte)",
+   "url": "https://www.scjn.gob.mx/sites/default/files/sintesis_dof_gocdmx/documento/2026-06/DOF%2002062026%20S%C3%8DNTESIS%20VESPERTINA.pdf"
+  },
+  {
+   "o": "prefeituras: eleição popular direta (DOF 23/04/2026)",
+   "url": "https://www.scjn.gob.mx/sites/default/files/cpeum/decretos_reformas/2026-04/0023042026_1.pdf"
+  },
+  {
+   "o": "revogação de mandato (INE)",
+   "url": "https://www.ine.mx/revocacion-mandato/"
+  }
+ ],
+ "duvidas": "A próxima eleição judicial é no primeiro domingo de junho de 2028, não em 2027. Em 2025 a pessoa ESCREVIA o número de 2 dígitos de cada candidatura; a reforma de 2026 manda escolher UMA candidatura por especialidade e o desenho da nova cédula ainda não foi confirmado, por isso ficou \"varios\" (máximo 5, as 5 especialidades da cédula de 2025). Não deu para abrir o texto do DOF: os cargos de 2028 (Tribunal Electoral, circuito, distrito, vagas e juízes locais) vêm de síntese jurídica (Garrigues, IDC), assim como a regra de uma por especialidade. Juízes estaduais não foram listados. O acordo do INE de 2024 e o boletim do Tribunal foram lidos por trechos e pela imprensa (as páginas não abriram); a frase sobre anotação é de conselheiro do INE, dita para a eleição judicial de 2025. Nada oficial encontrado sobre ordem de entrega das cédulas. Em 2027 a eleição federal é só de deputados."
+}

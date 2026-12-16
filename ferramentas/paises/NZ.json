@@ -1,0 +1,129 @@
+{
+ "c": "NZ",
+ "idiomas": [
+  "en"
+ ],
+ "tipos": [
+  {
+   "id": "geral",
+   "nome": {
+    "en": "General election"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "partido",
+     "oficio": "camara",
+     "nome": {
+      "en": "Party vote"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "eleitorado",
+     "oficio": "camara",
+     "nome": {
+      "en": "Electorate vote"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "local",
+   "nome": {
+    "en": "Local elections"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "mayor",
+     "oficio": "prefeito",
+     "nome": {
+      "en": "Mayor"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "councillor",
+     "oficio": "vereador",
+     "nome": {
+      "en": "City/district councillor"
+     },
+     "voto": "varios",
+     "max": 12
+    },
+    {
+     "id": "regional",
+     "oficio": "assembleia",
+     "nome": {
+      "en": "Regional councillor"
+     },
+     "voto": "varios",
+     "max": 12
+    },
+    {
+     "id": "board",
+     "oficio": "distrito",
+     "nome": {
+      "en": "Community or local board member"
+     },
+     "voto": "varios",
+     "max": 12
+    }
+   ]
+  },
+  {
+   "id": "referendo",
+   "nome": {
+    "en": "Referendum"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "pergunta",
+     "oficio": "referendo",
+     "nome": {
+      "en": "Referendum question"
+     },
+     "voto": "sim"
+    }
+   ]
+  }
+ ],
+ "varia": true,
+ "celular": "nao_definido",
+ "anotacao": "nao_definido",
+ "regra": "A Comissão Eleitoral proíbe fotografar ou filmar cédulas e pessoas votando; não foi achada regra sobre consultar o celular ou uma anotação na cabine (o cartão EasyVote pode ser levado no aparelho).",
+ "fontes": [
+  {
+   "o": "autoridade eleitoral",
+   "url": "https://elections.nz/"
+  },
+  {
+   "o": "fotos de cédulas (regras de 2026)",
+   "url": "https://elections.nz/assets/2026-General-Election/2026-Rules-once-voting-starts.pdf"
+  },
+  {
+   "o": "dois votos: partido à esquerda, candidato à direita (guia de 2026)",
+   "url": "https://vote.nz/assets/Language-resources/E231-Your-Guide-to-voting-2026/Your-guide-to-voting-English-2026.pdf"
+  },
+  {
+   "o": "no local de votação",
+   "url": "https://vote.nz/2026-general-election/voting-in-the-election/what-to-expect-at-the-voting-place"
+  },
+  {
+   "o": "eleições locais: marcar (FPP) ou ordenar (STV)",
+   "url": "https://www.lgnz.co.nz/local-government-in-nz/local-elections-and-voting/"
+  },
+  {
+   "o": "como votar por STV (governo)",
+   "url": "https://www.stv.govt.nz/voting.shtml"
+  },
+  {
+   "o": "referendos",
+   "url": "https://elections.nz/democracy-in-nz/about-elections/what-is-a-referendum"
+  }
+ ],
+ "duvidas": "Os sites elections.nz e vote.nz bloquearam a leitura direta: o conteúdo foi visto só pelo resumo da busca. Local: a maioria dos conselhos usa FPP (marca-se até o número de vagas), mas cerca de 15 usam STV, em que se ORDENA 1, 2, 3 (ex.: Wellington, Dunedin, Hamilton em 2025); lá o voto deveria ser 'ordem'. O teto de 12 é estimado, pois as vagas mudam por distrito. Cidades com conselho unificado não votam para conselheiro regional, e o governo propôs em 2025 acabar com esse cargo: não achei lei aprovada até dez/2026. A eleição local é pelo correio, então não há cabine; a ordem dos cargos varia. Referendos podem ter mais de duas respostas. Termos em maori não foram conferidos em documento oficial."
+}

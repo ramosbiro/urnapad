@@ -1,0 +1,146 @@
+minhas	自分の選択
+na_ordem	投票する順番
+pronto	投票の準備はできましたか？
+pronto_sub	選挙の種類を選び、投票する順番に自分の選択を書いておきましょう。
+criar	新しいリスト
+criar_abrir	作成して開く
+nome_lista	リスト名
+lista_n	リスト {0}
+pais	投票する国
+pais_buscar	国を検索
+conferido	すぐに使えます
+idioma	言語
+idioma_aparelho	端末と同じ
+tipo	選挙の種類
+propria	カスタム
+propria_sub	投票項目を自分で作成
+turno	投票回
+turno_n	第{0}回投票
+votos_ordem	投票項目（投票する順）
+votos_n	投票項目: {0}
+mudar_votos	投票項目の変更、削除、追加
+add_voto	+ 投票項目を追加
+voto_ph	例: 町内会長
+voto_nome	投票項目 {0} の名前
+voto_n	投票項目 {0}
+tirar	外す
+menos	減らす
+mais	増やす
+como_marca	投票の方法
+f_num	番号を入力
+f_nome	1つ選ぶ
+f_varios	複数選ぶ
+f_ordem	順位をつける
+f_lista	政党と優先候補
+f_sim	賛成か反対か
+q_digitos	桁数: {0}
+q_max	最大 {0}
+ph_nome	候補者、政党、名簿
+ph_lista	政党または名簿
+ph_pref	優先順位 {0}
+ph_escolha	選択 {0}
+sim	賛成
+nao	反対
+subir	上へ移動
+descer	下へ移動
+a_votar	{0}番目
+limpar	クリア
+ajustar	投票項目と選挙の種類を調整
+ajustar_t	リストを調整
+ajustar_sub	投票項目と投票の方法を変更できます。書いた内容はそのまま残ります。
+salvar_ajustes	変更を保存
+cancelar	キャンセル
+compartilhar	共有
+salvar	保存
+imprimir	印刷
+excluir	削除
+fechar	閉じる
+voltar	戻る
+entendi	OK
+menu	メニューを開く
+tema	ライトモードまたはダークモード
+r_cel_nao	投票記載台でスマートフォンを使うことはできません。
+r_cel_sim	投票記載台でスマートフォンを使えますが、投票内容は撮影しないでください。
+r_nota_sim	メモを紙で持っていくことができます。
+r_nota_nao	メモの持ち込みはできません。Urnapad は自宅での準備にだけ使ってください。
+r_confira	スマートフォンの使用やメモの持ち込みができるかどうか、選挙管理委員会に確認してください。
+r_varia	投票用紙は地域によって異なります。お住まいの地域に合わせて投票項目を調整してください。
+r_sem_ficha	この国の選挙はまだ確認できていません。投票項目を自由に作成してください。
+r_fonte	公式情報
+confira	投票を確定する前に必ず確認してください。
+pessoal	個人用メモ（投票する順）
+impresso	印刷日: {0}
+falta_nome	投票項目の名前がありません
+falta_nome_m	各投票項目に名前を入力するか、空の項目を外してください。
+nenhum_voto	リストを作成するには、投票項目を1つ以上追加してください。
+renomear	リスト名を変更
+toque_renomear	タップして名前を変更
+limpar_t	リストをクリア
+limpar_m	このリストに書いた内容をすべて消去しますか？投票項目は残ります。
+salva	リストを保存しました
+salva_m	「{0}」はこの端末に保存されています。
+listas	保存したリスト
+so_aqui	この端末にのみ保存
+exportar	コピーを書き出す
+importar	コピーを読み込む
+nenhuma	保存したリストはありません。上のボタンをタップして最初のリストを作成してください。
+vazia	未記入
+em_uso	使用中
+abrir	開く
+editando	編集中
+selecionar	すべて選択
+excluir_m	「{0}」を削除しますか？この操作は元に戻せません。
+excluir_n	選択したリスト（{0}）を削除しますか？この操作は元に戻せません。
+comp_como	共有の形式
+comp_texto	テキスト
+comp_pdf	PDF ファイル
+listas_n	リスト: {0}
+copiar	テキストをコピー
+copiado	テキストをコピーしました
+erro_pdf	PDF を作成できませんでした。
+erro	問題が発生しました
+nada_exportar	書き出すリストがありません。
+erro_ler	このファイルは Urnapad のコピーではありません。
+importar_m	ファイル内のリスト: {0}。この端末のリスト: {1}。どうしますか？
+juntar	現在のリストに追加
+substituir	すべて置き換える
+importado	コピーを読み込みました
+recuperadas	バックアップからリストを復元しました。
+sobre	アプリについて
+frase	投票する内容を、正しい順番で保存。
+o_que_faz	Urnapad でできること
+faz_1	お住まいの国の選挙が用意されていて、自分で作成することもできます。
+faz_2	A4 で印刷したり、PDF やテキストで共有したりして、紙で持っていけます。
+faz_3	選択はその場で、この端末にだけ保存されます。
+atualizacao	アップデート
+atu_sozinho	自動でアップデート
+atu_sozinho_m	新しいバージョンをダウンロードし、アプリを離れたときにインストールします
+atu_procurar	アップデートを確認
+atu_procurando	新しいバージョンを確認しています…
+atu_baixando	バージョン {0} をダウンロード中: {1}%
+atu_instalando	バージョン {0} をインストールしています。アプリは終了しますが、すぐにまた開けます。
+atu_pronta	バージョン {0} の準備ができました。アプリを離れたときにインストールされます。
+atu_permitir	バージョン {0} をダウンロードしました。Urnapad にアップデートのインストールを許可してください。
+atu_em_dia	最新バージョンです。
+atu_sem_rede	現在インターネットに接続していません。アプリは引き続き使えます。
+atu_falhou	インストールが完了しませんでした。もう一度お試しください。
+atu_ligada	Urnapad が新しいバージョンを自動で確認します。
+atu_desligada	自動アップデートはオフです。
+instalar	インストール
+permitir	許可
+atu_feita	Urnapad をバージョン {0} にアップデートしました。
+ver_mudou	変更点を見る
+historico	バージョン履歴
+atual	現在
+versao	バージョン {0}
+privacidade	プライバシーとご注意
+priv_1	Urnapad は書いた内容を収集も送信もしません。リストは端末に残りますが、Android が Google アカウントのバックアップに含めることがあります。
+priv_pais	国は、位置情報を使わずに、モバイル ネットワークまたは端末の地域から提案されます。変更もできます。
+priv_rede	インターネットへの接続は、新しいバージョンを確認するための GitHub へのアクセスだけです。上の設定でオフにできます。
+priv_2	これは独立したアプリで、選挙管理機関、政府、政党、候補者とは一切関係ありません。各国の公式情報はリストに表示されます。
+l_site	Urnapad のウェブサイト
+l_priv	プライバシー ポリシー
+l_sugestao	ご意見や問題を送信
+l_codigo	GitHub のコード
+tecnicos	技術情報
+feito	制作: {0}

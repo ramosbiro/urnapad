@@ -1,0 +1,87 @@
+{
+ "c": "UY",
+ "idiomas": [
+  "es"
+ ],
+ "tipos": [
+  {
+   "id": "nacional",
+   "nome": {
+    "en": "National election",
+    "es": "Elecciones nacionales"
+   },
+   "turnos": 2,
+   "cargos": [
+    {
+     "id": "hoja",
+     "oficio": "presidente",
+     "nome": {
+      "en": "President and Parliament (one sheet)",
+      "es": "Presidente, Senadores y Representantes"
+     },
+     "voto": "nome",
+     "segundo": true
+    }
+   ]
+  },
+  {
+   "id": "departamental",
+   "nome": {
+    "en": "Departmental and municipal election",
+    "es": "Elecciones departamentales y municipales"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "dep",
+     "oficio": "governador",
+     "nome": {
+      "en": "Intendente and Departmental Board",
+      "es": "Intendente y Junta Departamental"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "mun",
+     "oficio": "prefeito",
+     "nome": {
+      "en": "Mayor and Municipal Council",
+      "es": "Alcalde y Concejales"
+     },
+     "voto": "nome"
+    }
+   ]
+  }
+ ],
+ "varia": true,
+ "celular": "nao_definido",
+ "anotacao": "nao_definido",
+ "regra": "A Lei de Eleições manda o eleitor entrar sozinho no quarto secreto e pôr no envelope a folha de votação, em até dois minutos; nem a lei nem o instrutivo de 2024 da Corte Electoral falam de celular ou de anotação do eleitor.",
+ "fontes": [
+  {
+   "o": "autoridade eleitoral",
+   "url": "https://www.gub.uy/corte-electoral/"
+  },
+  {
+   "o": "Constituição: arts. 77 (numeral 9), 151, 271 e 331",
+   "url": "https://www.impo.com.uy/bases/constitucion/1967-1967"
+  },
+  {
+   "o": "Lei de Eleições 7.812: folhas de votação e quarto secreto",
+   "url": "https://www.impo.com.uy/bases/leyes/7812-1925"
+  },
+  {
+   "o": "municípios, Lei 19.272",
+   "url": "https://www.impo.com.uy/bases/leyes/19272-2014"
+  },
+  {
+   "o": "referendo, Lei 16.017",
+   "url": "https://www.impo.com.uy/bases/leyes/16017-1989"
+  },
+  {
+   "o": "instrutivo da Corte Electoral 2024",
+   "url": "https://www.gub.uy/corte-electoral/sites/corte-electoral/files/documentos/publicaciones/Instructivo%202024%20final_cindice_24_5%20%282%29.pdf"
+  }
+ ],
+ "duvidas": "Não se marca cédula: a pessoa escolhe uma folha impressa do partido (com número) e a coloca no envelope. Presidente, senadores e deputados vêm na MESMA folha e não se separam, por isso há um só voto; no segundo turno, a folha é só de presidente e vice. Na departamental há duas folhas, uma do departamento e outra do município, onde existe município (a separação veio da imprensa, citando a Corte). Em plebiscito constitucional só há papeleta do SÍ e quem é contra não põe nada (imprensa, citando a Corte); no referendo contra lei há SÍ e NÃO. O instrutivo lido é o das eleições internas. Juntas Eleitorais e eleições internas dos partidos ficaram de fora."
+}

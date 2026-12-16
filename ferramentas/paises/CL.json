@@ -1,0 +1,135 @@
+{
+ "c": "CL",
+ "idiomas": [
+  "es"
+ ],
+ "tipos": [
+  {
+   "id": "nacional",
+   "nome": {
+    "en": "Presidential and parliamentary election",
+    "es": "Elección presidencial y parlamentaria"
+   },
+   "turnos": 2,
+   "cargos": [
+    {
+     "id": "pres",
+     "oficio": "presidente",
+     "nome": {
+      "en": "President",
+      "es": "Presidente de la República"
+     },
+     "voto": "nome",
+     "segundo": true
+    },
+    {
+     "id": "sen",
+     "oficio": "senado",
+     "nome": {
+      "en": "Senator",
+      "es": "Senadores"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "dip",
+     "oficio": "camara",
+     "nome": {
+      "en": "Deputy",
+      "es": "Diputados"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "regional_municipal",
+   "nome": {
+    "en": "Regional and municipal election",
+    "es": "Elecciones regionales y municipales"
+   },
+   "turnos": 2,
+   "cargos": [
+    {
+     "id": "gov",
+     "oficio": "governador",
+     "nome": {
+      "en": "Regional Governor",
+      "es": "Gobernador Regional"
+     },
+     "voto": "nome",
+     "segundo": true
+    },
+    {
+     "id": "core",
+     "oficio": "assembleia",
+     "nome": {
+      "en": "Regional Councillor",
+      "es": "Consejero Regional"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "alc",
+     "oficio": "prefeito",
+     "nome": {
+      "en": "Mayor",
+      "es": "Alcalde"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "con",
+     "oficio": "vereador",
+     "nome": {
+      "en": "Councillor",
+      "es": "Concejal"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "plebiscito",
+   "nome": {
+    "en": "Plebiscite",
+    "es": "Plebiscito"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "pleb",
+     "oficio": "referendo",
+     "nome": {
+      "en": "Plebiscite question",
+      "es": "Pregunta del plebiscito"
+     },
+     "voto": "sim"
+    }
+   ]
+  }
+ ],
+ "varia": true,
+ "celular": "nao_definido",
+ "anotacao": "nao_definido",
+ "regra": "A Lei 18.700 presume venda de voto quando o eleitor é surpreendido usando qualquer meio para deixar prova da preferência marcada, e o Servel avisa que fotografar ou gravar o voto na câmara secreta é delito; não foi achada regra expressa sobre só portar o celular ou levar papel.",
+ "fontes": [
+  {
+   "o": "autoridade eleitoral",
+   "url": "https://www.servel.cl/"
+  },
+  {
+   "o": "lei das votações, texto consolidado (DFL 2 de 2017)",
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=1108229"
+  },
+  {
+   "o": "cargos e cédulas regionais e municipais 2024 (Servel, Diário Oficial)",
+   "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2024/09/06/43944/01/2542091.pdf"
+  },
+  {
+   "o": "Servel: fotografar ou gravar o voto é proibido (imprensa, 2025)",
+   "url": "https://www.cnnchile.com/pais/elecciones-2025-de-cuanto-es-la-multa-por-fotografiar-el-voto-y-por-que-esta-prohibido-hacerlo/"
+  }
+ ],
+ "duvidas": "O aviso do Servel sobre foto foi lido na imprensa (a página dele saiu do ar). O site da BCN não abriu o texto consolidado: o trecho sobre \"deixar prova da preferência\" foi lido em cópia antiga da lei (art. 137 no Justia; a imprensa cita hoje art. 150). Uma marca por cédula: o número impresso ao lado do nome só identifica o candidato, não se escreve. Segundo turno de presidente e de governador regional, e a ordem entre presidente, senador e deputado, não foram relidos em fonte oficial nesta pesquisa. Senador só é eleito em parte das regiões a cada eleição. Cada plebiscito define as suas opções (nem sempre \"sim\" e \"não\"). Primárias ficaram de fora."
+}

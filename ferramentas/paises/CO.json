@@ -1,0 +1,206 @@
+{
+ "c": "CO",
+ "idiomas": [
+  "es"
+ ],
+ "tipos": [
+  {
+   "id": "presidencial",
+   "nome": {
+    "en": "Presidential election",
+    "es": "Elección presidencial"
+   },
+   "turnos": 2,
+   "cargos": [
+    {
+     "id": "pres",
+     "oficio": "presidente",
+     "nome": {
+      "en": "President and Vice President",
+      "es": "Presidente y Vicepresidente"
+     },
+     "voto": "nome",
+     "segundo": true
+    }
+   ]
+  },
+  {
+   "id": "congresso",
+   "nome": {
+    "en": "Congressional election",
+    "es": "Elecciones de Congreso"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "sen",
+     "oficio": "senado",
+     "nome": {
+      "en": "Senate",
+      "es": "Senado"
+     },
+     "voto": "lista",
+     "max": 1
+    },
+    {
+     "id": "cam",
+     "oficio": "camara",
+     "nome": {
+      "en": "House of Representatives",
+      "es": "Cámara de Representantes"
+     },
+     "voto": "lista",
+     "max": 1
+    }
+   ]
+  },
+  {
+   "id": "territorial",
+   "nome": {
+    "en": "Regional and local election",
+    "es": "Elecciones territoriales"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "gov",
+     "oficio": "governador",
+     "nome": {
+      "en": "Governor",
+      "es": "Gobernador"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "asa",
+     "oficio": "assembleia",
+     "nome": {
+      "en": "Departmental Assembly",
+      "es": "Asamblea Departamental"
+     },
+     "voto": "lista",
+     "max": 1
+    },
+    {
+     "id": "alc",
+     "oficio": "prefeito",
+     "nome": {
+      "en": "Mayor",
+      "es": "Alcalde"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "con",
+     "oficio": "vereador",
+     "nome": {
+      "en": "Municipal Council",
+      "es": "Concejo Municipal"
+     },
+     "voto": "lista",
+     "max": 1
+    },
+    {
+     "id": "jal",
+     "oficio": "distrito",
+     "nome": {
+      "en": "Local Administrative Board",
+      "es": "Junta Administradora Local"
+     },
+     "voto": "lista",
+     "max": 1
+    }
+   ]
+  },
+  {
+   "id": "bogota",
+   "nome": {
+    "en": "Local election in Bogotá",
+    "es": "Elecciones en Bogotá D. C."
+   },
+   "turnos": 2,
+   "cargos": [
+    {
+     "id": "alc",
+     "oficio": "prefeito",
+     "nome": {
+      "en": "Mayor of Bogotá",
+      "es": "Alcalde Mayor"
+     },
+     "voto": "nome",
+     "segundo": true
+    },
+    {
+     "id": "con",
+     "oficio": "vereador",
+     "nome": {
+      "en": "Bogotá Council",
+      "es": "Concejo Distrital"
+     },
+     "voto": "lista",
+     "max": 1
+    },
+    {
+     "id": "jal",
+     "oficio": "distrito",
+     "nome": {
+      "en": "Local Administrative Board",
+      "es": "Junta Administradora Local"
+     },
+     "voto": "lista",
+     "max": 1
+    }
+   ]
+  },
+  {
+   "id": "referendo",
+   "nome": {
+    "en": "Referendum, plebiscite or consultation",
+    "es": "Referendo, plebiscito o consulta"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "ref",
+     "oficio": "referendo",
+     "nome": {
+      "en": "Question",
+      "es": "Pregunta"
+     },
+     "voto": "sim"
+    }
+   ]
+  }
+ ],
+ "varia": true,
+ "celular": "proibido",
+ "anotacao": "nao_definido",
+ "regra": "O Decreto 211 de 2026 proíbe usar celular, câmera ou filmadora no local de votação das 8h às 16h, salvo para mostrar a cédula de identidade digital aos jurados; nada foi achado sobre levar anotação em papel.",
+ "fontes": [
+  {
+   "o": "autoridade eleitoral",
+   "url": "https://www.registraduria.gov.co/"
+  },
+  {
+   "o": "celular: Decreto 211 de 2026",
+   "url": "https://www.suin-juriscol.gov.co/viewDocument.asp?id=30056158"
+  },
+  {
+   "o": "celular na cabine, segundo turno de 2026",
+   "url": "https://bogota.gov.co/mi-ciudad/gobierno/prohibicion-del-uso-de-celulares-en-puestos-de-votacion-en-elecciones"
+  },
+  {
+   "o": "cédulas do Congresso 2026",
+   "url": "https://registraduria.gov.co/IMG/pdf/anverso_tarjetas-electorales_congreso-2026.pdf"
+  },
+  {
+   "o": "eleições territoriais",
+   "url": "https://www.registraduria.gov.co/IMG/pdf/abc_elecciones-2023.pdf"
+  },
+  {
+   "o": "segundo turno em Bogotá (Constituição, art. 323)",
+   "url": "http://www.secretariasenado.gov.co/senado/basedoc/constitucion_politica_1991_pr010.html"
+  }
+ ],
+ "duvidas": "O site da Registraduría recusou o acesso (403): a forma de marcar foi lida em trechos de busca e na imprensa, e os PDF citados dela não foram abertos. O texto do Decreto 211 também veio de trecho de busca (erro de certificado no site). O decreto vale para as eleições de 2026; a de 31/10/2027 deve ter decreto novo. Nas listas com voto preferente marca-se o partido e o número de UM candidato; na lista fechada, só o partido. Ordem de entrega das cédulas não confirmada. No Congresso há circunscrições especiais (indígena, afro) escolhidas no lugar da territorial. As Juntas Locales não existem em todo município."
+}

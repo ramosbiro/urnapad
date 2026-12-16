@@ -1,0 +1,174 @@
+{
+ "c": "KR",
+ "idiomas": [
+  "ko"
+ ],
+ "tipos": [
+  {
+   "id": "presidente",
+   "nome": {
+    "en": "Presidential",
+    "ko": "대통령선거"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "presidente",
+     "oficio": "presidente",
+     "nome": {
+      "en": "President",
+      "ko": "대통령"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "assembleia",
+   "nome": {
+    "en": "National Assembly",
+    "ko": "국회의원선거"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "distrito",
+     "oficio": "camara",
+     "nome": {
+      "en": "National Assembly member (district)",
+      "ko": "지역구국회의원"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "pr",
+     "oficio": "camara",
+     "nome": {
+      "en": "National Assembly (party list)",
+      "ko": "비례대표국회의원 (정당)"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "local",
+   "nome": {
+    "en": "Local elections",
+    "ko": "전국동시지방선거"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "educacao",
+     "oficio": "outro",
+     "nome": {
+      "en": "Superintendent of Education",
+      "ko": "교육감"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "governador",
+     "oficio": "governador",
+     "nome": {
+      "en": "Governor / Metropolitan Mayor",
+      "ko": "시·도지사"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "prefeito",
+     "oficio": "prefeito",
+     "nome": {
+      "en": "Mayor (city, county, district)",
+      "ko": "구·시·군의 장"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "provincial",
+     "oficio": "assembleia",
+     "nome": {
+      "en": "Metropolitan/Provincial council",
+      "ko": "지역구시·도의원"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "municipal",
+     "oficio": "vereador",
+     "nome": {
+      "en": "City/County/District council",
+      "ko": "지역구구·시·군의원"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "provincial_pr",
+     "oficio": "assembleia",
+     "nome": {
+      "en": "Provincial council (party list)",
+      "ko": "비례대표시·도의원 (정당)"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "municipal_pr",
+     "oficio": "vereador",
+     "nome": {
+      "en": "Local council (party list)",
+      "ko": "비례대표구·시·군의원 (정당)"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "referendo",
+   "nome": {
+    "en": "National referendum",
+    "ko": "국민투표"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "pergunta",
+     "oficio": "referendo",
+     "nome": {
+      "en": "Referendum question",
+      "ko": "국민투표안"
+     },
+     "voto": "sim"
+    }
+   ]
+  }
+ ],
+ "varia": true,
+ "celular": "nao_definido",
+ "anotacao": "nao_definido",
+ "regra": "É proibido fotografar a cédula dentro da cabine (Lei Eleitoral, art. 166-2); a regra consultada trata da foto, não de apenas portar o celular, e não foi achada regra oficial sobre levar anotação em papel.",
+ "fontes": [
+  {
+   "o": "autoridade eleitoral",
+   "url": "https://www.nec.go.kr/"
+  },
+  {
+   "o": "sete votos locais, em duas rodadas de cédulas (guia da Comissão Eleitoral)",
+   "url": "https://nec.go.kr/site/lvt/ex/bbs/View.do?cbIdx=1507&bcIdx=178609&relCbIdx=1147"
+  },
+  {
+   "o": "proibição de fotografar a cédula (easylaw, governo)",
+   "url": "https://www.easylaw.go.kr/CSP/csp2/issueQa/getIssueQaDetail.do?issueqaSeq=344"
+  },
+  {
+   "o": "duas cédulas na eleição da Assembleia Nacional",
+   "url": "https://www.nec.go.kr/site/avt/ex/bbs/View.do?cbIdx=1478&bcIdx=227372&relCbIdx=1147"
+  },
+  {
+   "o": "referendo: marcar a favor ou contra",
+   "url": "https://www.law.go.kr/LSW//lsSideInfoP.do?lsiSeq=183569&joNo=0059&joBrNo=00&docCls=jo&urlMode=lsScJoRltInfoR"
+  }
+ ],
+ "duvidas": "A ordem das cédulas locais vem do guia oficial de 2022 (1ª rodada: educação, governador, prefeito; 2ª: quatro conselhos); a imprensa confirma 7 votos em junho de 2026, com mais 1 onde houve eleição complementar, mas o guia oficial de 2026 não foi aberto. Sejong tem menos votos (4) e Jeju também (5 em 2022; pode ter mudado). No voto antecipado as cédulas saem todas juntas. Anotação em papel: nenhuma fonte oficial encontrada. A Lei do Referendo foi reescrita em março de 2026 (Lei 21449, segundo a imprensa); o artigo sobre a marcação foi visto na versão anterior."
+}

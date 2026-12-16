@@ -1,0 +1,126 @@
+{
+ "c": "ID",
+ "idiomas": [
+  "id"
+ ],
+ "tipos": [
+  {
+   "id": "nacional",
+   "nome": {
+    "en": "National election",
+    "id": "Pemilu nasional"
+   },
+   "turnos": 2,
+   "cargos": [
+    {
+     "id": "presidente",
+     "oficio": "presidente",
+     "nome": {
+      "en": "President and Vice President",
+      "id": "Presiden dan Wakil Presiden"
+     },
+     "voto": "nome",
+     "segundo": true
+    },
+    {
+     "id": "dpr",
+     "oficio": "camara",
+     "nome": {
+      "en": "House of Representatives (DPR)",
+      "id": "DPR"
+     },
+     "voto": "lista",
+     "max": 1
+    },
+    {
+     "id": "dpd",
+     "oficio": "senado",
+     "nome": {
+      "en": "Regional Representative Council (DPD)",
+      "id": "DPD"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "daerah",
+   "nome": {
+    "en": "Regional election",
+    "id": "Pemilu daerah"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "dprd_prov",
+     "oficio": "assembleia",
+     "nome": {
+      "en": "Provincial council (DPRD)",
+      "id": "DPRD Provinsi"
+     },
+     "voto": "lista",
+     "max": 1
+    },
+    {
+     "id": "dprd_kab",
+     "oficio": "vereador",
+     "nome": {
+      "en": "Regency/city council (DPRD)",
+      "id": "DPRD Kabupaten/Kota"
+     },
+     "voto": "lista",
+     "max": 1
+    },
+    {
+     "id": "gubernur",
+     "oficio": "governador",
+     "nome": {
+      "en": "Governor and Vice Governor",
+      "id": "Gubernur dan Wakil Gubernur"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "bupati",
+     "oficio": "prefeito",
+     "nome": {
+      "en": "Regent or Mayor (with deputy)",
+      "id": "Bupati/Wali Kota dan Wakil"
+     },
+     "voto": "nome"
+    }
+   ]
+  }
+ ],
+ "varia": true,
+ "celular": "proibido",
+ "anotacao": "nao_definido",
+ "regra": "É proibido levar celular ou outro aparelho que grave imagem para a cabine e registrar o próprio voto (PKPU 25/2023, Kep. KPU 66/2024 e, nas locais, PKPU 17/2024); não se pode escrever nada na cédula, e não há regra expressa sobre levar anotação em papel.",
+ "fontes": [
+  {
+   "o": "autoridade eleitoral",
+   "url": "https://www.kpu.go.id/"
+  },
+  {
+   "o": "cédulas, ordem, forma de furar e celular (Keputusan KPU 66/2024)",
+   "url": "https://jdih.kpu.go.id/data/data_kepkpu/2024kpt066.pdf"
+  },
+  {
+   "o": "votação e celular (PKPU 25/2023)",
+   "url": "https://jdih.kpu.go.id/data/data_pkpu/2023pkpu025.pdf"
+  },
+  {
+   "o": "governador, regente e prefeito; celular (PKPU 17/2024)",
+   "url": "https://jdih.kpu.go.id/data/data_pkpu/2024pkpu017.pdf"
+  },
+  {
+   "o": "separação da eleição nacional e da regional (Putusan MK 135/PUU-XXII/2024)",
+   "url": "https://kab-bantul.kpu.go.id/blog/read/membaca-model-baru-keserentakan-pemilu-dan-pilkada-pasca-putusan-mk-nomor-135-puu-xxii-2024"
+  },
+  {
+   "o": "situação da revisão da lei em ago/2026 (não oficial)",
+   "url": "https://www.hukumonline.com/berita/a/jika-uu-pemilu-tidak-direvisi-lt6a8bb6b880577/?page=all"
+  }
+ ],
+ "duvidas": "Em 2024 as 5 cédulas saíram juntas: Presidente, DPR, DPD, DPRD provincial e DPRD local. A Corte (Putusan 135/2024) mandou separar, a partir de 2029, a nacional (Presidente, DPR, DPD) da regional (DPRD e chefes locais), 2 a 2,5 anos depois; a ficha já segue essa divisão. A nova lei eleitoral ainda NÃO foi aprovada em dez/2026 (imprensa fala em março de 2027): sistema de lista aberta, ordem das cédulas regionais e forma de escolha podem mudar. Segundo turno regional existe só para governador de Jacarta (Lei 2/2024, vista só na imprensa), por isso 'daerah' está com 1 turno. Jacarta não tem DPRD de cidade nem regente/prefeito eleito; em Yogyakarta o governador não é eleito (não conferido em fonte oficial). Em DPR e DPRD fura-se o partido ou um candidato. Chefes de aldeia (pilkades) ficaram de fora."
+}

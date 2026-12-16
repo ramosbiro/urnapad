@@ -1,0 +1,146 @@
+minhas	Pilihan saya
+na_ordem	Sesuai urutan pemungutan suara
+pronto	Siap memilih?
+pronto_sub	Pilih jenis pemilihan dan catat pilihan Anda sesuai urutan saat mencoblos.
+criar	Daftar baru
+criar_abrir	Buat dan buka
+nome_lista	Nama daftar
+lista_n	Daftar {0}
+pais	Negara pemilihan
+pais_buscar	Cari negara
+conferido	Siap digunakan
+idioma	Bahasa
+idioma_aparelho	Sama dengan perangkat
+tipo	Jenis pemilihan
+propria	Kustom
+propria_sub	Anda membuat suaranya sendiri
+turno	Putaran
+turno_n	Putaran {0}
+votos_ordem	Suara, sesuai urutan memilih
+votos_n	Suara: {0}
+mudar_votos	Ubah, hapus, atau tambah suara
+add_voto	+ Tambah suara
+voto_ph	Contoh: Ketua RT
+voto_nome	Nama suara {0}
+voto_n	Suara {0}
+tirar	Hapus
+menos	Kurangi
+mais	Tambah
+como_marca	Cara Anda memilih
+f_num	Memasukkan nomor
+f_nome	Memilih satu
+f_varios	Memilih beberapa
+f_ordem	Mengurutkan sesuai preferensi
+f_lista	Partai dan preferensi
+f_sim	Ya atau tidak
+q_digitos	Digit: {0}
+q_max	Maksimal {0}
+ph_nome	Kandidat, partai, atau daftar
+ph_lista	Partai atau daftar
+ph_pref	Preferensi {0}
+ph_escolha	Pilihan {0}
+sim	Ya
+nao	Tidak
+subir	Pindahkan ke atas
+descer	Pindahkan ke bawah
+a_votar	Urutan {0}
+limpar	Kosongkan
+ajustar	Sesuaikan suara dan jenis pemilihan
+ajustar_t	Sesuaikan daftar
+ajustar_sub	Ubah suara dan cara memilih. Yang sudah Anda catat tetap ada.
+salvar_ajustes	Simpan perubahan
+cancelar	Batal
+compartilhar	Bagikan
+salvar	Simpan
+imprimir	Cetak
+excluir	Hapus
+fechar	Tutup
+voltar	Kembali
+entendi	Oke
+menu	Buka menu
+tema	Mode terang atau gelap
+r_cel_nao	Ponsel tidak boleh digunakan di bilik suara.
+r_cel_sim	Ponsel boleh digunakan di bilik suara, tetapi jangan memotret suara Anda.
+r_nota_sim	Anda boleh membawa catatan di kertas.
+r_nota_nao	Membawa catatan tidak diizinkan: gunakan Urnapad hanya untuk persiapan di rumah.
+r_confira	Tanyakan kepada penyelenggara pemilu apakah ponsel atau catatan diizinkan.
+r_varia	Surat suara berbeda di setiap tempat. Sesuaikan suara dengan surat suara Anda.
+r_sem_ficha	Kami belum memeriksa pemilihan di negara ini. Buat suara dengan cara Anda sendiri.
+r_fonte	Sumber resmi
+confira	Selalu periksa sebelum mengonfirmasi suara Anda.
+pessoal	Catatan pribadi, sesuai urutan memilih
+impresso	Dicetak pada {0}
+falta_nome	Nama suara belum diisi
+falta_nome_m	Tulis nama untuk setiap suara atau hapus yang kosong.
+nenhum_voto	Tambahkan minimal satu suara untuk membuat daftar.
+renomear	Ganti nama daftar
+toque_renomear	Ketuk untuk mengganti nama
+limpar_t	Kosongkan daftar
+limpar_m	Hapus semua catatan di daftar ini? Suaranya tetap ada.
+salva	Daftar disimpan
+salva_m	"{0}" tersimpan di perangkat ini.
+listas	Daftar tersimpan
+so_aqui	Hanya tersimpan di perangkat ini
+exportar	Ekspor salinan
+importar	Impor salinan
+nenhuma	Tidak ada daftar tersimpan. Ketuk tombol di atas untuk membuat yang pertama.
+vazia	Belum diisi
+em_uso	DIGUNAKAN
+abrir	Buka
+editando	Sedang diedit
+selecionar	Pilih semua
+excluir_m	Hapus "{0}"? Tindakan ini tidak dapat diurungkan.
+excluir_n	Hapus daftar yang dipilih ({0})? Tindakan ini tidak dapat diurungkan.
+comp_como	Bagikan sebagai
+comp_texto	Teks
+comp_pdf	File PDF
+listas_n	Daftar: {0}
+copiar	Salin teks
+copiado	Teks disalin
+erro_pdf	Tidak dapat membuat PDF.
+erro	Terjadi masalah
+nada_exportar	Tidak ada daftar untuk diekspor.
+erro_ler	File ini bukan salinan Urnapad.
+importar_m	Daftar dalam file: {0}. Daftar di perangkat ini: {1}. Apa yang ingin Anda lakukan?
+juntar	Gabungkan dengan yang ada
+substituir	Ganti semua
+importado	Salinan diimpor
+recuperadas	Daftar dipulihkan dari cadangan.
+sobre	Tentang
+frase	Pilihan Anda untuk pemilihan, tersimpan dan dalam urutan yang benar.
+o_que_faz	Yang dilakukan Urnapad
+faz_1	Dilengkapi pemilihan di negara Anda dan menerima yang Anda buat sendiri.
+faz_2	Mencetak di A4 dan membagikan sebagai PDF atau teks, agar bisa dibawa di kertas.
+faz_3	Langsung menyimpan setiap pilihan, hanya di perangkat Anda.
+atualizacao	Update
+atu_sozinho	Update otomatis
+atu_sozinho_m	Mendownload versi baru dan menginstalnya saat Anda keluar dari aplikasi
+atu_procurar	Periksa update
+atu_procurando	Memeriksa versi baru…
+atu_baixando	Mendownload versi {0}: {1}%
+atu_instalando	Menginstal versi {0}. Aplikasi akan ditutup dan dapat dibuka lagi.
+atu_pronta	Versi {0} siap. Versi ini akan diinstal saat Anda keluar dari aplikasi.
+atu_permitir	Versi {0} sudah didownload. Izinkan Urnapad menginstal update.
+atu_em_dia	Anda memiliki versi terbaru.
+atu_sem_rede	Saat ini tidak ada koneksi internet. Aplikasi tetap berfungsi.
+atu_falhou	Penginstalan tidak selesai. Coba lagi.
+atu_ligada	Urnapad memeriksa versi baru secara otomatis.
+atu_desligada	Update otomatis nonaktif.
+instalar	Instal
+permitir	Izinkan
+atu_feita	Urnapad telah diupdate ke versi {0}.
+ver_mudou	Lihat yang berubah
+historico	Histori versi
+atual	Saat ini
+versao	Versi {0}
+privacidade	Privasi dan pemberitahuan
+priv_1	Urnapad tidak mengumpulkan atau mengirim catatan Anda. Daftar tetap berada di perangkat; Android dapat menyertakannya dalam cadangan Akun Google Anda.
+priv_pais	Negara disarankan berdasarkan jaringan seluler atau wilayah perangkat, tanpa menggunakan lokasi. Anda dapat mengubahnya.
+priv_rede	Satu-satunya permintaan internet adalah ke GitHub, untuk memeriksa versi baru. Anda dapat menonaktifkannya di atas.
+priv_2	Ini adalah aplikasi independen, tidak berafiliasi dengan penyelenggara pemilu, pemerintah, partai, atau kandidat. Sumber resmi setiap negara ditampilkan di daftar.
+l_site	Situs Urnapad
+l_priv	Kebijakan privasi
+l_sugestao	Kirim saran atau masalah
+l_codigo	Kode di GitHub
+tecnicos	Detail teknis
+feito	Dibuat oleh {0}
