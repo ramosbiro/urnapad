@@ -60,7 +60,7 @@ async function detectarPais() {
   pais = [r.rede, r.chip, r.sistema, ...daLingua].map(x => String(x || '').toUpperCase()).find(x => TODOS_PAISES.includes(x)) || 'BR';
 }
 // O nome na língua do app; se não houver, o termo oficial do país, que é o que está na cédula
-const nomeLocal = (m, idiomas) => m[lg] || (idiomas || []).map(i => m[i]).find(Boolean) || m.en || Object.values(m)[0] || '';
+const nomeLocal = (m, idiomas) => m[lg] || m[lg.split('-')[0]] || (idiomas || []).map(i => m[i]).find(Boolean) || m.en || Object.values(m)[0] || '';
 
 /* ---------- votações e formas de votar ---------- */
 // num: número · nome: escolhe um · varios: escolhe até N · ordem: 1, 2, 3 · lista: partido e preferências · sim: sim ou não

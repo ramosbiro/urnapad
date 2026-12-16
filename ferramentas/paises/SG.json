@@ -1,0 +1,84 @@
+{
+ "c": "SG",
+ "idiomas": [
+  "en",
+  "ms",
+  "zh",
+  "ta"
+ ],
+ "tipos": [
+  {
+   "id": "presidente",
+   "nome": {
+    "en": "Presidential election",
+    "ms": "Pilihan Raya Presiden",
+    "zh": "总统选举",
+    "ta": "அதிபர் தேர்தல்"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "presidente",
+     "oficio": "presidente",
+     "nome": {
+      "en": "President",
+      "ms": "Presiden",
+      "zh": "总统",
+      "ta": "அதிபர்"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "parlamento",
+   "nome": {
+    "en": "Parliamentary general election",
+    "ms": "Pilihan Raya Umum",
+    "zh": "国会选举",
+    "ta": "பொதுத் தேர்தல்"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "mp",
+     "oficio": "camara",
+     "nome": {
+      "en": "MP or group of candidates (GRC)",
+      "ms": "Calon atau kumpulan calon (GRC)",
+      "zh": "候选人或集选区候选团队",
+      "ta": "வேட்பாளர் அல்லது குழு (GRC)"
+     },
+     "voto": "nome"
+    }
+   ]
+  }
+ ],
+ "varia": false,
+ "celular": "proibido",
+ "anotacao": "nao_definido",
+ "regra": "O Departamento de Eleições diz para não usar o celular na seção, exceto para mostrar à mesa a identidade digital ou o cartão de votação eletrônico, e para não levar câmera. Não foi achada regra oficial sobre levar anotação em papel. A pessoa faz um X, com carimbo ou caneta, ao lado de um candidato ou grupo.",
+ "fontes": [
+  {
+   "o": "autoridade eleitoral (Elections Department Singapore)",
+   "url": "https://www.eld.gov.sg/"
+  },
+  {
+   "o": "o que fazer e não fazer ao votar (celular e câmera)",
+   "url": "https://www.eld.gov.sg/voters_dosdonts.html"
+  },
+  {
+   "o": "X na cédula e exceção da identidade digital (gov.sg)",
+   "url": "https://www.gov.sg/article/can-i-vote"
+  },
+  {
+   "o": "dois tipos de eleição; distrito de grupo (glossário)",
+   "url": "https://www.eld.gov.sg/voters_commonterms.html"
+  },
+  {
+   "o": "carimbo X ou caneta própria; um voto por eleitor",
+   "url": "https://www.eld.gov.sg/candidate_parliamentary_polling.html"
+  }
+ ],
+ "duvidas": "No distrito de grupo (GRC) a pessoa escolhe a equipe inteira, com um único X. A lista oficial de objetos que não podem entrar na seção não foi aberta, então a anotação em papel fica sem definição. Se só uma candidatura se apresenta não há votação. Referendo nacional é previsto, mas a cédula não foi confirmada e ficou fora. Não há eleição municipal."
+}

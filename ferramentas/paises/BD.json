@@ -1,0 +1,192 @@
+{
+ "c": "BD",
+ "idiomas": [
+  "bn"
+ ],
+ "tipos": [
+  {
+   "id": "sangsad",
+   "nome": {
+    "en": "Parliamentary election",
+    "bn": "জাতীয় সংসদ নির্বাচন"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "sadasya",
+     "oficio": "camara",
+     "nome": {
+      "en": "Member of Parliament",
+      "bn": "সংসদ সদস্য"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "union",
+   "nome": {
+    "en": "Union council election",
+    "bn": "ইউনিয়ন পরিষদ নির্বাচন"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "chair",
+     "oficio": "prefeito",
+     "nome": {
+      "en": "Union council chairman",
+      "bn": "চেয়ারম্যান"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "mulher",
+     "oficio": "vereador",
+     "nome": {
+      "en": "Member, reserved women seat",
+      "bn": "সংরক্ষিত আসনের সদস্য"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "membro",
+     "oficio": "vereador",
+     "nome": {
+      "en": "Member, general seat",
+      "bn": "সাধারণ আসনের সদস্য"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "upazila",
+   "nome": {
+    "en": "Upazila council election",
+    "bn": "উপজেলা পরিষদ নির্বাচন"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "chair",
+     "oficio": "distrito",
+     "nome": {
+      "en": "Upazila chairman",
+      "bn": "উপজেলা চেয়ারম্যান"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "vice",
+     "oficio": "distrito",
+     "nome": {
+      "en": "Vice chairman",
+      "bn": "ভাইস চেয়ারম্যান"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "vice_mulher",
+     "oficio": "distrito",
+     "nome": {
+      "en": "Woman vice chairman",
+      "bn": "মহিলা ভাইস চেয়ারম্যান"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "city",
+   "nome": {
+    "en": "City corporation election",
+    "bn": "সিটি কর্পোরেশন নির্বাচন"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "mayor",
+     "oficio": "prefeito",
+     "nome": {
+      "en": "Mayor",
+      "bn": "মেয়র"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "mulher",
+     "oficio": "vereador",
+     "nome": {
+      "en": "Councillor, reserved women seat",
+      "bn": "সংরক্ষিত আসনের কাউন্সিলর"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "cons",
+     "oficio": "vereador",
+     "nome": {
+      "en": "Ward councillor",
+      "bn": "ওয়ার্ড কাউন্সিলর"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "gonovote",
+   "nome": {
+    "en": "Referendum",
+    "bn": "গণভোট"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "pergunta",
+     "oficio": "referendo",
+     "nome": {
+      "en": "Referendum question (yes/no)",
+      "bn": "গণভোটের প্রশ্ন (হ্যাঁ/না)"
+     },
+     "voto": "sim"
+    }
+   ]
+  }
+ ],
+ "varia": true,
+ "celular": "proibido",
+ "anotacao": "nao_definido",
+ "regra": "Na eleição de fevereiro de 2026 a Comissão Eleitoral passou a permitir que o eleitor entrasse no local com celular, mas proibiu tê-lo ou usá-lo dentro da cabine secreta. Não foi achada regra oficial sobre levar anotação em papel. A pessoa carimba o espaço do nome e símbolo do candidato.",
+ "fontes": [
+  {
+   "o": "autoridade eleitoral (Bangladesh Election Commission)",
+   "url": "https://www.ecs.gov.bd/"
+  },
+  {
+   "o": "celular permitido no local e proibido na cabine (agência estatal BSS, 2026)",
+   "url": "https://www.bssnews.net/national-parlament-election-2026/359692"
+  },
+  {
+   "o": "como marcar a cédula (RPO 1972, art. 31)",
+   "url": "https://bdlaws.minlaw.gov.bd/act-print-424.html"
+  },
+  {
+   "o": "referendo: casas de sim e de não (Portaria de 2025, art. 11)",
+   "url": "http://bdlaws.minlaw.gov.bd/act-print-1580.html"
+  },
+  {
+   "o": "conselho de união (Lei de 2009, art. 10)",
+   "url": "https://bdlaws.minlaw.gov.bd/act-print-1027.html"
+  },
+  {
+   "o": "conselho de upazila (Lei de 1998)",
+   "url": "https://bdlaws.minlaw.gov.bd/act-print-827.html"
+  },
+  {
+   "o": "city corporation (Lei de 2009)",
+   "url": "https://bdlaws.minlaw.gov.bd/act-print-1026.html"
+  }
+ ],
+ "duvidas": "A regra do celular é de circular da Comissão para a eleição de 12/02/2026 (nº 189, só o título visto) e foi lida em trechos da agência estatal; pode mudar na próxima. A cédula de referendo está na portaria feita para o referendo de 2026; outro referendo pode ter regra própria. Municípios menores (pourashava) têm prefeito e conselheiros, mas o texto do voto direto não foi confirmado e ficou fora; o conselho distrital (zila) também. Número e ordem das cédulas locais não confirmados. Com um só candidato ao Parlamento há a opção \"não\"."
+}

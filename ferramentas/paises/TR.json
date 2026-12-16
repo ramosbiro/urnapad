@@ -1,0 +1,146 @@
+{
+ "c": "TR",
+ "idiomas": [
+  "tr"
+ ],
+ "tipos": [
+  {
+   "id": "genel",
+   "nome": {
+    "en": "Presidential and parliamentary",
+    "tr": "Cumhurbaşkanı ve milletvekili seçimi"
+   },
+   "turnos": 2,
+   "cargos": [
+    {
+     "id": "presidente",
+     "oficio": "presidente",
+     "nome": {
+      "en": "President",
+      "tr": "Cumhurbaşkanı"
+     },
+     "voto": "nome",
+     "segundo": true
+    },
+    {
+     "id": "deputado",
+     "oficio": "camara",
+     "nome": {
+      "en": "Members of Parliament (party list)",
+      "tr": "Milletvekili (parti listesi)"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "yerel",
+   "nome": {
+    "en": "Local elections",
+    "tr": "Mahalli idareler seçimi"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "buyuksehir",
+     "oficio": "prefeito",
+     "nome": {
+      "en": "Metropolitan mayor",
+      "tr": "Büyükşehir belediye başkanı"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "belediye",
+     "oficio": "prefeito",
+     "nome": {
+      "en": "Mayor",
+      "tr": "Belediye başkanı"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "meclis",
+     "oficio": "vereador",
+     "nome": {
+      "en": "Municipal council (party)",
+      "tr": "Belediye meclisi üyeliği (parti)"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "il_meclisi",
+     "oficio": "assembleia",
+     "nome": {
+      "en": "Provincial council (party)",
+      "tr": "İl genel meclisi üyeliği (parti)"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "muhtar",
+     "oficio": "distrito",
+     "nome": {
+      "en": "Neighbourhood / village head",
+      "tr": "Muhtar"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "halkoylamasi",
+   "nome": {
+    "en": "Referendum",
+    "tr": "Halkoylaması"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "soru",
+     "oficio": "referendo",
+     "nome": {
+      "en": "Constitutional amendment (yes/no)",
+      "tr": "Anayasa değişikliği (Evet/Hayır)"
+     },
+     "voto": "sim"
+    }
+   ]
+  }
+ ],
+ "varia": true,
+ "celular": "proibido",
+ "anotacao": "nao_definido",
+ "regra": "É proibido entrar na cabine com celular, câmera ou outro aparelho que grave ou comunique; ele é desligado e entregue ao presidente da mesa até o fim do voto (Lei 298, art. 92). Não foi achada regra oficial sobre levar anotação em papel. A pessoa carimba o círculo do candidato ou do partido.",
+ "fontes": [
+  {
+   "o": "autoridade eleitoral (YSK)",
+   "url": "https://www.ysk.gov.tr/"
+  },
+  {
+   "o": "celular proibido na cabine (Lei 298)",
+   "url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.4.298.pdf"
+  },
+  {
+   "o": "presidente, segundo turno e cédula (Lei 6271)",
+   "url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6271.pdf"
+  },
+  {
+   "o": "deputados (Lei 2839)",
+   "url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.2839.pdf"
+  },
+  {
+   "o": "eleições locais e cédulas (Lei 2972)",
+   "url": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.2972.pdf"
+  },
+  {
+   "o": "cédulas por tipo de município (decisão YSK 2023/1562)",
+   "url": "https://www.ysk.gov.tr/doc/genelge/dosya/46637408/2023-1562.pdf"
+  },
+  {
+   "o": "referendo Evet/Hayır (Lei 3376)",
+   "url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3376.pdf"
+  }
+ ],
+ "duvidas": "Nas eleições locais ninguém vota nos cinco cargos: onde há município metropolitano votam-se prefeito metropolitano, prefeito, câmara e muhtar; nas outras províncias não há prefeito metropolitano e vota-se o conselho provincial; nos povoados, conselho provincial e muhtar. A ordem é a de apuração, não uma ordem de marcação. A cédula do muhtar é um papel com o nome do candidato e dos membros do conselho do bairro (ihtiyar heyeti). O site da YSK não abriu direto: a decisão 2023/1562 foi lida pelos trechos da busca; as leis foram abertas. Anotação em papel: sem fonte oficial."
+}

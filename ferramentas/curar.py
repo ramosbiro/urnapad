@@ -10,9 +10,9 @@ AUTORIDADE = {'FI': 'https://vaalit.fi/', 'SE': 'https://www.val.se/', 'NO': 'ht
 # referendo cuja cédula a pesquisa não confirmou ser sim ou não
 SEM_REFERENDO = {'FI', 'SE', 'NO', 'CZ', 'RO', 'GR', 'PE', 'UY'}
 # regra de celular ou papel que era dedução, ou lida só na imprensa ou em fonte municipal
-SO_DEDUCAO = {'NL': 'celular', 'FR': 'anotacao', 'ZA': 'celular', 'AU': 'anotacao', 'PH': 'anotacao', 'JP': 'anotacao', 'PE': 'anotacao', 'MX': 'anotacao', 'SI': 'celular'}
+SO_DEDUCAO = {'NL': 'celular', 'FR': 'anotacao', 'ZA': 'celular', 'AU': 'anotacao', 'PH': 'anotacao', 'JP': 'anotacao', 'PE': 'anotacao', 'MX': 'anotacao', 'SI': 'celular', 'PK': 'celular'}
 # eleição com cédula ainda não definida ou não confirmada
-FORA = {'MX': {'judicial'}, 'PH': {'barmm'}, 'DO': {'municipal'}, 'MA': {'territoriales'}}
+FORA = {'MX': {'judicial'}, 'PH': {'barmm'}, 'DO': {'municipal'}, 'MA': {'territoriales'}, 'NP': {'sthaniya'}}
 # lei em vigor não lida e reforma em andamento: melhor a pessoa montar do que o app errar
 SEM_PAIS = {'PA', 'NI', 'ST'}
 # nomes traduzidos por nós, sem conferência

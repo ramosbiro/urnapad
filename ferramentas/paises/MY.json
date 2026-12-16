@@ -1,0 +1,65 @@
+{
+ "c": "MY",
+ "idiomas": [
+  "ms"
+ ],
+ "tipos": [
+  {
+   "id": "parlimen",
+   "nome": {
+    "en": "Parliamentary (House)",
+    "ms": "Pilihan Raya Umum (Parlimen)"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "mp",
+     "oficio": "camara",
+     "nome": {
+      "en": "Member of Parliament",
+      "ms": "Ahli Dewan Rakyat"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "negeri",
+   "nome": {
+    "en": "State election",
+    "ms": "Pilihan Raya Negeri"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "dun",
+     "oficio": "assembleia",
+     "nome": {
+      "en": "State assembly member",
+      "ms": "Ahli Dewan Undangan Negeri"
+     },
+     "voto": "nome"
+    }
+   ]
+  }
+ ],
+ "varia": true,
+ "celular": "proibido",
+ "anotacao": "nao_definido",
+ "regra": "A Comissão Eleitoral não permite usar celular na sala de votação: quem leva deixa o aparelho no lugar indicado depois de receber a cédula e o pega de volta após votar (comunicado de julho de 2026). Não foi achada regra oficial sobre levar anotação em papel. A pessoa faz um X ao lado de um só candidato.",
+ "fontes": [
+  {
+   "o": "autoridade eleitoral (Suruhanjaya Pilihan Raya)",
+   "url": "https://www.spr.gov.my/"
+  },
+  {
+   "o": "celular na sala de votação (comunicado 26/2026)",
+   "url": "https://spr.gov.my/wp-content/uploads/2026/07/KM-SPR-BIL26_2026-MENJELANG-PROSES-PENGUNDIAN-PRK-DN-JOHOR-KE-16.pdf"
+  },
+  {
+   "o": "X em um só candidato (Regulamento de 1981, 2º anexo)",
+   "url": "https://spr.gov.my/wp-content/uploads/2024/10/Peraturan-Peraturan-Pilihan-Raya-Penjalanan-Pilihan-Raya-1981-Kemaskini-Pindaan-2024.pdf"
+  }
+ ],
+ "duvidas": "A proibição do celular está em comunicado da Comissão para a eleição estadual de Johor; o regulamento consolidado de 2024 não cita celular. Nos territórios federais não há assembleia estadual. Quando as duas eleições caem no mesmo dia a pessoa recebe duas cédulas; a ordem não foi confirmada. Não há eleição municipal direta; o Senado (Dewan Negara) não é de voto direto."
+}

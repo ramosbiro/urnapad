@@ -1,0 +1,64 @@
+{
+ "c": "PK",
+ "idiomas": [
+  "ur",
+  "en"
+ ],
+ "tipos": [
+  {
+   "id": "aam",
+   "nome": {
+    "en": "General election",
+    "ur": "عام انتخابات"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "na",
+     "oficio": "camara",
+     "nome": {
+      "en": "National Assembly member",
+      "ur": "رکن قومی اسمبلی"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "pa",
+     "oficio": "assembleia",
+     "nome": {
+      "en": "Provincial Assembly member",
+      "ur": "رکن صوبائی اسمبلی"
+     },
+     "voto": "nome"
+    }
+   ]
+  }
+ ],
+ "varia": true,
+ "celular": "nao_definido",
+ "anotacao": "nao_definido",
+ "regra": "A Comissão Eleitoral não permite que o eleitor entre na seção com celular; quem leva deve deixá-lo com a mesa até votar. Não foi achada regra oficial sobre levar anotação em papel. A pessoa carimba o espaço com o nome e o símbolo do candidato, uma vez em cada cédula.",
+ "fontes": [
+  {
+   "o": "autoridade eleitoral (Election Commission of Pakistan)",
+   "url": "https://ecp.gov.pk/"
+  },
+  {
+   "o": "celular: aviso da Comissão",
+   "url": "https://ecp.gov.pk/no-mobile-phones"
+  },
+  {
+   "o": "celular: instrução em eleição complementar (agência estatal APP)",
+   "url": "https://www.app.com.pk/domestic/ecp-takes-notice-of-viral-ballot-papers-during-na-18-by-election/"
+  },
+  {
+   "o": "cédula verde (nacional) e branca (provincial), 2024",
+   "url": "https://www.radio.gov.pk/05-02-2024/ecp-successfully-completes-printing-of-260-million-ballot-papers"
+  },
+  {
+   "o": "Lei Eleitoral de 2017",
+   "url": "https://ecp.gov.pk/storage/files/2/Elections%20Act%202017%20updated/Updated%20Elections%20Act%202017-231011-105435.pdf"
+  }
+ ],
+ "duvidas": "O site da Comissão recusou a abertura direta: os avisos e a lei foram lidos só pelos trechos da busca, e o aviso geral de celular é antigo (anos 2000); a instrução recente é da comissão provincial de Khyber Pakhtunkhwa, via agência estatal. Eleições locais ficaram fora: cada província tem lei própria, em mudança, e não deu para confirmar cargos e cédulas em fonte oficial. Em Islamabad não há assembleia provincial. Vagas reservadas não são de voto direto. Ordem das cédulas não é oficial. Referendo: cédula não confirmada."
+}

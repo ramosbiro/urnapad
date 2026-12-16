@@ -2,6 +2,11 @@
 
 Formato inspirado em [Keep a Changelog](https://keepachangelog.com/pt-BR/). Fase atual: **Beta**.
 
+## [3.1] — 2026-12-16 (build 14)
+- **79 países prontos** (eram 33), com Américas, Europa, África, Ásia e quase todos os países de língua portuguesa. Cada um com o link da autoridade eleitoral; o que não foi confirmado em fonte oficial ficou de fora.
+- **73 idiomas** (eram 52).
+- A regra da cabine não pede mais para conferir a anotação onde ela já foi confirmada.
+
 ## [3.0] — 2026-12-16 (build 13)
 - **Para o mundo inteiro:** o app sugere o país pela rede do celular, pelo chip ou pela região do aparelho, sem usar a localização, e já traz as votações de lá. Dá para trocar. São 33 países prontos; nos demais, a pessoa cria os votos.
 - **Seis formas de votar:** número, um nome, vários nomes, ordem de preferência, partido com preferências, sim ou não.

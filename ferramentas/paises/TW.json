@@ -1,0 +1,152 @@
+{
+ "c": "TW",
+ "idiomas": [
+  "zh"
+ ],
+ "tipos": [
+  {
+   "id": "zongtong",
+   "nome": {
+    "en": "Presidential",
+    "zh": "總統副總統選舉"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "zongtong",
+     "oficio": "presidente",
+     "nome": {
+      "en": "President and Vice President",
+      "zh": "總統、副總統"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "lifayuan",
+   "nome": {
+    "en": "Legislative Yuan",
+    "zh": "立法委員選舉"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "quyu",
+     "oficio": "camara",
+     "nome": {
+      "en": "District or Indigenous legislator",
+      "zh": "區域或原住民立法委員"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "buquan",
+     "oficio": "camara",
+     "nome": {
+      "en": "Party vote (at-large)",
+      "zh": "全國不分區（政黨票）"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "difang",
+   "nome": {
+    "en": "Local elections",
+    "zh": "地方公職人員選舉"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "shizhang",
+     "oficio": "governador",
+     "nome": {
+      "en": "City mayor / County magistrate",
+      "zh": "直轄市長、縣（市）長"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "yiyuan",
+     "oficio": "assembleia",
+     "nome": {
+      "en": "City / County councillor",
+      "zh": "直轄市議員、縣（市）議員"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "xiangzhen",
+     "oficio": "prefeito",
+     "nome": {
+      "en": "Township mayor",
+      "zh": "鄉（鎮、市）長"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "daibiao",
+     "oficio": "vereador",
+     "nome": {
+      "en": "Township council member",
+      "zh": "鄉（鎮、市）民代表"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "cunli",
+     "oficio": "distrito",
+     "nome": {
+      "en": "Village / Neighbourhood chief",
+      "zh": "村（里）長"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "gongtou",
+   "nome": {
+    "en": "Referendum",
+    "zh": "全國性公民投票"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "an",
+     "oficio": "referendo",
+     "nome": {
+      "en": "Referendum proposal",
+      "zh": "公民投票案（同意／不同意）"
+     },
+     "voto": "sim"
+    }
+   ]
+  }
+ ],
+ "varia": true,
+ "celular": "proibido",
+ "anotacao": "nao_definido",
+ "regra": "Ninguém pode entrar na seção com celular ou aparelho que fotografe, salvo se estiver desligado (Lei de Eleição e Destituição de Servidores Públicos, art. 65). Não foi achada regra oficial sobre levar anotação em papel. A pessoa carimba a casa do candidato ou do partido; o número aparece na cédula, mas não é escrito.",
+ "fontes": [
+  {
+   "o": "autoridade eleitoral (Comissão Central de Eleições)",
+   "url": "https://www.cec.gov.tw/"
+  },
+  {
+   "o": "lei: marcar um candidato ou um partido; celular (arts. 63 e 65)",
+   "url": "https://law.cec.gov.tw/LawContent.aspx?media=print&id=GL000292"
+  },
+  {
+   "o": "manual das seções, eleições locais e referendo de 2026",
+   "url": "https://training-quiz.cec.gov.tw/115%20%E5%B9%B4%E5%9C%B0%E6%96%B9%E5%85%AC%E8%81%B7%E4%BA%BA%E5%93%A1%E9%81%B8%E8%88%89%E5%8F%8A%E5%85%A8%E5%9C%8B%E6%80%A7%E5%85%AC%E6%B0%91%E6%8A%95%E7%A5%A8%E6%8A%95%E9%96%8B%E7%A5%A8%E6%89%80%E5%B7%A5%E4%BD%9C%E4%BA%BA%E5%93%A1%E6%89%8B%E5%86%8A.pdf"
+  },
+  {
+   "o": "cargos eleitos por voto direto (Executivo)",
+   "url": "https://www.ey.gov.tw/state/62879155A536D543/c78552af-72f4-45ef-bb89-a044cf2f3f1c"
+  }
+ ],
+ "duvidas": "Nos municípios especiais e nas cidades votam-se só prefeito, conselheiro e chefe de bairro; nos condados, os cinco cargos; distritos indígenas de montanha elegem também chefe e conselho do distrito. A ordem segue a lista do manual de 2026, que não a apresenta como ordem de marcação. Presidente e Legislativo têm caído no mesmo dia (três cédulas). Há ainda votação de destituição (a favor ou contra), não incluída. O celular na eleição presidencial tem lei própria, não aberta. Anotação em papel: nada achado em fonte oficial."
+}

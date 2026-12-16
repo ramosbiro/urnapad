@@ -1,0 +1,141 @@
+{
+ "c": "MN",
+ "idiomas": [
+  "mn"
+ ],
+ "tipos": [
+  {
+   "id": "ikh_khural",
+   "nome": {
+    "en": "State Great Khural (parliament)",
+    "mn": "Улсын Их Хурлын сонгууль"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "toirog",
+     "oficio": "camara",
+     "nome": {
+      "en": "Constituency candidates (up to seats)",
+      "mn": "Тойргийн нэр дэвшигч"
+     },
+     "voto": "varios",
+     "max": 10
+    },
+    {
+     "id": "nam",
+     "oficio": "camara",
+     "nome": {
+      "en": "Party or coalition (proportional)",
+      "mn": "Нам, эвсэл (хувь тэнцүүлэх)"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "yeronkhiilogch",
+   "nome": {
+    "en": "Presidential",
+    "mn": "Ерөнхийлөгчийн сонгууль"
+   },
+   "turnos": 2,
+   "cargos": [
+    {
+     "id": "presidente",
+     "oficio": "presidente",
+     "nome": {
+      "en": "President",
+      "mn": "Ерөнхийлөгч"
+     },
+     "voto": "nome",
+     "segundo": true
+    }
+   ]
+  },
+  {
+   "id": "oron_nutag",
+   "nome": {
+    "en": "Local khural elections",
+    "mn": "Орон нутгийн Хурлын сонгууль"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "aimag",
+     "oficio": "assembleia",
+     "nome": {
+      "en": "Aimag / Capital City khural",
+      "mn": "Аймаг, нийслэлийн ИТХ"
+     },
+     "voto": "varios",
+     "max": 10
+    },
+    {
+     "id": "sum",
+     "oficio": "vereador",
+     "nome": {
+      "en": "Soum / District khural",
+      "mn": "Сум, дүүргийн ИТХ"
+     },
+     "voto": "varios",
+     "max": 10
+    }
+   ]
+  },
+  {
+   "id": "sanal_asuulga",
+   "nome": {
+    "en": "Referendum",
+    "mn": "Ард нийтийн санал асуулга"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "asuult",
+     "oficio": "referendo",
+     "nome": {
+      "en": "Referendum question",
+      "mn": "Санал асуулгын асуулт"
+     },
+     "voto": "sim"
+    }
+   ]
+  }
+ ],
+ "varia": true,
+ "celular": "nao_definido",
+ "anotacao": "nao_definido",
+ "regra": "É proibido fotografar, filmar ou transmitir a cédula (lei da eleição do Parlamento, art. 66.13.3; lei da eleição local, art. 65.13.3), mas não foi achada regra oficial sobre apenas portar o celular nem sobre levar anotação em papel. A pessoa marca o espaço oval ao lado dos nomes; marcar mais candidatos do que vagas anula o voto.",
+ "fontes": [
+  {
+   "o": "autoridade eleitoral (Comissão Geral Eleitoral)",
+   "url": "https://gec.gov.mn/"
+  },
+  {
+   "o": "lei da eleição do Parlamento (arts. 4, 66 e 72)",
+   "url": "https://legalinfo.mn/mn/detail?lawId=14869"
+  },
+  {
+   "o": "lei da eleição dos khurais locais (arts. 4.8, 65 e 71)",
+   "url": "https://legalinfo.mn/mn/detail/15125"
+  },
+  {
+   "o": "lei da eleição presidencial (dois turnos, art. 4)",
+   "url": "https://www.parliament.mn/files/d08ab3652d2344ffb751dab2f6baf8de/?d=1"
+  },
+  {
+   "o": "lei do referendo (art. 18.2)",
+   "url": "https://legalinfo.mn/mn/detail/11704"
+  },
+  {
+   "o": "marca oval e cédula local em duas partes (agência estatal)",
+   "url": "https://montsame.mn/en/read/353486"
+  },
+  {
+   "o": "sistema com várias vagas por distrito (OSCE/ODIHR, 2024)",
+   "url": "https://osce.org/files/f/documents/e/c/583375.pdf"
+  }
+ ],
+ "duvidas": "O site da Comissão aparecia suspenso em 16/12/2026. O número de candidatos a marcar é o de vagas do distrito: em 2024 ia de 2 a 10 para o Parlamento, segundo estudo acadêmico; nos khurais locais varia muito e o 10 daqui é só limite de anotação. Marcar menos candidatos do que vagas não anula: o trecho que anulava está suspenso pelo Tribunal Constitucional desde 28/03/2025. A imprensa noticia eleição presidencial antecipada em 25/02/2027 e projetos de mudança da lei em 2026; a lei presidencial foi lida na versão de 2020. No referendo marca-se uma de duas respostas opostas, com o texto definido pelo Parlamento."
+}

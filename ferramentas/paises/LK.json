@@ -1,0 +1,130 @@
+{
+ "c": "LK",
+ "idiomas": [
+  "si",
+  "ta"
+ ],
+ "tipos": [
+  {
+   "id": "janadhipathi",
+   "nome": {
+    "en": "Presidential",
+    "si": "ජනාධිපතිවරණය",
+    "ta": "சனாதிபதி தேர்தல்"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "presidente",
+     "oficio": "presidente",
+     "nome": {
+      "en": "President (up to 3 preferences)",
+      "si": "ජනාධිපති",
+      "ta": "சனாதிபதி"
+     },
+     "voto": "ordem",
+     "max": 3
+    }
+   ]
+  },
+  {
+   "id": "parlamento",
+   "nome": {
+    "en": "Parliamentary",
+    "si": "පාර්ලිමේන්තු මැතිවරණය",
+    "ta": "பாராளுமன்றத் தேர்தல்"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "mp",
+     "oficio": "camara",
+     "nome": {
+      "en": "Parliament: party + up to 3 preferences",
+      "si": "පාර්ලිමේන්තු මන්ත්‍රී",
+      "ta": "பாராளுமன்ற உறுப்பினர்"
+     },
+     "voto": "lista",
+     "max": 3
+    }
+   ]
+  },
+  {
+   "id": "local",
+   "nome": {
+    "en": "Local authorities",
+    "si": "පළාත් පාලන මැතිවරණය",
+    "ta": "உள்ளூர் அதிகாரசபைத் தேர்தல்"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "conselho",
+     "oficio": "vereador",
+     "nome": {
+      "en": "Local council (party or group)",
+      "si": "පළාත් පාලන ආයතනය (පක්ෂය)",
+      "ta": "உள்ளூர் அதிகாரசபை (கட்சி)"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "referendo",
+   "nome": {
+    "en": "Referendum",
+    "si": "ජනමත විචාරණය",
+    "ta": "மக்கள் தீர்ப்பு"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "proposta",
+     "oficio": "referendo",
+     "nome": {
+      "en": "Proposal (yes/no)",
+      "si": "යෝජනාව (ඔව්/නැත)",
+      "ta": "முன்மொழிவு (ஆம்/இல்லை)"
+     },
+     "voto": "sim"
+    }
+   ]
+  }
+ ],
+ "varia": false,
+ "celular": "proibido",
+ "anotacao": "nao_definido",
+ "regra": "A Comissão Eleitoral declara ilegal usar celular, fotografar ou filmar nos locais de votação (comunicado de 12/11/2024). Não foi achada regra oficial sobre levar anotação em papel. Para presidente a pessoa escreve 1 e, se quiser, 2 e 3; para o Parlamento marca um partido ou grupo e até três números de candidatos dele.",
+ "fontes": [
+  {
+   "o": "autoridade eleitoral (Election Commission of Sri Lanka)",
+   "url": "https://elections.gov.lk/"
+  },
+  {
+   "o": "celular e fotos proibidos (comunicado 2024/72)",
+   "url": "https://elections.gov.lk/web/wp-content/uploads/2024/11/MR_PE_2024_72_E.pdf"
+  },
+  {
+   "o": "presidente: marcar 1, 2 e 3 (lei)",
+   "url": "https://www.srilankalaw.lk/presidential-elections-act/"
+  },
+  {
+   "o": "Parlamento: como votar",
+   "url": "https://elections.gov.lk/en/elections/elections_how_to_vote_E.html"
+  },
+  {
+   "o": "Parlamento: contagem de 1, 2 ou 3 preferências (perguntas da Comissão)",
+   "url": "https://elections.gov.lk/en/elections/faq_elections_E.html"
+  },
+  {
+   "o": "eleições locais: cruz no partido",
+   "url": "https://elections.gov.lk/en/elections/elections_local_authorities_election_system_E.html"
+  },
+  {
+   "o": "referendo: cruz em sim ou não (lei)",
+   "url": "https://www.srilankalaw.lk/referendum-act/"
+  }
+ ],
+ "duvidas": "Presidente: com 3 candidatos a lei admite só a 2ª preferência; com mais de 3, a 2ª e a 3ª. No Parlamento as preferências não têm ordem: são números de candidatos do partido escolhido. Conselhos provinciais ficaram fora: não há eleição desde a lei de 2017, que ainda não foi aplicada, e uma comissão do parlamento revia o sistema em dezembro de 2026. O comunicado do celular é da eleição parlamentar de 2024. As leis foram lidas em repositório jurídico (srilankalaw.lk), não no diário oficial."
+}

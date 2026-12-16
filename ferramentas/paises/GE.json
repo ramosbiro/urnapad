@@ -1,0 +1,103 @@
+{
+ "c": "GE",
+ "idiomas": [
+  "ka"
+ ],
+ "tipos": [
+  {
+   "id": "parlamenti",
+   "nome": {
+    "en": "Parliamentary",
+    "ka": "პარლამენტის არჩევნები"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "partia",
+     "oficio": "camara",
+     "nome": {
+      "en": "Parliament (party)",
+      "ka": "პარლამენტი (პარტია)"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "adgilobrivi",
+   "nome": {
+    "en": "Local self-government",
+    "ka": "ადგილობრივი არჩევნები"
+   },
+   "turnos": 2,
+   "cargos": [
+    {
+     "id": "meri",
+     "oficio": "prefeito",
+     "nome": {
+      "en": "Mayor",
+      "ka": "მერი"
+     },
+     "voto": "nome",
+     "segundo": true
+    },
+    {
+     "id": "prop",
+     "oficio": "vereador",
+     "nome": {
+      "en": "Council, proportional (party)",
+      "ka": "საკრებულო, პროპორციული (პარტია)"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "maj",
+     "oficio": "vereador",
+     "nome": {
+      "en": "Council, majoritarian (candidate)",
+      "ka": "საკრებულო, მაჟორიტარული (კანდიდატი)"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "referendumi",
+   "nome": {
+    "en": "Referendum",
+    "ka": "რეფერენდუმი"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "kitkhva",
+     "oficio": "referendo",
+     "nome": {
+      "en": "Referendum question",
+      "ka": "რეფერენდუმის საკითხი"
+     },
+     "voto": "sim"
+    }
+   ]
+  }
+ ],
+ "varia": true,
+ "celular": "nao_definido",
+ "anotacao": "nao_definido",
+ "regra": "É proibido fotografar ou filmar dentro da cabine (Código Eleitoral de 17/12/2025, art. 4), mas não foi achada regra oficial sobre apenas portar o celular nem sobre levar anotação em papel. A pessoa marca um só partido ou candidato: circula o número impresso ou, na votação com aparelhos eletrônicos, pinta o círculo ao lado do nome.",
+ "fontes": [
+  {
+   "o": "autoridade eleitoral (CEC da Geórgia)",
+   "url": "https://cesko.ge/"
+  },
+  {
+   "o": "Código Eleitoral em vigor (texto de 08/12/2026)",
+   "url": "https://matsne.gov.ge/ka/document/view/6720607"
+  },
+  {
+   "o": "lei do referendo (art. 24)",
+   "url": "https://matsne.gov.ge/ka/document/view/33028"
+  }
+ ],
+ "duvidas": "O número do partido ou candidato vem impresso na cédula e é o que se circula na cédula comum; como não se escreve o número, o voto está como \"nome\". No segundo turno vota-se só para prefeito (quando ninguém passa de 50%; art. 175). A ordem das cédulas locais não é oficial. O presidente é eleito por um colégio eleitoral e não entra. O código foi alterado em 08/12/2026 e o site da Comissão recusou a abertura direta. No referendo circula-se uma de duas respostas; as palavras exatas não foram conferidas."
+}

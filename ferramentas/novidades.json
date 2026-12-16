@@ -1,8 +1,91 @@
 [
- {"v":"3.0","d":"2026-12-16","pt":["O Urnapad agora é para o mundo inteiro: ele se ajusta ao país onde você está, e dá para trocar. São 33 países prontos; nos outros, você cria os votos.","Novas formas de votar: escolher um nome, escolher vários, ordenar por preferência, partido com preferências e sim ou não.","O app fala 52 idiomas. Troque no menu.","Cada país mostra a regra da cabine e o link da fonte oficial.","PDF em qualquer alfabeto."],
-  "en":["Urnapad is now for the whole world: it adapts to the country you are in, and you can change it. 33 countries are ready; in the others, you create the votes.","New ways to vote: pick one name, pick several, rank by preference, party with preferences, and yes or no.","The app speaks 52 languages. Change it in the menu.","Each country shows the voting booth rule and a link to the official source.","PDF in any alphabet."],
-  "es":["Urnapad ahora es para todo el mundo: se adapta al país donde estás y puedes cambiarlo. Hay 33 países listos; en los demás, tú creas los votos.","Nuevas formas de votar: elegir un nombre, elegir varios, ordenar por preferencia, partido con preferencias y sí o no.","La app habla 52 idiomas. Cámbialo en el menú.","Cada país muestra la regla de la cabina y el enlace a la fuente oficial.","PDF en cualquier alfabeto."]},
- {"v":"2.1","d":"2026-12-16","pt":["O Urnapad agora se atualiza sozinho: baixa a versão nova e instala quando você sai do app, sem interromper.","Tela Sobre refeita."],"en":["Urnapad now updates itself when you leave the app.","New About screen."],"es":["Urnapad ahora se actualiza solo cuando sales de la app.","Nueva pantalla Acerca de."]},
- {"v":"2.0","d":"2026-12-16","pt":["Novo nome: Urnapad, com ícone e cores próprios.","Tipo de votação: geral, municipal ou personalizada.","Cada número é guardado na hora em que você digita."],"en":["New name: Urnapad.","General, municipal or custom elections.","Each digit is saved as you type."],"es":["Nuevo nombre: Urnapad.","Votación general, municipal o personalizada.","Cada dígito se guarda al escribirlo."]},
- {"v":"1.0","d":"2026-10-04","pt":["Primeira versão."],"en":["First version."],"es":["Primera versión."]}
+ {
+  "v": "3.1",
+  "d": "2026-12-16",
+  "pt": [
+   "Agora são 79 países prontos e 73 idiomas.",
+   "A regra da cabine ficou mais clara nos países em que só a anotação foi confirmada."
+  ],
+  "en": [
+   "Now with 79 countries ready and 73 languages.",
+   "The voting booth rule is clearer where only notes were confirmed."
+  ],
+  "es": [
+   "Ahora con 79 países listos y 73 idiomas.",
+   "La regla de la cabina es más clara donde solo se confirmó la anotación."
+  ]
+ },
+ {
+  "v": "3.0",
+  "d": "2026-12-16",
+  "pt": [
+   "O Urnapad agora é para o mundo inteiro: ele se ajusta ao país onde você está, e dá para trocar. São 33 países prontos; nos outros, você cria os votos.",
+   "Novas formas de votar: escolher um nome, escolher vários, ordenar por preferência, partido com preferências e sim ou não.",
+   "O app fala 52 idiomas. Troque no menu.",
+   "Cada país mostra a regra da cabine e o link da fonte oficial.",
+   "PDF em qualquer alfabeto."
+  ],
+  "en": [
+   "Urnapad is now for the whole world: it adapts to the country you are in, and you can change it. 33 countries are ready; in the others, you create the votes.",
+   "New ways to vote: pick one name, pick several, rank by preference, party with preferences, and yes or no.",
+   "The app speaks 52 languages. Change it in the menu.",
+   "Each country shows the voting booth rule and a link to the official source.",
+   "PDF in any alphabet."
+  ],
+  "es": [
+   "Urnapad ahora es para todo el mundo: se adapta al país donde estás y puedes cambiarlo. Hay 33 países listos; en los demás, tú creas los votos.",
+   "Nuevas formas de votar: elegir un nombre, elegir varios, ordenar por preferencia, partido con preferencias y sí o no.",
+   "La app habla 52 idiomas. Cámbialo en el menú.",
+   "Cada país muestra la regla de la cabina y el enlace a la fuente oficial.",
+   "PDF en cualquier alfabeto."
+  ]
+ },
+ {
+  "v": "2.1",
+  "d": "2026-12-16",
+  "pt": [
+   "O Urnapad agora se atualiza sozinho: baixa a versão nova e instala quando você sai do app, sem interromper.",
+   "Tela Sobre refeita."
+  ],
+  "en": [
+   "Urnapad now updates itself when you leave the app.",
+   "New About screen."
+  ],
+  "es": [
+   "Urnapad ahora se actualiza solo cuando sales de la app.",
+   "Nueva pantalla Acerca de."
+  ]
+ },
+ {
+  "v": "2.0",
+  "d": "2026-12-16",
+  "pt": [
+   "Novo nome: Urnapad, com ícone e cores próprios.",
+   "Tipo de votação: geral, municipal ou personalizada.",
+   "Cada número é guardado na hora em que você digita."
+  ],
+  "en": [
+   "New name: Urnapad.",
+   "General, municipal or custom elections.",
+   "Each digit is saved as you type."
+  ],
+  "es": [
+   "Nuevo nombre: Urnapad.",
+   "Votación general, municipal o personalizada.",
+   "Cada dígito se guarda al escribirlo."
+  ]
+ },
+ {
+  "v": "1.0",
+  "d": "2026-10-04",
+  "pt": [
+   "Primeira versão."
+  ],
+  "en": [
+   "First version."
+  ],
+  "es": [
+   "Primera versión."
+  ]
+ }
 ]

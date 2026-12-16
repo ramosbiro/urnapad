@@ -1,0 +1,103 @@
+{
+ "c": "IL",
+ "idiomas": [
+  "he",
+  "ar"
+ ],
+ "tipos": [
+  {
+   "id": "knesset",
+   "nome": {
+    "en": "Knesset election",
+    "he": "הבחירות לכנסת",
+    "ar": "انتخابات الكنيست"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "lista",
+     "oficio": "camara",
+     "nome": {
+      "en": "Knesset (party list)",
+      "he": "רשימה לכנסת",
+      "ar": "قائمة للكنيست"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "rashuyot",
+   "nome": {
+    "en": "Local authority elections",
+    "he": "הבחירות לרשויות המקומיות",
+    "ar": "انتخابات السلطات المحلية"
+   },
+   "turnos": 2,
+   "cargos": [
+    {
+     "id": "rosh",
+     "oficio": "prefeito",
+     "nome": {
+      "en": "Head of the local authority",
+      "he": "ראש הרשות",
+      "ar": "رئيس السلطة المحلية"
+     },
+     "voto": "nome",
+     "segundo": true
+    },
+    {
+     "id": "moatza",
+     "oficio": "vereador",
+     "nome": {
+      "en": "Local council (list)",
+      "he": "מועצת הרשות (רשימה)",
+      "ar": "مجلس السلطة المحلية (قائمة)"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "vaad",
+     "oficio": "distrito",
+     "nome": {
+      "en": "Local committee (list)",
+      "he": "ועד מקומי (רשימה)",
+      "ar": "اللجنة المحلية (قائمة)"
+     },
+     "voto": "nome"
+    }
+   ]
+  }
+ ],
+ "varia": true,
+ "celular": "nao_definido",
+ "anotacao": "nao_definido",
+ "regra": "A pessoa põe no envelope o papel impresso com as letras da lista (ou, no voto local, o nome do candidato a chefe). É proibido fotografar na seção de votação, e conversar ao celular ali diante de eleitores também; não foi achada regra oficial que proíba apenas portar o aparelho, nem sobre levar anotação.",
+ "fontes": [
+  {
+   "o": "autoridade eleitoral (Comissão Central de Eleições)",
+   "url": "https://www.bechirot.gov.il/home/"
+  },
+  {
+   "o": "guia da eleição da Knesset: um papel por envelope",
+   "url": "https://www.gov.il/BlobFolder/news/elections-25/en/Guide-to-Knesset-Elections-en.pdf"
+  },
+  {
+   "o": "instruções de 2026 aos secretários de mesa: foto e celular",
+   "url": "https://www.gov.il/BlobFolder/guide/trainingmaterials26/he/mazkir_Briefing.pdf"
+  },
+  {
+   "o": "cores dos papéis nas eleições locais (Ministério do Interior)",
+   "url": "https://www.gov.il/BlobFolder/guide/election-2024-23/he/elections_2024_12_elections-15-12-24-2.pdf"
+  },
+  {
+   "o": "conselhos regionais: três papéis",
+   "url": "https://bchirot-muni.moin.gov.il/2024b/content/37"
+  },
+  {
+   "o": "eleição direta do chefe e nova votação em 14 dias (lei de 1975)",
+   "url": "https://fs.knesset.gov.il/8/law/8_lsr_211792.pdf"
+  }
+ ],
+ "duvidas": "As páginas do gov.il recusaram a abertura direta: foram lidas pelos trechos da busca; só a lei de 1975, no texto original, foi aberta. Papéis locais: amarelo para o chefe, branco para o conselho e azul-claro para o comitê local, que só existe em parte das localidades (conselhos regionais). No segundo turno vota-se só para chefe. A ordem dos papéis não é oficial. Existe lei de referendo para casos específicos, mas a forma da cédula não foi confirmada e ficou fora."
+}

@@ -1,0 +1,95 @@
+{
+ "c": "NP",
+ "idiomas": [
+  "ne"
+ ],
+ "tipos": [
+  {
+   "id": "pratinidhi",
+   "nome": {
+    "en": "House of Representatives",
+    "ne": "प्रतिनिधि सभा निर्वाचन"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "fptp",
+     "oficio": "camara",
+     "nome": {
+      "en": "Constituency member",
+      "ne": "प्रत्यक्ष (उम्मेदवार)"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "pr",
+     "oficio": "camara",
+     "nome": {
+      "en": "Proportional vote (party)",
+      "ne": "समानुपातिक (दल)"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "pradesh",
+   "nome": {
+    "en": "Provincial Assembly",
+    "ne": "प्रदेश सभा निर्वाचन"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "fptp",
+     "oficio": "assembleia",
+     "nome": {
+      "en": "Provincial constituency member",
+      "ne": "प्रत्यक्ष (उम्मेदवार)"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "pr",
+     "oficio": "assembleia",
+     "nome": {
+      "en": "Proportional vote (party)",
+      "ne": "समानुपातिक (दल)"
+     },
+     "voto": "nome"
+    }
+   ]
+  }
+ ],
+ "varia": false,
+ "celular": "nao_definido",
+ "anotacao": "nao_definido",
+ "regra": "A pessoa carimba a suástica fornecida pela mesa no espaço do candidato ou do partido. Em 2026 administrações distritais avisaram que era proibido levar celular ao local de votação; o texto da regra nacional não foi aberto, então convém não levar. Não foi achada regra oficial sobre levar anotação em papel.",
+ "fontes": [
+  {
+   "o": "autoridade eleitoral (Election Commission, Nepal)",
+   "url": "https://election.gov.np/"
+  },
+  {
+   "o": "Diretriz da eleição da Câmara, 2082 (Comissão Eleitoral)",
+   "url": "https://daorasuwa.moha.gov.np/upload/83de7447cbf5bb21fe9e77a0c4e0ab83/files/प्रतिनिधिसभा_सदस्य_निर्वाचन_निर्देशिका_2082_(पहिलो_संशोधन_समेत).pdf"
+  },
+  {
+   "o": "carimbo: um no candidato, um no partido (regulamentos)",
+   "url": "https://repository.lawcommission.gov.np/np/category/documents/prevailing-law/rules-and-regulations/1-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%A8%E0%A4%BF%E0%A4%A7%E0%A4%BF-%E0%A4%B8%E0%A4%AD%E0%A4%BE-%E0%A4%B8%E0%A4%A6%E0%A4%B8%E0%A5%8D%E0%A4%AF-%E0%A4%A8%E0%A4%BF%E0%A4%B0%E0%A5%8D/"
+  },
+  {
+   "o": "regulamento da eleição local",
+   "url": "https://repository.lawcommission.gov.np/np/category/documents/prevailing-law/rules-and-regulations/%E0%A4%B8%E0%A5%8D%E0%A4%A5%E0%A4%BE%E0%A4%A8%E0%A5%80%E0%A4%AF-%E0%A4%A4%E0%A4%B9-%E0%A4%A8%E0%A4%BF%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%9A%E0%A4%A8-%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%AE/"
+  },
+  {
+   "o": "sete votos locais (IFES, não oficial)",
+   "url": "https://www.ifes.org/sites/default/files/migrate/ifes_faqs_elections_in_nepal_2022_local_elections.pdf"
+  },
+  {
+   "o": "aviso de proibição de celular (administração de Doti)",
+   "url": "https://daodoti.moha.gov.np/"
+  }
+ ],
+ "duvidas": "Celular: só o título do aviso do distrito de Doti foi aberto; a proibição geral da Comissão em 2022 foi vista na imprensa. Os regulamentos foram lidos pelos trechos da busca. O número e a ordem dos sete votos locais vêm da IFES e da imprensa (eleição de 2022, uma cédula com colunas), não do texto da Comissão. A composição provincial e local pode mudar por lei até a próxima eleição. Assembleia Nacional, presidente e comitês distritais são indiretos. Referendo: cédula não confirmada."
+}

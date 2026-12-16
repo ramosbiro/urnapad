@@ -1,0 +1,177 @@
+{
+ "c": "TH",
+ "idiomas": [
+  "th"
+ ],
+ "tipos": [
+  {
+   "id": "sosor",
+   "nome": {
+    "en": "House of Representatives",
+    "th": "เลือกตั้งสมาชิกสภาผู้แทนราษฎร"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "khet",
+     "oficio": "camara",
+     "nome": {
+      "en": "Constituency MP",
+      "th": "สส. แบบแบ่งเขต"
+     },
+     "voto": "num",
+     "digitos": 2
+    },
+    {
+     "id": "banchi",
+     "oficio": "camara",
+     "nome": {
+      "en": "Party list",
+      "th": "สส. แบบบัญชีรายชื่อ (พรรค)"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "obojo",
+   "nome": {
+    "en": "Provincial administration (PAO)",
+    "th": "เลือกตั้ง อบจ."
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "nayok",
+     "oficio": "governador",
+     "nome": {
+      "en": "PAO chief executive",
+      "th": "นายก อบจ."
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "sapha",
+     "oficio": "assembleia",
+     "nome": {
+      "en": "PAO council member",
+      "th": "สมาชิกสภา อบจ."
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "thesaban",
+   "nome": {
+    "en": "Municipality / subdistrict (TAO)",
+    "th": "เลือกตั้งเทศบาล / อบต."
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "nayok",
+     "oficio": "prefeito",
+     "nome": {
+      "en": "Mayor / TAO chief executive",
+      "th": "นายกเทศมนตรี / นายก อบต."
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "sapha",
+     "oficio": "vereador",
+     "nome": {
+      "en": "Council members (up to 6)",
+      "th": "สมาชิกสภาเทศบาล / อบต."
+     },
+     "voto": "varios",
+     "max": 6
+    }
+   ]
+  },
+  {
+   "id": "krungthep",
+   "nome": {
+    "en": "Bangkok / Pattaya",
+    "th": "เลือกตั้ง กทม. / เมืองพัทยา"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "phuwa",
+     "oficio": "governador",
+     "nome": {
+      "en": "Bangkok governor / Pattaya mayor",
+      "th": "ผู้ว่าฯ กทม. / นายกเมืองพัทยา"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "sapha",
+     "oficio": "vereador",
+     "nome": {
+      "en": "Council members (up to 6)",
+      "th": "ส.ก. / สมาชิกสภาเมืองพัทยา"
+     },
+     "voto": "varios",
+     "max": 6
+    }
+   ]
+  },
+  {
+   "id": "prachamati",
+   "nome": {
+    "en": "Referendum",
+    "th": "ออกเสียงประชามติ"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "khamtham",
+     "oficio": "referendo",
+     "nome": {
+      "en": "Referendum question",
+      "th": "เห็นชอบ / ไม่เห็นชอบ"
+     },
+     "voto": "sim"
+    }
+   ]
+  }
+ ],
+ "varia": true,
+ "celular": "nao_definido",
+ "anotacao": "nao_definido",
+ "regra": "A pessoa faz um X na casa ao lado do número; na cédula distrital para deputado aparece só o número do candidato, por isso vale anotá-lo. É proibido fotografar a cédula já marcada (lei dos deputados, art. 97; lei local, art. 87), mas não foi achada regra oficial sobre apenas portar o celular nem sobre levar anotação em papel.",
+ "fontes": [
+  {
+   "o": "autoridade eleitoral (Comissão Eleitoral da Tailândia)",
+   "url": "https://www.ect.go.th/"
+  },
+  {
+   "o": "modelos das cédulas de deputado e de referendo (Comissão, 26/12/2025)",
+   "url": "https://image.mfa.go.th/mfa/0/xJ3BrCz2xe/ตัวอย่างบัตร.pdf"
+  },
+  {
+   "o": "guia do cidadão: deputados",
+   "url": "https://www.ect.go.th/web-upload/1xff0d34e409a13ef56eea54c52a291126/202512/m_news/2138/7597/file_download/f07bbe7869e25e5b732249745e2ae7b9.pdf"
+  },
+  {
+   "o": "eleição provincial (อบจ.)",
+   "url": "https://www.ect.go.th/ect_th/th/db_119_ect_th_6/2971"
+  },
+  {
+   "o": "eleição de subdistrito (อบต.)",
+   "url": "https://www.ect.go.th/ect_th/th/db_119_ect_th_6/2975"
+  },
+  {
+   "o": "eleição municipal: até 6 conselheiros",
+   "url": "https://www.ect.go.th/en/roiet/db_166_roiet_cms_26/50226"
+  },
+  {
+   "o": "lei das eleições locais de 2562 (art. 87, foto)",
+   "url": "https://www.ratchakitcha.soc.go.th/DATA/PDF/2562/A/050/T_0258.PDF"
+  }
+ ],
+ "duvidas": "Só o modelo das cédulas foi aberto; as demais páginas oficiais recusaram a abertura direta e foram lidas pelos trechos da busca. A marca é um X, não a escrita do número, por isso o voto está como \"nome\". Conselhos locais: pode-se marcar até o número de vagas do distrito (6 é o dos municípios; em subdistritos, Bangkok e Pattaya varia). Existem também as casas \"não escolho ninguém\" e, no referendo, \"não opino\". O Senado não é de voto direto. A cor e a ordem das cédulas podem mudar."
+}
