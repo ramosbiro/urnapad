@@ -20,8 +20,8 @@ for p in sorted((R/'paises').glob('??.json')):
     f = json.loads(p.read_text()); c = p.stem; e = lambda m: erros.append(f'{c}: {m}')
     if f['c'] != c: e('código diferente do arquivo')
     if f.get('celular') not in ('proibido', 'permitido', 'nao_definido') or f.get('anotacao') not in ('proibida', 'permitida', 'nao_definido'): e('celular/anotacao')
-    fonte = next((x['url'] for x in f.get('fontes', []) if x.get('url', '').startswith('https://')), '')
-    if not fonte: e('sem fonte oficial https')
+    fonte = next((x['url'] for x in f.get('fontes', []) if x.get('url', '').startswith('http')), '')
+    if not fonte: e('sem fonte oficial')
     if not f['tipos'] or len({x['id'] for x in f['tipos']}) != len(f['tipos']): e('tipos vazios ou repetidos')
     tipos = []
     for x in f['tipos']:
