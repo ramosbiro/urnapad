@@ -1,0 +1,146 @@
+minhas	Moje wybory
+na_ordem	W kolejności głosowania
+pronto	Wszystko gotowe do głosowania?
+pronto_sub	Wybierz rodzaj głosowania i zapisz swoje wybory w kolejności, w jakiej będziesz głosować.
+criar	Nowa lista
+criar_abrir	Utwórz i otwórz
+nome_lista	Nazwa listy
+lista_n	Lista {0}
+pais	Kraj głosowania
+pais_buscar	Szukaj kraju
+conferido	Gotowe do użycia
+idioma	Język
+idioma_aparelho	Taki jak na urządzeniu
+tipo	Rodzaj głosowania
+propria	Własne
+propria_sub	Samodzielnie tworzysz głosy
+turno	Tura
+turno_n	{0}. tura
+votos_ordem	Głosy w kolejności głosowania
+votos_n	Głosy: {0}
+mudar_votos	Zmień, usuń lub dodaj głosy
+add_voto	+ Dodaj głos
+voto_ph	Np. rada osiedla
+voto_nome	Nazwa głosu {0}
+voto_n	Głos {0}
+tirar	Usuń
+menos	Mniej
+mais	Więcej
+como_marca	Jak głosujesz
+f_num	Wpisuję numer
+f_nome	Wybieram jedną opcję
+f_varios	Wybieram kilka opcji
+f_ordem	Ustalam kolejność preferencji
+f_lista	Partia i preferencje
+f_sim	Tak lub nie
+q_digitos	Cyfry: {0}
+q_max	Maksymalnie {0}
+ph_nome	Kandydat, partia lub lista
+ph_lista	Partia lub lista
+ph_pref	Preferencja {0}
+ph_escolha	Wybór {0}
+sim	Tak
+nao	Nie
+subir	W górę
+descer	W dół
+a_votar	Głos {0}
+limpar	Wyczyść
+ajustar	Dostosuj głosy i rodzaj głosowania
+ajustar_t	Dostosuj listę
+ajustar_sub	Zmień głosy i sposób głosowania. Twoje notatki zostaną zachowane.
+salvar_ajustes	Zapisz zmiany
+cancelar	Anuluj
+compartilhar	Udostępnij
+salvar	Zapisz
+imprimir	Drukuj
+excluir	Usuń
+fechar	Zamknij
+voltar	Wstecz
+entendi	OK
+menu	Otwórz menu
+tema	Tryb jasny lub ciemny
+r_cel_nao	W kabinie do głosowania nie wolno używać telefonu.
+r_cel_sim	Telefon jest dozwolony w kabinie do głosowania, ale nie fotografuj swojego głosu.
+r_nota_sim	Możesz zabrać notatki na papierze.
+r_nota_nao	Notatki są niedozwolone: używaj aplikacji Urnapad tylko do przygotowania się w domu.
+r_confira	Sprawdź w komisji wyborczej, czy telefon lub notatki są dozwolone.
+r_varia	Karta do głosowania zależy od miejsca. Dostosuj głosy do swojej.
+r_sem_ficha	Nie sprawdziliśmy jeszcze głosowań w tym kraju. Utwórz głosy po swojemu.
+r_fonte	Oficjalne źródło
+confira	Zawsze sprawdź wszystko przed potwierdzeniem głosu.
+pessoal	Notatka osobista, w kolejności głosowania
+impresso	Wydrukowano: {0}
+falta_nome	Brakuje nazwy głosu
+falta_nome_m	Wpisz nazwę każdego głosu lub usuń puste.
+nenhum_voto	Dodaj co najmniej jeden głos, aby utworzyć listę.
+renomear	Zmień nazwę listy
+toque_renomear	Kliknij, aby zmienić nazwę
+limpar_t	Wyczyść listę
+limpar_m	Usunąć wszystko, co zapisano na tej liście? Głosy pozostaną.
+salva	Lista zapisana
+salva_m	Lista „{0}” jest zapisana na tym urządzeniu.
+listas	Zapisane listy
+so_aqui	Zapisane tylko na tym urządzeniu
+exportar	Eksportuj kopię
+importar	Importuj kopię
+nenhuma	Brak zapisanych list. Kliknij przycisk powyżej, aby utworzyć pierwszą.
+vazia	Jeszcze niewypełniona
+em_uso	W UŻYCIU
+abrir	Otwórz
+editando	Edycja
+selecionar	Zaznacz wszystkie
+excluir_m	Usunąć „{0}”? Tego nie można cofnąć.
+excluir_n	Usunąć zaznaczone listy ({0})? Tego nie można cofnąć.
+comp_como	Udostępnij jako
+comp_texto	Tekst
+comp_pdf	Plik PDF
+listas_n	Listy: {0}
+copiar	Kopiuj tekst
+copiado	Skopiowano tekst
+erro_pdf	Nie udało się utworzyć pliku PDF.
+erro	Coś poszło nie tak
+nada_exportar	Brak list do wyeksportowania.
+erro_ler	Ten plik nie jest kopią z aplikacji Urnapad.
+importar_m	Listy w pliku: {0}. Listy na tym urządzeniu: {1}. Co chcesz zrobić?
+juntar	Połącz z obecnymi
+substituir	Zastąp wszystko
+importado	Zaimportowano kopię
+recuperadas	Odzyskano listy z kopii zapasowej.
+sobre	Informacje
+frase	Twoje wybory do głosowania, zapisane i we właściwej kolejności.
+o_que_faz	Co robi Urnapad
+faz_1	Zawiera głosowania z Twojego kraju i przyjmuje te, które utworzysz.
+faz_2	Drukuje w formacie A4 i udostępnia jako PDF lub tekst, aby można było zabrać listę na papierze.
+faz_3	Od razu zapisuje każdy wybór, tylko na Twoim urządzeniu.
+atualizacao	Aktualizacje
+atu_sozinho	Aktualizuj automatycznie
+atu_sozinho_m	Pobiera nową wersję i instaluje ją po wyjściu z aplikacji
+atu_procurar	Sprawdź aktualizacje
+atu_procurando	Szukam nowej wersji…
+atu_baixando	Pobieranie wersji {0}: {1}%
+atu_instalando	Instaluję wersję {0}. Aplikacja się zamknie i będzie można otworzyć ją ponownie.
+atu_pronta	Wersja {0} jest gotowa. Zostanie zainstalowana po wyjściu z aplikacji.
+atu_permitir	Pobrano wersję {0}. Zezwól aplikacji Urnapad na instalowanie aktualizacji.
+atu_em_dia	Masz najnowszą wersję.
+atu_sem_rede	Brak połączenia z internetem. Aplikacja nadal działa.
+atu_falhou	Instalacja nie została ukończona. Spróbuj ponownie.
+atu_ligada	Urnapad sam sprawdza, czy jest nowa wersja.
+atu_desligada	Automatyczne aktualizacje są wyłączone.
+instalar	Zainstaluj
+permitir	Zezwól
+atu_feita	Zaktualizowano Urnapad do wersji {0}.
+ver_mudou	Zobacz, co się zmieniło
+historico	Historia wersji
+atual	Obecna
+versao	Wersja {0}
+privacidade	Prywatność i informacje
+priv_1	Urnapad nie zbiera ani nie wysyła Twoich notatek. Listy pozostają na urządzeniu; Android może uwzględnić je w kopii zapasowej Twojego konta Google.
+priv_pais	Kraj jest proponowany na podstawie sieci komórkowej lub regionu urządzenia, bez używania lokalizacji. Możesz go zmienić.
+priv_rede	Jedyne zapytanie internetowe trafia do serwisu GitHub, aby sprawdzić, czy jest nowa wersja. Możesz je wyłączyć powyżej.
+priv_2	To niezależna aplikacja, niepowiązana z organami wyborczymi, rządami, partiami ani kandydatami. Oficjalne źródło dla każdego kraju jest podane na liście.
+l_site	Strona Urnapad
+l_priv	Polityka prywatności
+l_sugestao	Wyślij sugestię lub zgłoś problem
+l_codigo	Kod w serwisie GitHub
+tecnicos	Szczegóły techniczne
+feito	Autor: {0}

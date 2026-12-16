@@ -1,0 +1,146 @@
+minhas	Le mie scelte
+na_ordem	Nell'ordine di voto
+pronto	Tutto pronto per votare?
+pronto_sub	Scegli il tipo di votazione e annota le tue scelte nell'ordine in cui voterai.
+criar	Nuova lista
+criar_abrir	Crea e apri
+nome_lista	Nome della lista
+lista_n	Lista {0}
+pais	Paese del voto
+pais_buscar	Cerca Paese
+conferido	Pronto all'uso
+idioma	Lingua
+idioma_aparelho	Come il dispositivo
+tipo	Tipo di votazione
+propria	Personalizzata
+propria_sub	I voti li crei tu
+turno	Turno
+turno_n	{0}º turno
+votos_ordem	Voti, nell'ordine di voto
+votos_n	Voti: {0}
+mudar_votos	Modifica, rimuovi o aggiungi voti
+add_voto	+ Aggiungi voto
+voto_ph	Es.: consiglio di quartiere
+voto_nome	Nome del voto {0}
+voto_n	Voto {0}
+tirar	Rimuovi
+menos	Meno
+mais	Più
+como_marca	Come voti
+f_num	Inserisco un numero
+f_nome	Ne scelgo uno
+f_varios	Ne scelgo più di uno
+f_ordem	Ordino per preferenza
+f_lista	Partito e preferenze
+f_sim	Sì o no
+q_digitos	Cifre: {0}
+q_max	Fino a {0}
+ph_nome	Candidato, partito o lista
+ph_lista	Partito o lista
+ph_pref	Preferenza {0}
+ph_escolha	Scelta {0}
+sim	Sì
+nao	No
+subir	Sposta su
+descer	Sposta giù
+a_votar	Voto {0}
+limpar	Svuota
+ajustar	Modifica voti e tipo di votazione
+ajustar_t	Modifica la lista
+ajustar_sub	Cambia i voti e il modo di votare. Quello che hai annotato resta.
+salvar_ajustes	Salva modifiche
+cancelar	Annulla
+compartilhar	Condividi
+salvar	Salva
+imprimir	Stampa
+excluir	Elimina
+fechar	Chiudi
+voltar	Indietro
+entendi	OK
+menu	Apri il menu
+tema	Modalità chiara o scura
+r_cel_nao	Non si può usare il telefono nella cabina elettorale.
+r_cel_sim	Il telefono è ammesso nella cabina elettorale, ma non fotografare il voto.
+r_nota_sim	Puoi portare i tuoi appunti su carta.
+r_nota_nao	Non è consentito portare appunti: usa Urnapad solo per prepararti a casa.
+r_confira	Verifica con l'autorità elettorale se sono ammessi il telefono o gli appunti.
+r_varia	La scheda cambia da un luogo all'altro. Adatta i voti alla tua.
+r_sem_ficha	Non abbiamo ancora verificato le votazioni di questo Paese. Crea i voti a modo tuo.
+r_fonte	Fonte ufficiale
+confira	Controlla sempre prima di confermare il voto.
+pessoal	Appunti personali, nell'ordine di voto
+impresso	Stampato il {0}
+falta_nome	Manca il nome di un voto
+falta_nome_m	Scrivi il nome di ogni voto o rimuovi quelli vuoti.
+nenhum_voto	Aggiungi almeno un voto per creare la lista.
+renomear	Rinomina la lista
+toque_renomear	Tocca per rinominare
+limpar_t	Svuota la lista
+limpar_m	Cancellare tutto ciò che è annotato in questa lista? I voti restano.
+salva	Lista salvata
+salva_m	"{0}" è salvata su questo dispositivo.
+listas	Liste salvate
+so_aqui	Salvate solo su questo dispositivo
+exportar	Esporta copia
+importar	Importa copia
+nenhuma	Nessuna lista salvata. Tocca il pulsante in alto per creare la prima.
+vazia	Non ancora compilata
+em_uso	IN USO
+abrir	Apri
+editando	In modifica
+selecionar	Seleziona tutte
+excluir_m	Eliminare "{0}"? L'operazione non può essere annullata.
+excluir_n	Eliminare le liste selezionate ({0})? L'operazione non può essere annullata.
+comp_como	Condividi come
+comp_texto	Testo
+comp_pdf	File PDF
+listas_n	Liste: {0}
+copiar	Copia testo
+copiado	Testo copiato
+erro_pdf	Impossibile creare il PDF.
+erro	Si è verificato un problema
+nada_exportar	Nessuna lista da esportare.
+erro_ler	Questo file non è una copia di Urnapad.
+importar_m	Liste nel file: {0}. Liste su questo dispositivo: {1}. Cosa vuoi fare?
+juntar	Unisci a quelle attuali
+substituir	Sostituisci tutto
+importado	Copia importata
+recuperadas	Liste recuperate dalla copia di backup.
+sobre	Informazioni
+frase	Le tue scelte di voto, salvate e nell'ordine giusto.
+o_que_faz	Cosa fa Urnapad
+faz_1	Include le votazioni del tuo Paese e accetta quelle che crei tu.
+faz_2	Stampa in A4 e condivide in PDF o testo, per portare le scelte su carta.
+faz_3	Salva subito ogni scelta, solo sul tuo dispositivo.
+atualizacao	Aggiornamenti
+atu_sozinho	Aggiorna automaticamente
+atu_sozinho_m	Scarica la nuova versione e la installa quando esci dall'app
+atu_procurar	Cerca aggiornamenti
+atu_procurando	Ricerca di una nuova versione…
+atu_baixando	Download della versione {0}: {1}%
+atu_instalando	Installazione della versione {0}. L'app si chiuderà e potrai riaprirla.
+atu_pronta	La versione {0} è pronta. Verrà installata quando esci dall'app.
+atu_permitir	Versione {0} scaricata. Consenti a Urnapad di installare gli aggiornamenti.
+atu_em_dia	Hai la versione più recente.
+atu_sem_rede	Al momento non c'è connessione a Internet. L'app continua a funzionare.
+atu_falhou	L'installazione non è stata completata. Riprova.
+atu_ligada	Urnapad controlla da solo se ci sono nuove versioni.
+atu_desligada	Gli aggiornamenti automatici sono disattivati.
+instalar	Installa
+permitir	Consenti
+atu_feita	Urnapad è stato aggiornato alla versione {0}.
+ver_mudou	Vedi le novità
+historico	Cronologia versioni
+atual	Attuale
+versao	Versione {0}
+privacidade	Privacy e avvertenze
+priv_1	Urnapad non raccoglie e non invia ciò che annoti. Le liste restano sul dispositivo; Android può includerle nel backup del tuo account Google.
+priv_pais	Il Paese viene suggerito in base alla rete mobile o all'area geografica del dispositivo, senza usare la posizione. Puoi cambiarlo.
+priv_rede	L'unica richiesta a Internet è a GitHub, per sapere se c'è una nuova versione. Puoi disattivarla qui sopra.
+priv_2	Questa è un'app indipendente, senza legami con autorità elettorali, governi, partiti o candidati. La fonte ufficiale di ogni Paese è indicata nella lista.
+l_site	Sito di Urnapad
+l_priv	Norme sulla privacy
+l_sugestao	Invia un suggerimento o segnala un problema
+l_codigo	Codice su GitHub
+tecnicos	Dettagli tecnici
+feito	Realizzato da {0}

@@ -1,0 +1,146 @@
+minhas	Moje volby
+na_ordem	V pořadí hlasování
+pronto	Připraveni hlasovat?
+pronto_sub	Vyberte druh voleb a zapište si své volby v pořadí, v jakém budete hlasovat.
+criar	Nový seznam
+criar_abrir	Vytvořit a otevřít
+nome_lista	Název seznamu
+lista_n	Seznam {0}
+pais	Země hlasování
+pais_buscar	Hledat zemi
+conferido	Připraveno
+idioma	Jazyk
+idioma_aparelho	Stejný jako v zařízení
+tipo	Druh voleb
+propria	Vlastní
+propria_sub	Hlasy si vytvoříte sami
+turno	Kolo
+turno_n	{0}. kolo
+votos_ordem	Hlasy v pořadí hlasování
+votos_n	Hlasy: {0}
+mudar_votos	Změnit, odebrat nebo přidat hlasy
+add_voto	+ Přidat hlas
+voto_ph	Např. školská rada
+voto_nome	Název hlasu {0}
+voto_n	Hlas {0}
+tirar	Odebrat
+menos	Méně
+mais	Více
+como_marca	Jak hlasujete
+f_num	Zadávám číslo
+f_nome	Vybírám jednu možnost
+f_varios	Vybírám více možností
+f_ordem	Řadím podle preferencí
+f_lista	Strana a preference
+f_sim	Ano nebo ne
+q_digitos	Číslice: {0}
+q_max	Nejvýše {0}
+ph_nome	Kandidát, strana nebo kandidátka
+ph_lista	Strana nebo kandidátka
+ph_pref	Preference {0}
+ph_escolha	Volba {0}
+sim	Ano
+nao	Ne
+subir	Posunout nahoru
+descer	Posunout dolů
+a_votar	Hlas {0}
+limpar	Vymazat
+ajustar	Upravit hlasy a druh voleb
+ajustar_t	Upravit seznam
+ajustar_sub	Změňte hlasy a způsob hlasování. Co jste si zapsali, zůstane.
+salvar_ajustes	Uložit změny
+cancelar	Zrušit
+compartilhar	Sdílet
+salvar	Uložit
+imprimir	Tisk
+excluir	Smazat
+fechar	Zavřít
+voltar	Zpět
+entendi	Rozumím
+menu	Otevřít nabídku
+tema	Světlý nebo tmavý režim
+r_cel_nao	V prostoru pro úpravu hlasovacích lístků nelze používat telefon.
+r_cel_sim	V prostoru pro úpravu hlasovacích lístků je telefon povolen, ale svůj hlas nefoťte.
+r_nota_sim	Poznámky si můžete vzít s sebou na papíře.
+r_nota_nao	Poznámky nejsou povoleny: používejte Urnapad jen k přípravě doma.
+r_confira	Ověřte si u volební komise, zda jsou povoleny telefon nebo poznámky.
+r_varia	Hlasovací lístky se liší podle místa. Upravte hlasy podle toho svého.
+r_sem_ficha	Volby v této zemi jsme zatím neověřili. Vytvořte si hlasy podle sebe.
+r_fonte	Oficiální zdroj
+confira	Před potvrzením hlasu vždy vše zkontrolujte.
+pessoal	Osobní poznámka, v pořadí hlasování
+impresso	Vytištěno {0}
+falta_nome	Chybí název hlasu
+falta_nome_m	Napište název každého hlasu nebo odeberte prázdné.
+nenhum_voto	Přidejte alespoň jeden hlas, abyste mohli vytvořit seznam.
+renomear	Přejmenovat seznam
+toque_renomear	Klepnutím přejmenujete
+limpar_t	Vymazat seznam
+limpar_m	Vymazat vše, co je v tomto seznamu zapsáno? Hlasy zůstanou.
+salva	Seznam uložen
+salva_m	Seznam „{0}“ je uložen v tomto zařízení.
+listas	Uložené seznamy
+so_aqui	Uloženo jen v tomto zařízení
+exportar	Exportovat kopii
+importar	Importovat kopii
+nenhuma	Žádné uložené seznamy. První vytvoříte klepnutím na tlačítko výše.
+vazia	Zatím nevyplněno
+em_uso	AKTIVNÍ
+abrir	Otevřít
+editando	Upravuje se
+selecionar	Vybrat vše
+excluir_m	Smazat „{0}“? Tuto akci nelze vrátit zpět.
+excluir_n	Smazat vybrané seznamy ({0})? Tuto akci nelze vrátit zpět.
+comp_como	Sdílet jako
+comp_texto	Text
+comp_pdf	Soubor PDF
+listas_n	Seznamy: {0}
+copiar	Kopírovat text
+copiado	Text zkopírován
+erro_pdf	PDF se nepodařilo vytvořit.
+erro	Něco se pokazilo
+nada_exportar	Žádné seznamy k exportu.
+erro_ler	Tento soubor není kopie z aplikace Urnapad.
+importar_m	Seznamy v souboru: {0}. Seznamy v tomto zařízení: {1}. Co chcete udělat?
+juntar	Sloučit se stávajícími
+substituir	Nahradit vše
+importado	Kopie importována
+recuperadas	Seznamy byly obnoveny ze záložní kopie.
+sobre	O aplikaci
+frase	Vaše volby pro hlasování, uložené a ve správném pořadí.
+o_que_faz	Co Urnapad umí
+faz_1	Obsahuje volby ve vaší zemi a přijme i ty, které si vytvoříte.
+faz_2	Tiskne na A4 a sdílí jako PDF nebo text, abyste si vše mohli vzít na papíře.
+faz_3	Každou volbu ihned uloží, jen ve vašem zařízení.
+atualizacao	Aktualizace
+atu_sozinho	Aktualizovat automaticky
+atu_sozinho_m	Stáhne novou verzi a nainstaluje ji, když aplikaci opustíte
+atu_procurar	Vyhledat aktualizace
+atu_procurando	Hledá se nová verze…
+atu_baixando	Stahuje se verze {0}: {1} %
+atu_instalando	Instaluje se verze {0}. Aplikace se zavře a pak ji můžete znovu otevřít.
+atu_pronta	Verze {0} je připravena. Nainstaluje se, až aplikaci opustíte.
+atu_permitir	Verze {0} je stažena. Povolte aplikaci Urnapad instalovat aktualizace.
+atu_em_dia	Máte nejnovější verzi.
+atu_sem_rede	Připojení k internetu teď není k dispozici. Aplikace funguje dál.
+atu_falhou	Instalace se nedokončila. Zkuste to znovu.
+atu_ligada	Urnapad sám zjišťuje, zda je k dispozici nová verze.
+atu_desligada	Automatické aktualizace jsou vypnuté.
+instalar	Nainstalovat
+permitir	Povolit
+atu_feita	Urnapad byl aktualizován na verzi {0}.
+ver_mudou	Zobrazit změny
+historico	Historie verzí
+atual	Aktuální
+versao	Verze {0}
+privacidade	Soukromí a upozornění
+priv_1	Urnapad neshromažďuje ani neodesílá to, co si zapíšete. Seznamy zůstávají v zařízení; Android je může zahrnout do zálohy vašeho účtu Google.
+priv_pais	Země se navrhuje podle mobilní sítě nebo oblasti zařízení, bez použití polohy. Můžete ji změnit.
+priv_rede	Jediný požadavek na internet směřuje na GitHub, aby se zjistilo, zda existuje nová verze. Výše jej můžete vypnout.
+priv_2	Toto je nezávislá aplikace bez vazby na volební orgány, vlády, strany či kandidáty. Oficiální zdroj pro každou zemi je uveden v seznamu.
+l_site	Web Urnapad
+l_priv	Zásady ochrany soukromí
+l_sugestao	Odeslat návrh nebo nahlásit problém
+l_codigo	Kód na GitHubu
+tecnicos	Technické podrobnosti
+feito	Autor: {0}

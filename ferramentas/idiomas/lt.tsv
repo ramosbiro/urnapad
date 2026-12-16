@@ -1,0 +1,146 @@
+minhas	Mano pasirinkimai
+na_ordem	Balsavimo tvarka
+pronto	Pasiruošę balsuoti?
+pronto_sub	Pasirinkite rinkimų tipą ir užsirašykite savo pasirinkimus ta tvarka, kuria balsuosite.
+criar	Naujas sąrašas
+criar_abrir	Sukurti ir atidaryti
+nome_lista	Sąrašo pavadinimas
+lista_n	Sąrašas {0}
+pais	Balsavimo šalis
+pais_buscar	Ieškoti šalies
+conferido	Paruošta naudoti
+idioma	Kalba
+idioma_aparelho	Kaip įrenginyje
+tipo	Rinkimų tipas
+propria	Tinkintas
+propria_sub	Balsavimus kuriate patys
+turno	Turas
+turno_n	{0} turas
+votos_ordem	Balsavimai eilės tvarka
+votos_n	Balsavimai: {0}
+mudar_votos	Keisti, šalinti arba pridėti balsavimus
+add_voto	+ Pridėti balsavimą
+voto_ph	Pvz.: mokyklos taryba
+voto_nome	Balsavimo {0} pavadinimas
+voto_n	Balsavimas {0}
+tirar	Pašalinti
+menos	Mažiau
+mais	Daugiau
+como_marca	Kaip balsuojate
+f_num	Įrašau numerį
+f_nome	Renkuosi vieną
+f_varios	Renkuosi kelis
+f_ordem	Išdėstau pagal pirmenybę
+f_lista	Partija ir pirmumo balsai
+f_sim	Taip arba ne
+q_digitos	Skaitmenys: {0}
+q_max	Iki {0}
+ph_nome	Kandidatas, partija ar sąrašas
+ph_lista	Partija ar sąrašas
+ph_pref	Pirmenybė {0}
+ph_escolha	Pasirinkimas {0}
+sim	Taip
+nao	Ne
+subir	Aukštyn
+descer	Žemyn
+a_votar	Balsas {0}
+limpar	Išvalyti
+ajustar	Koreguoti balsavimus ir rinkimų tipą
+ajustar_t	Koreguoti sąrašą
+ajustar_sub	Keiskite balsavimus ir balsavimo būdą. Tai, ką jau užsirašėte, išliks.
+salvar_ajustes	Išsaugoti pakeitimus
+cancelar	Atšaukti
+compartilhar	Bendrinti
+salvar	Išsaugoti
+imprimir	Spausdinti
+excluir	Ištrinti
+fechar	Uždaryti
+voltar	Atgal
+entendi	Supratau
+menu	Atidaryti meniu
+tema	Šviesusis arba tamsusis režimas
+r_cel_nao	Balsavimo kabinoje telefonu naudotis negalima.
+r_cel_sim	Telefonas balsavimo kabinoje leidžiamas, bet nefotografuokite savo balso.
+r_nota_sim	Galite atsinešti užrašus popieriuje.
+r_nota_nao	Užrašų atsinešti negalima: naudokite „Urnapad“ tik pasiruošti namuose.
+r_confira	Pasiteiraukite rinkimų komisijos, ar leidžiama naudotis telefonu arba atsinešti užrašus.
+r_varia	Biuletenis priklauso nuo vietovės. Pritaikykite balsavimus pagal savąjį.
+r_sem_ficha	Šios šalies rinkimų dar nepatikrinome. Susikurkite balsavimus savaip.
+r_fonte	Oficialus šaltinis
+confira	Visada patikrinkite prieš patvirtindami savo balsą.
+pessoal	Asmeniniai užrašai balsavimo tvarka
+impresso	Išspausdinta {0}
+falta_nome	Trūksta balsavimo pavadinimo
+falta_nome_m	Įrašykite kiekvieno balsavimo pavadinimą arba pašalinkite tuščius.
+nenhum_voto	Kad sukurtumėte sąrašą, pridėkite bent vieną balsavimą.
+renomear	Pervardyti sąrašą
+toque_renomear	Palieskite, kad pervardytumėte
+limpar_t	Išvalyti sąrašą
+limpar_m	Ištrinti viską, kas užrašyta šiame sąraše? Balsavimai išliks.
+salva	Sąrašas išsaugotas
+salva_m	„{0}“ išsaugotas šiame įrenginyje.
+listas	Išsaugoti sąrašai
+so_aqui	Saugomi tik šiame įrenginyje
+exportar	Eksportuoti kopiją
+importar	Importuoti kopiją
+nenhuma	Išsaugotų sąrašų nėra. Palieskite aukščiau esantį mygtuką, kad sukurtumėte pirmąjį.
+vazia	Dar neužpildytas
+em_uso	NAUDOJAMAS
+abrir	Atidaryti
+editando	Redaguojamas
+selecionar	Pasirinkti visus
+excluir_m	Ištrinti „{0}“? Šio veiksmo anuliuoti negalėsite.
+excluir_n	Ištrinti pasirinktus sąrašus ({0})? Šio veiksmo anuliuoti negalėsite.
+comp_como	Bendrinti kaip
+comp_texto	Tekstas
+comp_pdf	PDF failas
+listas_n	Sąrašai: {0}
+copiar	Kopijuoti tekstą
+copiado	Tekstas nukopijuotas
+erro_pdf	Nepavyko sukurti PDF.
+erro	Kažkas nepavyko
+nada_exportar	Nėra sąrašų, kuriuos būtų galima eksportuoti.
+erro_ler	Šis failas nėra „Urnapad“ kopija.
+importar_m	Sąrašai faile: {0}. Sąrašai šiame įrenginyje: {1}. Ką norite daryti?
+juntar	Sujungti su esamais
+substituir	Pakeisti viską
+importado	Kopija importuota
+recuperadas	Sąrašai atkurti iš atsarginės kopijos.
+sobre	Apie
+frase	Jūsų pasirinkimai balsuoti: išsaugoti ir tinkama tvarka.
+o_que_faz	Ką daro „Urnapad“
+faz_1	Pateikia jūsų šalies rinkimus ir leidžia kurti savus.
+faz_2	Spausdina A4 formatu ir bendrina kaip PDF arba tekstą, kad galėtumėte pasiimti popieriuje.
+faz_3	Kiekvieną pasirinkimą išsaugo iš karto, tik jūsų įrenginyje.
+atualizacao	Naujiniai
+atu_sozinho	Atnaujinti automatiškai
+atu_sozinho_m	Atsisiunčia naują versiją ir ją įdiegia, kai išeinate iš programos
+atu_procurar	Ieškoti naujinių
+atu_procurando	Ieškoma naujos versijos…
+atu_baixando	Atsisiunčiama versija {0}: {1} %
+atu_instalando	Diegiama versija {0}. Programa užsidarys ir ją bus galima vėl atidaryti.
+atu_pronta	Versija {0} paruošta. Ji bus įdiegta, kai išeisite iš programos.
+atu_permitir	Versija {0} atsisiųsta. Leiskite „Urnapad“ diegti naujinius.
+atu_em_dia	Turite naujausią versiją.
+atu_sem_rede	Šiuo metu nėra interneto ryšio. Programa toliau veikia.
+atu_falhou	Diegimas nebaigtas. Bandykite dar kartą.
+atu_ligada	„Urnapad“ pati tikrina, ar yra nauja versija.
+atu_desligada	Automatinis atnaujinimas išjungtas.
+instalar	Įdiegti
+permitir	Leisti
+atu_feita	„Urnapad“ atnaujinta į {0}.
+ver_mudou	Žiūrėti, kas pasikeitė
+historico	Versijų istorija
+atual	Dabartinė
+versao	Versija {0}
+privacidade	Privatumas ir pastaba
+priv_1	„Urnapad“ nerenka ir nesiunčia to, ką užsirašote. Sąrašai lieka įrenginyje; „Android“ gali įtraukti juos į jūsų „Google“ paskyros atsarginę kopiją.
+priv_pais	Šalis siūloma pagal mobiliojo ryšio tinklą arba įrenginio regioną, nenaudojant vietovės. Galite ją pakeisti.
+priv_rede	Vienintelė interneto užklausa siunčiama į „GitHub“, kad būtų patikrinta, ar yra nauja versija. Ją galite išjungti aukščiau.
+priv_2	Tai nepriklausoma programa, nesusijusi su rinkimų komisijomis, valdžios institucijomis, partijomis ar kandidatais. Kiekvienos šalies oficialus šaltinis nurodytas sąraše.
+l_site	„Urnapad“ svetainė
+l_priv	Privatumo politika
+l_sugestao	Siųsti pasiūlymą arba pranešti apie problemą
+l_codigo	Kodas „GitHub“
+tecnicos	Techninė informacija
+feito	Sukūrė {0}

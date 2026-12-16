@@ -1,0 +1,146 @@
+minhas	Omat valinnat
+na_ordem	Äänestysjärjestyksessä
+pronto	Valmiina äänestämään?
+pronto_sub	Valitse vaalien tyyppi ja kirjoita valintasi muistiin siinä järjestyksessä, jossa äänestät.
+criar	Uusi lista
+criar_abrir	Luo ja avaa
+nome_lista	Listan nimi
+lista_n	Lista {0}
+pais	Äänestysmaa
+pais_buscar	Hae maata
+conferido	Käyttövalmis
+idioma	Kieli
+idioma_aparelho	Sama kuin laitteessa
+tipo	Vaalien tyyppi
+propria	Oma
+propria_sub	Luot äänestykset itse
+turno	Kierros
+turno_n	{0}. kierros
+votos_ordem	Äänestykset järjestyksessä
+votos_n	Äänestykset: {0}
+mudar_votos	Muuta, poista tai lisää äänestyksiä
+add_voto	+ Lisää äänestys
+voto_ph	Esim. koulun johtokunta
+voto_nome	Äänestyksen {0} nimi
+voto_n	Äänestys {0}
+tirar	Poista
+menos	Vähemmän
+mais	Enemmän
+como_marca	Miten äänestät
+f_num	Kirjoitan numeron
+f_nome	Valitsen yhden
+f_varios	Valitsen useita
+f_ordem	Asetan paremmuusjärjestykseen
+f_lista	Puolue ja mieltymykset
+f_sim	Kyllä tai ei
+q_digitos	Numeroita: {0}
+q_max	Enintään {0}
+ph_nome	Ehdokas, puolue tai lista
+ph_lista	Puolue tai lista
+ph_pref	{0}. sija
+ph_escolha	Valinta {0}
+sim	Kyllä
+nao	Ei
+subir	Siirrä ylös
+descer	Siirrä alas
+a_votar	{0}. ääni
+limpar	Tyhjennä
+ajustar	Muokkaa äänestyksiä ja vaalien tyyppiä
+ajustar_t	Muokkaa listaa
+ajustar_sub	Muuta äänestyksiä ja äänestystapaa. Jo kirjoittamasi säilyy.
+salvar_ajustes	Tallenna muutokset
+cancelar	Peru
+compartilhar	Jaa
+salvar	Tallenna
+imprimir	Tulosta
+excluir	Poista
+fechar	Sulje
+voltar	Takaisin
+entendi	Selvä
+menu	Avaa valikko
+tema	Vaalea tai tumma tila
+r_cel_nao	Puhelinta ei saa käyttää äänestyskopissa.
+r_cel_sim	Puhelin on sallittu äänestyskopissa, mutta älä kuvaa ääntäsi.
+r_nota_sim	Voit ottaa muistiinpanosi mukaan paperilla.
+r_nota_nao	Muistiinpanoja ei saa ottaa mukaan: käytä Urnapadia vain valmistautumiseen kotona.
+r_confira	Tarkista vaaliviranomaiselta, saako puhelinta käyttää tai muistiinpanoja ottaa mukaan.
+r_varia	Äänestyslippu vaihtelee paikan mukaan. Muokkaa äänestykset omasi mukaisiksi.
+r_sem_ficha	Emme ole vielä tarkistaneet tämän maan vaaleja. Luo äänestykset haluamallasi tavalla.
+r_fonte	Virallinen lähde
+confira	Tarkista aina ennen kuin vahvistat äänesi.
+pessoal	Oma muistiinpano äänestysjärjestyksessä
+impresso	Tulostettu {0}
+falta_nome	Äänestyksen nimi puuttuu
+falta_nome_m	Kirjoita jokaiselle äänestykselle nimi tai poista tyhjät.
+nenhum_voto	Luo lista lisäämällä vähintään yksi äänestys.
+renomear	Nimeä lista uudelleen
+toque_renomear	Nimeä uudelleen napauttamalla
+limpar_t	Tyhjennä lista
+limpar_m	Poistetaanko kaikki tähän listaan kirjoitettu? Äänestykset säilyvät.
+salva	Lista tallennettu
+salva_m	”{0}” on tallennettu tälle laitteelle.
+listas	Tallennetut listat
+so_aqui	Tallennettu vain tälle laitteelle
+exportar	Vie kopio
+importar	Tuo kopio
+nenhuma	Ei tallennettuja listoja. Luo ensimmäinen napauttamalla yllä olevaa painiketta.
+vazia	Ei vielä täytetty
+em_uso	KÄYTÖSSÄ
+abrir	Avaa
+editando	Muokataan
+selecionar	Valitse kaikki
+excluir_m	Poistetaanko ”{0}”? Tätä ei voi kumota.
+excluir_n	Poistetaanko valitut listat ({0})? Tätä ei voi kumota.
+comp_como	Jaa muodossa
+comp_texto	Teksti
+comp_pdf	PDF-tiedosto
+listas_n	Listat: {0}
+copiar	Kopioi teksti
+copiado	Teksti kopioitu
+erro_pdf	PDF-tiedoston luominen epäonnistui.
+erro	Jokin meni pieleen
+nada_exportar	Ei vietäviä listoja.
+erro_ler	Tämä tiedosto ei ole Urnapadin kopio.
+importar_m	Listoja tiedostossa: {0}. Listoja tällä laitteella: {1}. Mitä haluat tehdä?
+juntar	Yhdistä nykyisiin
+substituir	Korvaa kaikki
+importado	Kopio tuotu
+recuperadas	Listat palautettu varmuuskopiosta.
+sobre	Tietoja
+frase	Äänestysvalintasi tallessa ja oikeassa järjestyksessä.
+o_que_faz	Mitä Urnapad tekee
+faz_1	Sisältää maasi vaalit, ja voit luoda myös omia.
+faz_2	Tulostaa A4-koossa ja jakaa PDF-tiedostona tai tekstinä, jotta saat valintasi mukaan paperilla.
+faz_3	Tallentaa jokaisen valinnan heti, vain omalle laitteellesi.
+atualizacao	Päivitykset
+atu_sozinho	Päivitä automaattisesti
+atu_sozinho_m	Lataa uuden version ja asentaa sen, kun poistut sovelluksesta
+atu_procurar	Tarkista päivitykset
+atu_procurando	Etsitään uutta versiota…
+atu_baixando	Ladataan versiota {0}: {1} %
+atu_instalando	Asennetaan versiota {0}. Sovellus sulkeutuu, ja sen voi avata uudelleen.
+atu_pronta	Versio {0} on valmis. Se asennetaan, kun poistut sovelluksesta.
+atu_permitir	Versio {0} on ladattu. Salli Urnapadin asentaa päivityksiä.
+atu_em_dia	Sinulla on uusin versio.
+atu_sem_rede	Ei internetyhteyttä juuri nyt. Sovellus toimii edelleen.
+atu_falhou	Asennus jäi kesken. Yritä uudelleen.
+atu_ligada	Urnapad tarkistaa uudet versiot itse.
+atu_desligada	Automaattiset päivitykset ovat pois päältä.
+instalar	Asenna
+permitir	Salli
+atu_feita	Urnapad päivitettiin versioon {0}.
+ver_mudou	Katso, mikä muuttui
+historico	Versiohistoria
+atual	Nykyinen
+versao	Versio {0}
+privacidade	Tietosuoja ja huomautus
+priv_1	Urnapad ei kerää eikä lähetä kirjoittamaasi. Listat pysyvät laitteella; Android voi sisällyttää ne Google-tilisi varmuuskopioon.
+priv_pais	Maata ehdotetaan mobiiliverkon tai laitteen alueen perusteella ilman sijaintitietoja. Voit vaihtaa sen.
+priv_rede	Ainoa internetpyyntö lähetetään GitHubiin uuden version tarkistamiseksi. Voit poistaa sen käytöstä yllä.
+priv_2	Tämä on itsenäinen sovellus, jolla ei ole yhteyttä vaaliviranomaisiin, hallituksiin, puolueisiin tai ehdokkaisiin. Kunkin maan virallinen lähde näkyy listassa.
+l_site	Urnapadin verkkosivusto
+l_priv	Tietosuojakäytäntö
+l_sugestao	Lähetä ehdotus tai ilmoita ongelmasta
+l_codigo	Koodi GitHubissa
+tecnicos	Tekniset tiedot
+feito	Tekijä: {0}

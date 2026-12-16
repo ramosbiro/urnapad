@@ -1,0 +1,146 @@
+minhas	Mine valg
+na_ordem	I stemmerækkefølge
+pronto	Klar til at stemme?
+pronto_sub	Vælg typen af valg, og skriv dine valg ned i den rækkefølge, du skal stemme.
+criar	Ny liste
+criar_abrir	Opret og åbn
+nome_lista	Listens navn
+lista_n	Liste {0}
+pais	Land, du stemmer i
+pais_buscar	Søg efter land
+conferido	Klar til brug
+idioma	Sprog
+idioma_aparelho	Samme som enheden
+tipo	Type af valg
+propria	Tilpasset
+propria_sub	Du opretter selv stemmerne
+turno	Valgrunde
+turno_n	{0}. valgrunde
+votos_ordem	Stemmer, i stemmerækkefølge
+votos_n	Stemmer: {0}
+mudar_votos	Rediger, fjern eller tilføj stemmer
+add_voto	+ Tilføj stemme
+voto_ph	F.eks. skolebestyrelse
+voto_nome	Navn på stemme {0}
+voto_n	Stemme {0}
+tirar	Fjern
+menos	Færre
+mais	Flere
+como_marca	Sådan stemmer du
+f_num	Jeg skriver et nummer
+f_nome	Jeg vælger én
+f_varios	Jeg vælger flere
+f_ordem	Jeg prioriterer
+f_lista	Parti og præferencer
+f_sim	Ja eller nej
+q_digitos	Cifre: {0}
+q_max	Op til {0}
+ph_nome	Kandidat, parti eller liste
+ph_lista	Parti eller liste
+ph_pref	Prioritet {0}
+ph_escolha	Valg {0}
+sim	Ja
+nao	Nej
+subir	Flyt op
+descer	Flyt ned
+a_votar	{0}. stemme
+limpar	Ryd
+ajustar	Tilpas stemmer og type af valg
+ajustar_t	Tilpas listen
+ajustar_sub	Rediger stemmerne og måden, du stemmer på. Det, du har skrevet, bevares.
+salvar_ajustes	Gem ændringer
+cancelar	Annuller
+compartilhar	Del
+salvar	Gem
+imprimir	Udskriv
+excluir	Slet
+fechar	Luk
+voltar	Tilbage
+entendi	OK
+menu	Åbn menuen
+tema	Lyst eller mørkt tema
+r_cel_nao	Mobiltelefoner må ikke bruges i stemmeboksen.
+r_cel_sim	Mobiltelefoner er tilladt i stemmeboksen, men tag ikke billeder af din stemme.
+r_nota_sim	Du må tage dine noter med på papir.
+r_nota_nao	Det er ikke tilladt at tage noter med: Brug kun Urnapad til at forberede dig derhjemme.
+r_confira	Spørg valgmyndigheden, om mobiltelefoner eller noter er tilladt.
+r_varia	Stemmesedlen varierer fra sted til sted. Tilpas stemmerne til din.
+r_sem_ficha	Vi har endnu ikke kontrolleret valgene i dette land. Opret stemmerne på din egen måde.
+r_fonte	Officiel kilde
+confira	Kontrollér altid, før du bekræfter din stemme.
+pessoal	Personlig note, i stemmerækkefølge
+impresso	Udskrevet {0}
+falta_nome	En stemme mangler et navn
+falta_nome_m	Skriv et navn til hver stemme, eller fjern de tomme.
+nenhum_voto	Tilføj mindst én stemme for at oprette listen.
+renomear	Omdøb listen
+toque_renomear	Tryk for at omdøbe
+limpar_t	Ryd listen
+limpar_m	Vil du slette alt, der er skrevet i denne liste? Stemmerne bevares.
+salva	Listen er gemt
+salva_m	”{0}” er gemt på denne enhed.
+listas	Gemte lister
+so_aqui	Gemmes kun på denne enhed
+exportar	Eksportér kopi
+importar	Importér kopi
+nenhuma	Ingen gemte lister. Tryk på knappen ovenfor for at oprette den første.
+vazia	Ikke udfyldt endnu
+em_uso	I BRUG
+abrir	Åbn
+editando	Redigeres
+selecionar	Vælg alle
+excluir_m	Vil du slette ”{0}”? Dette kan ikke fortrydes.
+excluir_n	Vil du slette de valgte lister ({0})? Dette kan ikke fortrydes.
+comp_como	Del som
+comp_texto	Tekst
+comp_pdf	PDF-fil
+listas_n	Lister: {0}
+copiar	Kopiér tekst
+copiado	Teksten er kopieret
+erro_pdf	PDF-filen kunne ikke oprettes.
+erro	Noget gik galt
+nada_exportar	Der er ingen lister at eksportere.
+erro_ler	Denne fil er ikke en kopi fra Urnapad.
+importar_m	Lister i filen: {0}. Lister på denne enhed: {1}. Hvad vil du gøre?
+juntar	Flet med de nuværende
+substituir	Erstat alt
+importado	Kopien er importeret
+recuperadas	Listerne er gendannet fra sikkerhedskopien.
+sobre	Om
+frase	Dine valg til afstemningen, gemt og i den rigtige rækkefølge.
+o_que_faz	Det gør Urnapad
+faz_1	Indeholder valgene i dit land og lader dig oprette dine egne.
+faz_2	Udskriver på A4 og deler som PDF eller tekst, så du kan tage det med på papir.
+faz_3	Gemmer hvert valg med det samme, kun på din enhed.
+atualizacao	Opdateringer
+atu_sozinho	Opdater automatisk
+atu_sozinho_m	Downloader den nye version og installerer den, når du forlader appen
+atu_procurar	Søg efter opdateringer
+atu_procurando	Søger efter en ny version…
+atu_baixando	Downloader version {0}: {1} %
+atu_instalando	Installerer version {0}. Appen lukkes og kan derefter åbnes igen.
+atu_pronta	Version {0} er klar. Den installeres, når du forlader appen.
+atu_permitir	Version {0} er downloadet. Giv Urnapad tilladelse til at installere opdateringer.
+atu_em_dia	Du har den nyeste version.
+atu_sem_rede	Ingen internetforbindelse lige nu. Appen fungerer stadig.
+atu_falhou	Installationen blev ikke fuldført. Prøv igen.
+atu_ligada	Urnapad søger selv efter nye versioner.
+atu_desligada	Automatisk opdatering er slået fra.
+instalar	Installer
+permitir	Tillad
+atu_feita	Urnapad er opdateret til {0}.
+ver_mudou	Se, hvad der er ændret
+historico	Versionshistorik
+atual	Nuværende
+versao	Version {0}
+privacidade	Privatliv og information
+priv_1	Urnapad hverken indsamler eller sender det, du skriver. Listerne bliver på enheden; Android kan medtage dem i sikkerhedskopien af din Google-konto.
+priv_pais	Landet foreslås ud fra mobilnetværket eller enhedens område uden brug af placering. Du kan ændre det.
+priv_rede	Den eneste internetforespørgsel går til GitHub for at se, om der er en ny version. Du kan slå den fra ovenfor.
+priv_2	Dette er en uafhængig app uden tilknytning til valgmyndigheder, regeringer, partier eller kandidater. Den officielle kilde for hvert land vises i listen.
+l_site	Urnapads website
+l_priv	Privatlivspolitik
+l_sugestao	Send et forslag eller rapportér et problem
+l_codigo	Kode på GitHub
+tecnicos	Tekniske oplysninger
+feito	Lavet af {0}

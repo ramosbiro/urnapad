@@ -1,0 +1,146 @@
+minhas	Valið mitt
+na_ordem	Í kosningaröð
+pronto	Ertu klár í að kjósa?
+pronto_sub	Veldu tegund kosninga og skrifaðu niður val þitt í þeirri röð sem þú kýst.
+criar	Nýr listi
+criar_abrir	Búa til og opna
+nome_lista	Heiti lista
+lista_n	Listi {0}
+pais	Land kosninga
+pais_buscar	Leita að landi
+conferido	Tilbúið
+idioma	Tungumál
+idioma_aparelho	Sama og í tækinu
+tipo	Tegund kosninga
+propria	Sérsniðið
+propria_sub	Þú býrð til atkvæðin
+turno	Umferð
+turno_n	{0}. umferð
+votos_ordem	Atkvæði, í kosningaröð
+votos_n	Atkvæði: {0}
+mudar_votos	Breyta, fjarlægja eða bæta við atkvæðum
+add_voto	+ Bæta við atkvæði
+voto_ph	T.d. skólaráð
+voto_nome	Heiti atkvæðis {0}
+voto_n	Atkvæði {0}
+tirar	Fjarlægja
+menos	Færri
+mais	Fleiri
+como_marca	Hvernig þú kýst
+f_num	Ég slæ inn númer
+f_nome	Ég vel einn kost
+f_varios	Ég vel nokkra
+f_ordem	Ég raða í forgangsröð
+f_lista	Flokkur og forgangsröðun
+f_sim	Já eða nei
+q_digitos	Tölustafir: {0}
+q_max	Allt að {0}
+ph_nome	Frambjóðandi, flokkur eða listi
+ph_lista	Flokkur eða listi
+ph_pref	{0}. sæti
+ph_escolha	Val {0}
+sim	Já
+nao	Nei
+subir	Færa upp
+descer	Færa niður
+a_votar	{0}. atkvæði
+limpar	Hreinsa
+ajustar	Laga atkvæði og tegund kosninga
+ajustar_t	Laga listann
+ajustar_sub	Breyttu atkvæðunum og því hvernig þú kýst. Það sem þú hefur skrifað helst.
+salvar_ajustes	Vista breytingar
+cancelar	Hætta við
+compartilhar	Deila
+salvar	Vista
+imprimir	Prenta
+excluir	Eyða
+fechar	Loka
+voltar	Til baka
+entendi	Ég skil
+menu	Opna valmynd
+tema	Ljós eða dökk stilling
+r_cel_nao	Ekki má nota síma í kjörklefanum.
+r_cel_sim	Sími er leyfður í kjörklefanum en ekki má mynda atkvæðið.
+r_nota_sim	Þú mátt taka minnispunktana með þér á blaði.
+r_nota_nao	Ekki má taka minnispunkta með sér: notaðu Urnapad aðeins til að undirbúa þig heima.
+r_confira	Athugaðu hjá kjörstjórn hvort leyfilegt er að nota síma eða hafa minnispunkta.
+r_varia	Kjörseðillinn er breytilegur eftir stöðum. Lagaðu atkvæðin að þínum.
+r_sem_ficha	Við höfum ekki enn yfirfarið kosningar í þessu landi. Búðu atkvæðin til eftir þínu höfði.
+r_fonte	Opinber heimild
+confira	Farðu alltaf yfir valið áður en þú staðfestir atkvæðið.
+pessoal	Persónulegir minnispunktar, í kosningaröð
+impresso	Prentað {0}
+falta_nome	Heiti atkvæðis vantar
+falta_nome_m	Skrifaðu heiti við hvert atkvæði eða fjarlægðu þau sem eru auð.
+nenhum_voto	Bættu við að minnsta kosti einu atkvæði til að búa til listann.
+renomear	Endurnefna listann
+toque_renomear	Ýttu til að endurnefna
+limpar_t	Hreinsa listann
+limpar_m	Viltu eyða öllu sem skrifað er í þennan lista? Atkvæðin haldast.
+salva	Listi vistaður
+salva_m	„{0}“ er vistaður í þessu tæki.
+listas	Vistaðir listar
+so_aqui	Aðeins vistaðir í þessu tæki
+exportar	Flytja út afrit
+importar	Flytja inn afrit
+nenhuma	Engir vistaðir listar. Ýttu á hnappinn hér að ofan til að búa til þann fyrsta.
+vazia	Ekki útfyllt enn
+em_uso	Í NOTKUN
+abrir	Opna
+editando	Í vinnslu
+selecionar	Velja alla
+excluir_m	Viltu eyða „{0}“? Ekki er hægt að afturkalla þetta.
+excluir_n	Viltu eyða völdum listum ({0})? Ekki er hægt að afturkalla þetta.
+comp_como	Deila sem
+comp_texto	Texti
+comp_pdf	PDF-skrá
+listas_n	Listar: {0}
+copiar	Afrita texta
+copiado	Texti afritaður
+erro_pdf	Ekki tókst að búa til PDF-skjalið.
+erro	Eitthvað fór úrskeiðis
+nada_exportar	Engir listar til að flytja út.
+erro_ler	Þessi skrá er ekki afrit úr Urnapad.
+importar_m	Listar í skránni: {0}. Listar í þessu tæki: {1}. Hvað viltu gera?
+juntar	Sameina núverandi listum
+substituir	Skipta öllu út
+importado	Afrit flutt inn
+recuperadas	Listar endurheimtir úr öryggisafriti.
+sobre	Um forritið
+frase	Val þitt fyrir kosningarnar, vistað og í réttri röð.
+o_que_faz	Hvað Urnapad gerir
+faz_1	Inniheldur kosningar í þínu landi og þú getur bætt við þínum eigin.
+faz_2	Prentar á A4 og deilir sem PDF eða texta svo þú getir tekið valið með þér á blaði.
+faz_3	Vistar hvert val um leið, aðeins í þínu tæki.
+atualizacao	Uppfærslur
+atu_sozinho	Uppfæra sjálfkrafa
+atu_sozinho_m	Sækir nýju útgáfuna og setur hana upp þegar þú lokar forritinu
+atu_procurar	Leita að uppfærslu
+atu_procurando	Leitar að nýrri útgáfu…
+atu_baixando	Sækir útgáfu {0}: {1}%
+atu_instalando	Setur upp útgáfu {0}. Forritið lokast og síðan má opna það aftur.
+atu_pronta	Útgáfa {0} er tilbúin. Hún verður sett upp þegar þú lokar forritinu.
+atu_permitir	Útgáfa {0} hefur verið sótt. Leyfðu Urnapad að setja upp uppfærslur.
+atu_em_dia	Þú ert með nýjustu útgáfuna.
+atu_sem_rede	Engin nettenging eins og er. Forritið virkar áfram.
+atu_falhou	Uppsetningunni lauk ekki. Reyndu aftur.
+atu_ligada	Urnapad leitar sjálft að nýjum útgáfum.
+atu_desligada	Slökkt er á sjálfvirkum uppfærslum.
+instalar	Setja upp
+permitir	Leyfa
+atu_feita	Urnapad var uppfært í {0}.
+ver_mudou	Sjá hvað breyttist
+historico	Útgáfusaga
+atual	Núverandi
+versao	Útgáfa {0}
+privacidade	Persónuvernd og fyrirvari
+priv_1	Urnapad safnar hvorki né sendir það sem þú skrifar. Listarnir verða eftir í tækinu; Android getur haft þá með í öryggisafriti Google-reikningsins þíns.
+priv_pais	Stungið er upp á landi út frá farsímakerfinu eða svæði tækisins, án þess að nota staðsetningu. Þú getur breytt því.
+priv_rede	Eina netbeiðnin fer til GitHub til að athuga hvort ný útgáfa sé til. Þú getur slökkt á henni hér að ofan.
+priv_2	Þetta er sjálfstætt forrit sem tengist hvorki kjörstjórnum, stjórnvöldum, flokkum né frambjóðendum. Opinber heimild hvers lands birtist í listanum.
+l_site	Vefsvæði Urnapad
+l_priv	Persónuverndarstefna
+l_sugestao	Senda ábendingu eða tilkynna vandamál
+l_codigo	Kóði á GitHub
+tecnicos	Tæknilegar upplýsingar
+feito	Höfundur: {0}

@@ -1,0 +1,146 @@
+minhas	Mijn keuzes
+na_ordem	In stemvolgorde
+pronto	Klaar om te stemmen?
+pronto_sub	Kies het soort verkiezing en noteer je keuzes in de volgorde waarin je gaat stemmen.
+criar	Nieuwe lijst
+criar_abrir	Maken en openen
+nome_lista	Naam van de lijst
+lista_n	Lijst {0}
+pais	Land waar je stemt
+pais_buscar	Land zoeken
+conferido	Klaar voor gebruik
+idioma	Taal
+idioma_aparelho	Zelfde als apparaat
+tipo	Soort verkiezing
+propria	Aangepast
+propria_sub	Je maakt de stemmen zelf
+turno	Ronde
+turno_n	Ronde {0}
+votos_ordem	Stemmen, in stemvolgorde
+votos_n	Stemmen: {0}
+mudar_votos	Stemmen wijzigen, verwijderen of toevoegen
+add_voto	+ Stem toevoegen
+voto_ph	Bijv. wijkraad
+voto_nome	Naam van stem {0}
+voto_n	Stem {0}
+tirar	Weghalen
+menos	Minder
+mais	Meer
+como_marca	Hoe je stemt
+f_num	Ik voer een nummer in
+f_nome	Ik kies er één
+f_varios	Ik kies er meerdere
+f_ordem	Ik zet ze op voorkeur
+f_lista	Partij en voorkeuren
+f_sim	Ja of nee
+q_digitos	Cijfers: {0}
+q_max	Maximaal {0}
+ph_nome	Kandidaat, partij of lijst
+ph_lista	Partij of lijst
+ph_pref	Voorkeur {0}
+ph_escolha	Keuze {0}
+sim	Ja
+nao	Nee
+subir	Omhoog
+descer	Omlaag
+a_votar	Stem {0}
+limpar	Wissen
+ajustar	Stemmen en soort verkiezing aanpassen
+ajustar_t	Lijst aanpassen
+ajustar_sub	Wijzig de stemmen en hoe je stemt. Wat je hebt genoteerd, blijft staan.
+salvar_ajustes	Wijzigingen opslaan
+cancelar	Annuleren
+compartilhar	Delen
+salvar	Opslaan
+imprimir	Afdrukken
+excluir	Verwijderen
+fechar	Sluiten
+voltar	Terug
+entendi	Begrepen
+menu	Menu openen
+tema	Lichte of donkere modus
+r_cel_nao	Je mag je telefoon niet gebruiken in het stemhokje.
+r_cel_sim	Je telefoon is toegestaan in het stemhokje, maar maak geen foto van je stem.
+r_nota_sim	Je mag je aantekeningen op papier meenemen.
+r_nota_nao	Aantekeningen zijn niet toegestaan: gebruik Urnapad alleen om je thuis voor te bereiden.
+r_confira	Vraag de verkiezingsautoriteit of een telefoon of aantekeningen zijn toegestaan.
+r_varia	Het stembiljet verschilt per plaats. Pas de stemmen aan jouw biljet aan.
+r_sem_ficha	We hebben de verkiezingen van dit land nog niet gecontroleerd. Maak de stemmen op je eigen manier.
+r_fonte	Officiële bron
+confira	Controleer altijd alles voordat je je stem bevestigt.
+pessoal	Persoonlijke aantekening, in stemvolgorde
+impresso	Afgedrukt op {0}
+falta_nome	Een stem heeft geen naam
+falta_nome_m	Geef elke stem een naam of haal de lege weg.
+nenhum_voto	Voeg minstens één stem toe om de lijst te maken.
+renomear	Naam van de lijst wijzigen
+toque_renomear	Tik om de naam te wijzigen
+limpar_t	Lijst wissen
+limpar_m	Alles wissen wat in deze lijst is genoteerd? De stemmen blijven staan.
+salva	Lijst opgeslagen
+salva_m	"{0}" is opgeslagen op dit apparaat.
+listas	Opgeslagen lijsten
+so_aqui	Alleen op dit apparaat opgeslagen
+exportar	Kopie exporteren
+importar	Kopie importeren
+nenhuma	Geen opgeslagen lijsten. Tik op de knop hierboven om de eerste te maken.
+vazia	Nog niet ingevuld
+em_uso	IN GEBRUIK
+abrir	Openen
+editando	In bewerking
+selecionar	Alles selecteren
+excluir_m	"{0}" verwijderen? Dit kan niet ongedaan worden gemaakt.
+excluir_n	Geselecteerde lijsten ({0}) verwijderen? Dit kan niet ongedaan worden gemaakt.
+comp_como	Delen als
+comp_texto	Tekst
+comp_pdf	Pdf-bestand
+listas_n	Lijsten: {0}
+copiar	Tekst kopiëren
+copiado	Tekst gekopieerd
+erro_pdf	Kan de pdf niet maken.
+erro	Er is iets misgegaan
+nada_exportar	Geen lijsten om te exporteren.
+erro_ler	Dit bestand is geen kopie van Urnapad.
+importar_m	Lijsten in het bestand: {0}. Lijsten op dit apparaat: {1}. Wat wil je doen?
+juntar	Samenvoegen met huidige
+substituir	Alles vervangen
+importado	Kopie geïmporteerd
+recuperadas	Lijsten hersteld uit de back-up.
+sobre	Over
+frase	Je stemkeuzes, opgeslagen en in de juiste volgorde.
+o_que_faz	Wat Urnapad doet
+faz_1	Bevat de verkiezingen van je land en accepteert ook wat je zelf maakt.
+faz_2	Drukt af op A4 en deelt als pdf of tekst, zodat je alles op papier kunt meenemen.
+faz_3	Slaat elke keuze meteen op, alleen op je apparaat.
+atualizacao	Updates
+atu_sozinho	Automatisch updaten
+atu_sozinho_m	Downloadt de nieuwe versie en installeert die als je de app verlaat
+atu_procurar	Controleren op updates
+atu_procurando	Zoeken naar een nieuwe versie…
+atu_baixando	Versie {0} downloaden: {1}%
+atu_instalando	Versie {0} wordt geïnstalleerd. De app wordt gesloten en kan daarna weer worden geopend.
+atu_pronta	Versie {0} is klaar. Deze wordt geïnstalleerd als je de app verlaat.
+atu_permitir	Versie {0} gedownload. Sta Urnapad toe om updates te installeren.
+atu_em_dia	Je hebt de nieuwste versie.
+atu_sem_rede	Nu geen internetverbinding. De app blijft werken.
+atu_falhou	De installatie is niet voltooid. Probeer het opnieuw.
+atu_ligada	Urnapad controleert zelf of er een nieuwe versie is.
+atu_desligada	Automatische updates staan uit.
+instalar	Installeren
+permitir	Toestaan
+atu_feita	Urnapad is geüpdatet naar versie {0}.
+ver_mudou	Bekijk wat er is gewijzigd
+historico	Versiegeschiedenis
+atual	Huidig
+versao	Versie {0}
+privacidade	Privacy en kennisgeving
+priv_1	Urnapad verzamelt of verstuurt niet wat je noteert. Lijsten blijven op het apparaat; Android kan ze opnemen in de back-up van je Google-account.
+priv_pais	Het land wordt voorgesteld op basis van het mobiele netwerk of de regio van het apparaat, zonder je locatie te gebruiken. Je kunt het wijzigen.
+priv_rede	Het enige internetverzoek gaat naar GitHub, om te controleren of er een nieuwe versie is. Je kunt dit hierboven uitzetten.
+priv_2	Dit is een onafhankelijke app, zonder banden met verkiezingsautoriteiten, overheden, partijen of kandidaten. De officiële bron van elk land staat in de lijst.
+l_site	Website van Urnapad
+l_priv	Privacybeleid
+l_sugestao	Suggestie of probleem sturen
+l_codigo	Code op GitHub
+tecnicos	Technische details
+feito	Gemaakt door {0}

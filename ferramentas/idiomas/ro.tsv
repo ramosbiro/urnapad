@@ -1,0 +1,146 @@
+minhas	Opțiunile mele
+na_ordem	În ordinea votării
+pronto	Ești gata de vot?
+pronto_sub	Alege tipul de scrutin și notează-ți opțiunile în ordinea în care vei vota.
+criar	Listă nouă
+criar_abrir	Creează și deschide
+nome_lista	Numele listei
+lista_n	Lista {0}
+pais	Țara în care votezi
+pais_buscar	Caută țara
+conferido	Gata de folosit
+idioma	Limbă
+idioma_aparelho	La fel ca dispozitivul
+tipo	Tipul de scrutin
+propria	Personalizat
+propria_sub	Tu creezi voturile
+turno	Tur
+turno_n	Turul {0}
+votos_ordem	Voturi, în ordinea votării
+votos_n	Voturi: {0}
+mudar_votos	Modifică, elimină sau adaugă voturi
+add_voto	+ Adaugă un vot
+voto_ph	Ex.: comitet de părinți
+voto_nome	Numele votului {0}
+voto_n	Votul {0}
+tirar	Elimină
+menos	Mai puțin
+mais	Mai mult
+como_marca	Cum votezi
+f_num	Introduc un număr
+f_nome	Aleg o singură opțiune
+f_varios	Aleg mai multe opțiuni
+f_ordem	Ordonez după preferință
+f_lista	Partid și preferințe
+f_sim	Da sau nu
+q_digitos	Cifre: {0}
+q_max	Până la {0}
+ph_nome	Candidat, partid sau listă
+ph_lista	Partid sau listă
+ph_pref	Preferința {0}
+ph_escolha	Opțiunea {0}
+sim	Da
+nao	Nu
+subir	Mută în sus
+descer	Mută în jos
+a_votar	Votul {0}
+limpar	Golește
+ajustar	Ajustează voturile și tipul de scrutin
+ajustar_t	Ajustează lista
+ajustar_sub	Schimbă voturile și modul de votare. Ce ai notat se păstrează.
+salvar_ajustes	Salvează modificările
+cancelar	Anulează
+compartilhar	Distribuie
+salvar	Salvează
+imprimir	Printează
+excluir	Șterge
+fechar	Închide
+voltar	Înapoi
+entendi	Am înțeles
+menu	Deschide meniul
+tema	Mod luminos sau întunecat
+r_cel_nao	Telefonul nu poate fi folosit în cabina de vot.
+r_cel_sim	Telefonul este permis în cabina de vot, dar nu fotografia votul.
+r_nota_sim	Poți lua cu tine notițele pe hârtie.
+r_nota_nao	Notițele nu sunt permise: folosește Urnapad doar ca să te pregătești acasă.
+r_confira	Verifică la autoritatea electorală dacă sunt permise telefonul sau notițele.
+r_varia	Buletinul de vot diferă în funcție de loc. Ajustează voturile după al tău.
+r_sem_ficha	Încă nu am verificat scrutinele din această țară. Creează voturile în felul tău.
+r_fonte	Sursă oficială
+confira	Verifică întotdeauna înainte să confirmi votul.
+pessoal	Notiță personală, în ordinea votării
+impresso	Printat pe {0}
+falta_nome	Un vot nu are nume
+falta_nome_m	Scrie un nume pentru fiecare vot sau elimină-le pe cele goale.
+nenhum_voto	Adaugă cel puțin un vot pentru a crea lista.
+renomear	Redenumește lista
+toque_renomear	Atinge pentru a redenumi
+limpar_t	Golește lista
+limpar_m	Ștergi tot ce ai notat în această listă? Voturile se păstrează.
+salva	Listă salvată
+salva_m	„{0}” este salvată pe acest dispozitiv.
+listas	Liste salvate
+so_aqui	Salvate doar pe acest dispozitiv
+exportar	Exportă o copie
+importar	Importă o copie
+nenhuma	Nicio listă salvată. Atinge butonul de mai sus pentru a o crea pe prima.
+vazia	Încă necompletată
+em_uso	ÎN UZ
+abrir	Deschide
+editando	În editare
+selecionar	Selectează tot
+excluir_m	Ștergi „{0}”? Acțiunea nu poate fi anulată.
+excluir_n	Ștergi listele selectate ({0})? Acțiunea nu poate fi anulată.
+comp_como	Distribuie ca
+comp_texto	Text
+comp_pdf	Fișier PDF
+listas_n	Liste: {0}
+copiar	Copiază textul
+copiado	Text copiat
+erro_pdf	Nu s-a putut crea PDF-ul.
+erro	A apărut o problemă
+nada_exportar	Nicio listă de exportat.
+erro_ler	Acest fișier nu este o copie Urnapad.
+importar_m	Liste în fișier: {0}. Liste pe acest dispozitiv: {1}. Ce vrei să faci?
+juntar	Îmbină cu cele actuale
+substituir	Înlocuiește tot
+importado	Copie importată
+recuperadas	Liste recuperate din copia de rezervă.
+sobre	Despre
+frase	Opțiunile tale de vot, salvate și în ordinea corectă.
+o_que_faz	Ce face Urnapad
+faz_1	Include scrutinele din țara ta și le acceptă pe cele create de tine.
+faz_2	Printează pe A4 și distribuie ca PDF sau text, ca să le poți lua pe hârtie.
+faz_3	Salvează imediat fiecare opțiune, doar pe dispozitivul tău.
+atualizacao	Actualizări
+atu_sozinho	Actualizează automat
+atu_sozinho_m	Descarcă versiunea nouă și o instalează când ieși din aplicație
+atu_procurar	Caută actualizări
+atu_procurando	Se caută o versiune nouă…
+atu_baixando	Se descarcă versiunea {0}: {1}%
+atu_instalando	Se instalează versiunea {0}. Aplicația se închide, apoi o poți deschide din nou.
+atu_pronta	Versiunea {0} este gata. Se va instala când ieși din aplicație.
+atu_permitir	Versiunea {0} a fost descărcată. Permite ca Urnapad să instaleze actualizări.
+atu_em_dia	Ai cea mai nouă versiune.
+atu_sem_rede	Momentan nu există conexiune la internet. Aplicația funcționează în continuare.
+atu_falhou	Instalarea nu s-a finalizat. Încearcă din nou.
+atu_ligada	Urnapad verifică singur dacă există versiuni noi.
+atu_desligada	Actualizările automate sunt dezactivate.
+instalar	Instalează
+permitir	Permite
+atu_feita	Urnapad a fost actualizat la versiunea {0}.
+ver_mudou	Vezi ce s-a schimbat
+historico	Istoricul versiunilor
+atual	Actuală
+versao	Versiunea {0}
+privacidade	Confidențialitate și notă
+priv_1	Urnapad nu colectează și nu trimite ce notezi. Listele rămân pe dispozitiv; Android le poate include în backupul Contului tău Google.
+priv_pais	Țara este sugerată după rețeaua mobilă sau regiunea dispozitivului, fără a folosi locația. O poți schimba.
+priv_rede	Singura solicitare pe internet este către GitHub, pentru a verifica dacă există o versiune nouă. O poți dezactiva mai sus.
+priv_2	Este o aplicație independentă, fără legătură cu autorități electorale, guverne, partide sau candidați. Sursa oficială a fiecărei țări apare în listă.
+l_site	Site-ul Urnapad
+l_priv	Politica de confidențialitate
+l_sugestao	Trimite o sugestie sau o problemă
+l_codigo	Codul pe GitHub
+tecnicos	Detalii tehnice
+feito	Creat de {0}

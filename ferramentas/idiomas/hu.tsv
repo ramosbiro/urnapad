@@ -1,0 +1,146 @@
+minhas	Döntéseim
+na_ordem	A szavazás sorrendjében
+pronto	Készen áll a szavazásra?
+pronto_sub	Válassza ki a választás típusát, és jegyezze fel a döntéseit abban a sorrendben, ahogyan szavazni fog.
+criar	Új lista
+criar_abrir	Létrehozás és megnyitás
+nome_lista	Lista neve
+lista_n	{0}. lista
+pais	Szavazás országa
+pais_buscar	Ország keresése
+conferido	Használatra kész
+idioma	Nyelv
+idioma_aparelho	Az eszköz nyelve
+tipo	Választás típusa
+propria	Egyéni
+propria_sub	Ön hozza létre a szavazatokat
+turno	Forduló
+turno_n	{0}. forduló
+votos_ordem	Szavazatok, a szavazás sorrendjében
+votos_n	Szavazatok: {0}
+mudar_votos	Szavazatok módosítása, törlése vagy hozzáadása
+add_voto	+ Szavazat hozzáadása
+voto_ph	Pl.: iskolaszék
+voto_nome	{0}. szavazat neve
+voto_n	{0}. szavazat
+tirar	Eltávolítás
+menos	Kevesebb
+mais	Több
+como_marca	Hogyan szavaz
+f_num	Számot írok be
+f_nome	Egyet választok
+f_varios	Többet választok
+f_ordem	Sorrendbe állítom
+f_lista	Párt és preferenciák
+f_sim	Igen vagy nem
+q_digitos	Számjegyek: {0}
+q_max	Legfeljebb {0}
+ph_nome	Jelölt, párt vagy lista
+ph_lista	Párt vagy lista
+ph_pref	{0}. preferencia
+ph_escolha	{0}. döntés
+sim	Igen
+nao	Nem
+subir	Fel
+descer	Le
+a_votar	{0}. a sorban
+limpar	Ürítés
+ajustar	Szavazatok és választástípus módosítása
+ajustar_t	Lista módosítása
+ajustar_sub	Módosítsa a szavazatokat és a szavazás módját. Amit már feljegyzett, megmarad.
+salvar_ajustes	Módosítások mentése
+cancelar	Mégse
+compartilhar	Megosztás
+salvar	Mentés
+imprimir	Nyomtatás
+excluir	Törlés
+fechar	Bezárás
+voltar	Vissza
+entendi	Értem
+menu	Menü megnyitása
+tema	Világos vagy sötét mód
+r_cel_nao	A szavazófülkében nem használható telefon.
+r_cel_sim	A telefon megengedett a fülkében, de ne fényképezze le a szavazatát.
+r_nota_sim	Papíron magával viheti a jegyzeteit.
+r_nota_nao	Jegyzetet nem lehet bevinni: az Urnapadot csak otthoni felkészülésre használja.
+r_confira	Érdeklődjön a választási szervnél, hogy használható-e telefon, illetve bevihető-e jegyzet.
+r_varia	A szavazólap helyenként eltérő. Igazítsa a szavazatokat a sajátjához.
+r_sem_ficha	Ennek az országnak a választásait még nem ellenőriztük. Hozza létre a szavazatokat saját igénye szerint.
+r_fonte	Hivatalos forrás
+confira	Mindig ellenőrizze, mielőtt véglegesíti a szavazatát.
+pessoal	Személyes jegyzet, a szavazás sorrendjében
+impresso	Nyomtatva: {0}
+falta_nome	Hiányzik egy szavazat neve
+falta_nome_m	Adjon nevet minden szavazatnak, vagy távolítsa el az üreseket.
+nenhum_voto	A lista létrehozásához adjon hozzá legalább egy szavazatot.
+renomear	Lista átnevezése
+toque_renomear	Koppintson az átnevezéshez
+limpar_t	Lista ürítése
+limpar_m	Törli mindazt, amit ebbe a listába feljegyzett? A szavazatok megmaradnak.
+salva	Lista mentve
+salva_m	A(z) „{0}” lista mentve van ezen az eszközön.
+listas	Mentett listák
+so_aqui	Csak ezen az eszközön tárolva
+exportar	Másolat exportálása
+importar	Másolat importálása
+nenhuma	Nincs mentett lista. Az első létrehozásához koppintson a fenti gombra.
+vazia	Még nincs kitöltve
+em_uso	AKTÍV
+abrir	Megnyitás
+editando	Szerkesztés
+selecionar	Összes kijelölése
+excluir_m	Törli a következőt: „{0}”? Ez nem vonható vissza.
+excluir_n	Törli a kijelölt listákat ({0})? Ez nem vonható vissza.
+comp_como	Megosztás mint
+comp_texto	Szöveg
+comp_pdf	PDF-fájl
+listas_n	Listák: {0}
+copiar	Szöveg másolása
+copiado	Szöveg másolva
+erro_pdf	Nem sikerült létrehozni a PDF-et.
+erro	Hiba történt
+nada_exportar	Nincs exportálható lista.
+erro_ler	Ez a fájl nem az Urnapad másolata.
+importar_m	Listák a fájlban: {0}. Listák ezen az eszközön: {1}. Mit szeretne tenni?
+juntar	Egyesítés a meglévőkkel
+substituir	Összes cseréje
+importado	Másolat importálva
+recuperadas	Listák helyreállítva a biztonsági másolatból.
+sobre	Névjegy
+frase	Szavazási döntései elmentve, a megfelelő sorrendben.
+o_que_faz	Mit tud az Urnapad
+faz_1	Tartalmazza az országa választásait, és Ön is létrehozhat sajátokat.
+faz_2	A4-es lapra nyomtat, és PDF-ként vagy szövegként megoszt, hogy papíron vihesse magával.
+faz_3	Minden döntést azonnal ment, csak az Ön eszközén.
+atualizacao	Frissítések
+atu_sozinho	Automatikus frissítés
+atu_sozinho_m	Letölti az új verziót, és telepíti, amikor kilép az alkalmazásból
+atu_procurar	Frissítés keresése
+atu_procurando	Új verzió keresése…
+atu_baixando	{0} verzió letöltése: {1}%
+atu_instalando	{0} verzió telepítése. Az alkalmazás bezárul, majd újra megnyitható.
+atu_pronta	A(z) {0} verzió készen áll. Telepítése akkor történik, amikor kilép az alkalmazásból.
+atu_permitir	A(z) {0} verzió letöltve. Engedélyezze, hogy az Urnapad frissítéseket telepítsen.
+atu_em_dia	A legújabb verziót használja.
+atu_sem_rede	Jelenleg nincs internetkapcsolat. Az alkalmazás továbbra is működik.
+atu_falhou	A telepítés nem fejeződött be. Próbálja újra.
+atu_ligada	Az Urnapad magától ellenőrzi, van-e új verzió.
+atu_desligada	Az automatikus frissítés ki van kapcsolva.
+instalar	Telepítés
+permitir	Engedélyezés
+atu_feita	Az Urnapad frissült erre a verzióra: {0}.
+ver_mudou	Újdonságok megtekintése
+historico	Verzióelőzmények
+atual	Jelenlegi
+versao	{0} verzió
+privacidade	Adatvédelem és tájékoztatás
+priv_1	Az Urnapad nem gyűjti és nem küldi el, amit feljegyez. A listák az eszközön maradnak; az Android belefoglalhatja őket a Google-fiókja biztonsági mentésébe.
+priv_pais	Az országot a mobilhálózat vagy az eszköz régiója alapján javasoljuk, a helyadatok használata nélkül. Ön módosíthatja.
+priv_rede	Az egyetlen internetes lekérés a GitHubra irányul, hogy kiderüljön, van-e új verzió. Fent kikapcsolható.
+priv_2	Ez egy független alkalmazás, amely nem áll kapcsolatban választási szervekkel, kormányokkal, pártokkal vagy jelöltekkel. Az egyes országok hivatalos forrása a listában látható.
+l_site	Az Urnapad webhelye
+l_priv	Adatvédelmi irányelvek
+l_sugestao	Javaslat vagy probléma küldése
+l_codigo	Kód a GitHubon
+tecnicos	Technikai részletek
+feito	Készítette: {0}

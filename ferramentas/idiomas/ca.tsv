@@ -1,0 +1,146 @@
+minhas	Les meves opcions
+na_ordem	En l'ordre de votació
+pronto	A punt per votar?
+pronto_sub	Tria el tipus de votació i anota les teves opcions en l'ordre en què votaràs.
+criar	Llista nova
+criar_abrir	Crea i obre
+nome_lista	Nom de la llista
+lista_n	Llista {0}
+pais	País de la votació
+pais_buscar	Cerca un país
+conferido	A punt per utilitzar
+idioma	Idioma
+idioma_aparelho	Igual que el dispositiu
+tipo	Tipus de votació
+propria	Personalitzada
+propria_sub	Tu crees els vots
+turno	Volta
+turno_n	{0}a volta
+votos_ordem	Vots, en l'ordre de votació
+votos_n	Vots: {0}
+mudar_votos	Canvia, treu o afegeix vots
+add_voto	+ Afegeix un vot
+voto_ph	Ex.: consell escolar
+voto_nome	Nom del vot {0}
+voto_n	Vot {0}
+tirar	Treu
+menos	Menys
+mais	Més
+como_marca	Com votes
+f_num	Introdueixo un número
+f_nome	En trio un
+f_varios	En trio diversos
+f_ordem	Ordeno per preferència
+f_lista	Partit i preferències
+f_sim	Sí o no
+q_digitos	Dígits: {0}
+q_max	Fins a {0}
+ph_nome	Candidat, partit o llista
+ph_lista	Partit o llista
+ph_pref	Preferència {0}
+ph_escolha	Opció {0}
+sim	Sí
+nao	No
+subir	Mou amunt
+descer	Mou avall
+a_votar	Vot {0}
+limpar	Esborra
+ajustar	Ajusta els vots i el tipus de votació
+ajustar_t	Ajusta la llista
+ajustar_sub	Canvia els vots i la manera de votar. El que has anotat es conserva.
+salvar_ajustes	Desa els canvis
+cancelar	Cancel·la
+compartilhar	Comparteix
+salvar	Desa
+imprimir	Imprimeix
+excluir	Suprimeix
+fechar	Tanca
+voltar	Enrere
+entendi	Entesos
+menu	Obre el menú
+tema	Mode clar o fosc
+r_cel_nao	No es pot fer servir el mòbil a la cabina de votació.
+r_cel_sim	Es permet el mòbil a la cabina, però no fotografiïs el vot.
+r_nota_sim	Pots portar les teves notes en paper.
+r_nota_nao	No es permet portar notes: fes servir Urnapad només per preparar-te a casa.
+r_confira	Consulta amb l'administració electoral si es permet el mòbil o portar notes.
+r_varia	La papereta canvia segons el lloc. Ajusta els vots a la teva.
+r_sem_ficha	Encara no hem verificat les votacions d'aquest país. Crea els vots a la teva manera.
+r_fonte	Font oficial
+confira	Comprova-ho sempre abans de confirmar el vot.
+pessoal	Nota personal, en l'ordre de votació
+impresso	Imprès el {0}
+falta_nome	Falta el nom d'un vot
+falta_nome_m	Escriu el nom de cada vot o treu els que estiguin buits.
+nenhum_voto	Afegeix almenys un vot per crear la llista.
+renomear	Canvia el nom de la llista
+toque_renomear	Toca per canviar el nom
+limpar_t	Esborra la llista
+limpar_m	Vols esborrar tot el que has anotat en aquesta llista? Els vots es conserven.
+salva	S'ha desat la llista
+salva_m	«{0}» està desada en aquest dispositiu.
+listas	Llistes desades
+so_aqui	Desades només en aquest dispositiu
+exportar	Exporta una còpia
+importar	Importa una còpia
+nenhuma	No hi ha cap llista desada. Toca el botó de dalt per crear la primera.
+vazia	Encara sense omplir
+em_uso	EN ÚS
+abrir	Obre
+editando	En edició
+selecionar	Selecciona-les totes
+excluir_m	Vols suprimir «{0}»? Aquesta acció no es pot desfer.
+excluir_n	Vols suprimir les llistes seleccionades ({0})? Aquesta acció no es pot desfer.
+comp_como	Comparteix com a
+comp_texto	Text
+comp_pdf	Fitxer PDF
+listas_n	Llistes: {0}
+copiar	Copia el text
+copiado	S'ha copiat el text
+erro_pdf	No s'ha pogut crear el PDF.
+erro	S'ha produït un error
+nada_exportar	No hi ha cap llista per exportar.
+erro_ler	Aquest fitxer no és una còpia d'Urnapad.
+importar_m	Llistes al fitxer: {0}. Llistes en aquest dispositiu: {1}. Què vols fer?
+juntar	Combina amb les actuals
+substituir	Substitueix-ho tot
+importado	S'ha importat la còpia
+recuperadas	S'han recuperat les llistes de la còpia de seguretat.
+sobre	Quant a
+frase	Les teves opcions de vot, desades i en l'ordre correcte.
+o_que_faz	Què fa Urnapad
+faz_1	Inclou les votacions del teu país i accepta les que creïs tu.
+faz_2	Imprimeix en A4 i comparteix en PDF o text, perquè ho puguis portar en paper.
+faz_3	Desa cada opció a l'instant, només al teu dispositiu.
+atualizacao	Actualitzacions
+atu_sozinho	Actualitza automàticament
+atu_sozinho_m	Baixa la versió nova i la instal·la quan surts de l'aplicació
+atu_procurar	Cerca actualitzacions
+atu_procurando	S'està cercant una versió nova…
+atu_baixando	S'està baixant la versió {0}: {1}%
+atu_instalando	S'està instal·lant la versió {0}. L'aplicació es tancarà i ja la podràs tornar a obrir.
+atu_pronta	La versió {0} està a punt. S'instal·larà quan surtis de l'aplicació.
+atu_permitir	S'ha baixat la versió {0}. Permet que Urnapad instal·li actualitzacions.
+atu_em_dia	Tens la versió més recent.
+atu_sem_rede	Ara no hi ha connexió a Internet. L'aplicació continua funcionant.
+atu_falhou	La instal·lació no ha acabat. Torna-ho a provar.
+atu_ligada	Urnapad comprova tot sol si hi ha versions noves.
+atu_desligada	Les actualitzacions automàtiques estan desactivades.
+instalar	Instal·la
+permitir	Permet
+atu_feita	Urnapad s'ha actualitzat a la versió {0}.
+ver_mudou	Mostra què ha canviat
+historico	Historial de versions
+atual	Actual
+versao	Versió {0}
+privacidade	Privadesa i avís
+priv_1	Urnapad no recull ni envia el que anotes. Les llistes es queden al dispositiu; Android pot incloure-les a la còpia de seguretat del teu compte de Google.
+priv_pais	El país se suggereix a partir de la xarxa mòbil o la regió del dispositiu, sense fer servir la ubicació. Pots canviar-lo.
+priv_rede	L'única consulta a Internet és a GitHub, per saber si hi ha una versió nova. Pots desactivar-la més amunt.
+priv_2	És una aplicació independent, sense cap vincle amb autoritats electorals, governs, partits ni candidats. La font oficial de cada país apareix a la llista.
+l_site	Lloc web d'Urnapad
+l_priv	Política de privadesa
+l_sugestao	Envia un suggeriment o un problema
+l_codigo	Codi a GitHub
+tecnicos	Detalls tècnics
+feito	Fet per {0}

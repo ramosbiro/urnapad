@@ -1,0 +1,146 @@
+minhas	Mina val
+na_ordem	I röstningsordning
+pronto	Redo att rösta?
+pronto_sub	Välj typ av val och skriv ner dina val i den ordning du ska rösta.
+criar	Ny lista
+criar_abrir	Skapa och öppna
+nome_lista	Listans namn
+lista_n	Lista {0}
+pais	Land du röstar i
+pais_buscar	Sök land
+conferido	Klart att använda
+idioma	Språk
+idioma_aparelho	Samma som enheten
+tipo	Typ av val
+propria	Anpassad
+propria_sub	Du skapar rösterna själv
+turno	Valomgång
+turno_n	Valomgång {0}
+votos_ordem	Röster, i röstningsordning
+votos_n	Röster: {0}
+mudar_votos	Ändra, ta bort eller lägg till röster
+add_voto	+ Lägg till röst
+voto_ph	T.ex. skolstyrelse
+voto_nome	Namn på röst {0}
+voto_n	Röst {0}
+tirar	Ta bort
+menos	Färre
+mais	Fler
+como_marca	Så röstar du
+f_num	Jag anger ett nummer
+f_nome	Jag väljer en
+f_varios	Jag väljer flera
+f_ordem	Jag rangordnar
+f_lista	Parti och preferenser
+f_sim	Ja eller nej
+q_digitos	Siffror: {0}
+q_max	Högst {0}
+ph_nome	Kandidat, parti eller lista
+ph_lista	Parti eller lista
+ph_pref	Preferens {0}
+ph_escolha	Val {0}
+sim	Ja
+nao	Nej
+subir	Flytta upp
+descer	Flytta ned
+a_votar	Röst {0}
+limpar	Rensa
+ajustar	Anpassa röster och typ av val
+ajustar_t	Anpassa listan
+ajustar_sub	Ändra rösterna och hur du röstar. Det du redan skrivit finns kvar.
+salvar_ajustes	Spara ändringar
+cancelar	Avbryt
+compartilhar	Dela
+salvar	Spara
+imprimir	Skriv ut
+excluir	Radera
+fechar	Stäng
+voltar	Tillbaka
+entendi	OK
+menu	Öppna menyn
+tema	Ljust eller mörkt läge
+r_cel_nao	Mobilen får inte användas bakom valskärmen.
+r_cel_sim	Mobilen är tillåten bakom valskärmen, men fotografera inte din röst.
+r_nota_sim	Du får ta med dina anteckningar på papper.
+r_nota_nao	Anteckningar är inte tillåtna: använd Urnapad bara för att förbereda dig hemma.
+r_confira	Kontrollera med valmyndigheten om mobil eller anteckningar är tillåtna.
+r_varia	Valsedeln varierar mellan olika platser. Anpassa rösterna efter din.
+r_sem_ficha	Vi har inte kontrollerat valen i det här landet än. Skapa rösterna på ditt sätt.
+r_fonte	Officiell källa
+confira	Kontrollera alltid innan du bekräftar din röst.
+pessoal	Personlig anteckning, i röstningsordning
+impresso	Utskrivet {0}
+falta_nome	En röst saknar namn
+falta_nome_m	Skriv ett namn för varje röst eller ta bort de tomma.
+nenhum_voto	Lägg till minst en röst för att skapa listan.
+renomear	Byt namn på listan
+toque_renomear	Tryck för att byta namn
+limpar_t	Rensa listan
+limpar_m	Vill du radera allt som skrivits i listan? Rösterna finns kvar.
+salva	Listan har sparats
+salva_m	”{0}” är sparad på den här enheten.
+listas	Sparade listor
+so_aqui	Sparas bara på den här enheten
+exportar	Exportera kopia
+importar	Importera kopia
+nenhuma	Inga sparade listor. Tryck på knappen ovan för att skapa den första.
+vazia	Inte ifylld än
+em_uso	ANVÄNDS
+abrir	Öppna
+editando	Redigeras
+selecionar	Markera alla
+excluir_m	Vill du radera ”{0}”? Det går inte att ångra.
+excluir_n	Vill du radera de markerade listorna ({0})? Det går inte att ångra.
+comp_como	Dela som
+comp_texto	Text
+comp_pdf	PDF-fil
+listas_n	Listor: {0}
+copiar	Kopiera text
+copiado	Texten har kopierats
+erro_pdf	Det gick inte att skapa PDF-filen.
+erro	Något gick fel
+nada_exportar	Det finns inga listor att exportera.
+erro_ler	Den här filen är inte en kopia från Urnapad.
+importar_m	Listor i filen: {0}. Listor på den här enheten: {1}. Vad vill du göra?
+juntar	Slå ihop med befintliga
+substituir	Ersätt allt
+importado	Kopian har importerats
+recuperadas	Listorna har återställts från säkerhetskopian.
+sobre	Om
+frase	Dina val inför röstningen, sparade och i rätt ordning.
+o_que_faz	Det här gör Urnapad
+faz_1	Innehåller valen i ditt land och låter dig skapa egna.
+faz_2	Skriver ut på A4 och delar som PDF eller text, så att du kan ta med det på papper.
+faz_3	Sparar varje val direkt, bara på din enhet.
+atualizacao	Uppdateringar
+atu_sozinho	Uppdatera automatiskt
+atu_sozinho_m	Laddar ned den nya versionen och installerar den när du lämnar appen
+atu_procurar	Sök efter uppdatering
+atu_procurando	Söker efter en ny version…
+atu_baixando	Laddar ned version {0}: {1} %
+atu_instalando	Installerar version {0}. Appen stängs och kan sedan öppnas igen.
+atu_pronta	Version {0} är klar. Den installeras när du lämnar appen.
+atu_permitir	Version {0} har laddats ned. Tillåt att Urnapad installerar uppdateringar.
+atu_em_dia	Du har den senaste versionen.
+atu_sem_rede	Ingen internetanslutning just nu. Appen fungerar ändå.
+atu_falhou	Installationen slutfördes inte. Försök igen.
+atu_ligada	Urnapad söker själv efter nya versioner.
+atu_desligada	Automatisk uppdatering är avstängd.
+instalar	Installera
+permitir	Tillåt
+atu_feita	Urnapad har uppdaterats till {0}.
+ver_mudou	Se vad som har ändrats
+historico	Versionshistorik
+atual	Nuvarande
+versao	Version {0}
+privacidade	Integritet och information
+priv_1	Urnapad varken samlar in eller skickar det du skriver. Listorna stannar på enheten; Android kan ta med dem i säkerhetskopian för ditt Google-konto.
+priv_pais	Landet föreslås utifrån mobilnätet eller enhetens region, utan att platsen används. Du kan ändra det.
+priv_rede	Den enda internetförfrågan går till GitHub, för att se om det finns en ny version. Du kan stänga av den ovan.
+priv_2	Det här är en oberoende app utan koppling till valmyndigheter, regeringar, partier eller kandidater. Den officiella källan för varje land visas i listan.
+l_site	Urnapads webbplats
+l_priv	Integritetspolicy
+l_sugestao	Skicka ett förslag eller rapportera ett problem
+l_codigo	Kod på GitHub
+tecnicos	Teknisk information
+feito	Skapad av {0}

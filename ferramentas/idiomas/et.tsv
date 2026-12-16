@@ -1,0 +1,146 @@
+minhas	Minu valikud
+na_ordem	Hääletamise järjekorras
+pronto	Valmis hääletama?
+pronto_sub	Valige valimiste liik ja pange oma valikud kirja selles järjekorras, milles hääletate.
+criar	Uus loend
+criar_abrir	Loo ja ava
+nome_lista	Loendi nimi
+lista_n	Loend {0}
+pais	Hääletamise riik
+pais_buscar	Otsi riiki
+conferido	Valmis
+idioma	Keel
+idioma_aparelho	Sama mis seadmes
+tipo	Valimiste liik
+propria	Kohandatud
+propria_sub	Loote hääletused ise
+turno	Voor
+turno_n	{0}. voor
+votos_ordem	Hääletused järjekorras
+votos_n	Hääletused: {0}
+mudar_votos	Muuda, eemalda või lisa hääletusi
+add_voto	+ Lisa hääletus
+voto_ph	Nt kooli hoolekogu
+voto_nome	Hääletuse {0} nimi
+voto_n	Hääletus {0}
+tirar	Eemalda
+menos	Vähem
+mais	Rohkem
+como_marca	Kuidas hääletate
+f_num	Sisestan numbri
+f_nome	Valin ühe
+f_varios	Valin mitu
+f_ordem	Järjestan eelistuse järgi
+f_lista	Erakond ja eelistused
+f_sim	Jah või ei
+q_digitos	Numbrikohti: {0}
+q_max	Kuni {0}
+ph_nome	Kandidaat, erakond või nimekiri
+ph_lista	Erakond või nimekiri
+ph_pref	{0}. eelistus
+ph_escolha	Valik {0}
+sim	Jah
+nao	Ei
+subir	Liiguta üles
+descer	Liiguta alla
+a_votar	{0}. hääl
+limpar	Tühjenda
+ajustar	Kohanda hääletusi ja valimiste liiki
+ajustar_t	Kohanda loendit
+ajustar_sub	Muutke hääletusi ja hääletamisviisi. Juba kirjapandu jääb alles.
+salvar_ajustes	Salvesta muudatused
+cancelar	Tühista
+compartilhar	Jaga
+salvar	Salvesta
+imprimir	Prindi
+excluir	Kustuta
+fechar	Sule
+voltar	Tagasi
+entendi	Selge
+menu	Ava menüü
+tema	Hele või tume režiim
+r_cel_nao	Hääletamiskabiinis ei tohi telefoni kasutada.
+r_cel_sim	Telefon on hääletamiskabiinis lubatud, kuid ärge pildistage oma häält.
+r_nota_sim	Võite oma märkmed paberil kaasa võtta.
+r_nota_nao	Märkmeid ei tohi kaasa võtta: kasutage Urnapadi ainult kodus ettevalmistumiseks.
+r_confira	Küsige valimiste korraldajalt, kas telefon või märkmed on lubatud.
+r_varia	Hääletamissedel sõltub kohast. Kohandage hääletused oma sedeli järgi.
+r_sem_ficha	Me pole selle riigi valimisi veel kontrollinud. Looge hääletused oma soovi järgi.
+r_fonte	Ametlik allikas
+confira	Kontrollige alati enne oma hääle kinnitamist.
+pessoal	Isiklikud märkmed hääletamise järjekorras
+impresso	Prinditud {0}
+falta_nome	Hääletuse nimi puudub
+falta_nome_m	Kirjutage igale hääletusele nimi või eemaldage tühjad.
+nenhum_voto	Loendi loomiseks lisage vähemalt üks hääletus.
+renomear	Nimeta loend ümber
+toque_renomear	Puudutage ümbernimetamiseks
+limpar_t	Tühjenda loend
+limpar_m	Kas kustutada kõik sellesse loendisse kirjutatu? Hääletused jäävad alles.
+salva	Loend on salvestatud
+salva_m	„{0}“ on salvestatud sellesse seadmesse.
+listas	Salvestatud loendid
+so_aqui	Salvestatud ainult sellesse seadmesse
+exportar	Ekspordi koopia
+importar	Impordi koopia
+nenhuma	Salvestatud loendeid pole. Esimese loomiseks puudutage ülalolevat nuppu.
+vazia	Veel täitmata
+em_uso	KASUTUSEL
+abrir	Ava
+editando	Muutmisel
+selecionar	Vali kõik
+excluir_m	Kas kustutada „{0}“? Seda ei saa tagasi võtta.
+excluir_n	Kas kustutada valitud loendid ({0})? Seda ei saa tagasi võtta.
+comp_como	Jaga kujul
+comp_texto	Tekst
+comp_pdf	PDF-fail
+listas_n	Loendid: {0}
+copiar	Kopeeri tekst
+copiado	Tekst on kopeeritud
+erro_pdf	PDF-i loomine ebaõnnestus.
+erro	Midagi läks valesti
+nada_exportar	Eksporditavaid loendeid pole.
+erro_ler	See fail ei ole Urnapadi koopia.
+importar_m	Loendeid failis: {0}. Loendeid selles seadmes: {1}. Mida soovite teha?
+juntar	Ühenda praegustega
+substituir	Asenda kõik
+importado	Koopia on imporditud
+recuperadas	Loendid taastati varukoopiast.
+sobre	Teave
+frase	Teie valikud hääletamiseks, salvestatud ja õiges järjekorras.
+o_que_faz	Mida Urnapad teeb
+faz_1	Sisaldab teie riigi valimisi ja võimaldab luua ka enda omi.
+faz_2	Prindib A4-le ja jagab PDF-i või tekstina, et saaksite selle paberil kaasa võtta.
+faz_3	Salvestab iga valiku kohe, ainult teie seadmesse.
+atualizacao	Värskendused
+atu_sozinho	Värskenda automaatselt
+atu_sozinho_m	Laadib uue versiooni alla ja installib selle, kui rakendusest väljute
+atu_procurar	Otsi värskendusi
+atu_procurando	Uue versiooni otsimine…
+atu_baixando	Versiooni {0} allalaadimine: {1}%
+atu_instalando	Versiooni {0} installimine. Rakendus sulgub ja selle saab seejärel uuesti avada.
+atu_pronta	Versioon {0} on valmis. See installitakse, kui rakendusest väljute.
+atu_permitir	Versioon {0} on alla laaditud. Lubage Urnapadil värskendusi installida.
+atu_em_dia	Teil on uusim versioon.
+atu_sem_rede	Praegu pole internetiühendust. Rakendus töötab edasi.
+atu_falhou	Installimine jäi pooleli. Proovige uuesti.
+atu_ligada	Urnapad kontrollib uusi versioone ise.
+atu_desligada	Automaatne värskendamine on välja lülitatud.
+instalar	Installi
+permitir	Luba
+atu_feita	Urnapad värskendati versioonile {0}.
+ver_mudou	Vaata, mis muutus
+historico	Versiooniajalugu
+atual	Praegune
+versao	Versioon {0}
+privacidade	Privaatsus ja teave
+priv_1	Urnapad ei kogu ega saada seda, mida kirja panete. Loendid jäävad seadmesse; Android võib need lisada teie Google’i konto varukoopiasse.
+priv_pais	Riiki soovitatakse mobiilivõrgu või seadme piirkonna järgi, asukohta kasutamata. Saate seda muuta.
+priv_rede	Ainus internetipäring tehakse GitHubi, et kontrollida, kas on uus versioon. Saate selle ülal välja lülitada.
+priv_2	See on sõltumatu rakendus, mis ei ole seotud valimiste korraldajate, valitsuste, erakondade ega kandidaatidega. Iga riigi ametlik allikas on loendis näha.
+l_site	Urnapadi veebisait
+l_priv	Privaatsuseeskirjad
+l_sugestao	Saada ettepanek või teata probleemist
+l_codigo	Kood GitHubis
+tecnicos	Tehnilised üksikasjad
+feito	Autor: {0}

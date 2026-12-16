@@ -1,0 +1,146 @@
+minhas	Meine Auswahl
+na_ordem	In der Reihenfolge der Wahl
+pronto	Bereit zum Wählen?
+pronto_sub	Wähle die Art der Wahl und notiere deine Auswahl in der Reihenfolge, in der du abstimmst.
+criar	Neue Liste
+criar_abrir	Erstellen und öffnen
+nome_lista	Name der Liste
+lista_n	Liste {0}
+pais	Land der Wahl
+pais_buscar	Land suchen
+conferido	Einsatzbereit
+idioma	Sprache
+idioma_aparelho	Wie auf dem Gerät
+tipo	Art der Wahl
+propria	Eigene
+propria_sub	Du legst die Stimmen selbst an
+turno	Wahlgang
+turno_n	{0}. Wahlgang
+votos_ordem	Stimmen, in der Reihenfolge der Wahl
+votos_n	Stimmen: {0}
+mudar_votos	Stimmen ändern, entfernen oder hinzufügen
+add_voto	+ Stimme hinzufügen
+voto_ph	Z. B. Ortsbeirat
+voto_nome	Bezeichnung von Stimme {0}
+voto_n	Stimme {0}
+tirar	Entfernen
+menos	Weniger
+mais	Mehr
+como_marca	So wählst du
+f_num	Ich gebe eine Nummer ein
+f_nome	Ich wähle eine Option
+f_varios	Ich wähle mehrere
+f_ordem	Ich ordne nach Präferenz
+f_lista	Partei und Vorzugsstimmen
+f_sim	Ja oder Nein
+q_digitos	Ziffern: {0}
+q_max	Bis zu {0}
+ph_nome	Kandidat, Partei oder Liste
+ph_lista	Partei oder Liste
+ph_pref	Präferenz {0}
+ph_escolha	Auswahl {0}
+sim	Ja
+nao	Nein
+subir	Nach oben
+descer	Nach unten
+a_votar	Stimme {0}
+limpar	Leeren
+ajustar	Stimmen und Art der Wahl anpassen
+ajustar_t	Liste anpassen
+ajustar_sub	Ändere die Stimmen und die Art der Stimmabgabe. Deine Notizen bleiben erhalten.
+salvar_ajustes	Änderungen speichern
+cancelar	Abbrechen
+compartilhar	Teilen
+salvar	Speichern
+imprimir	Drucken
+excluir	Löschen
+fechar	Schließen
+voltar	Zurück
+entendi	OK
+menu	Menü öffnen
+tema	Helles oder dunkles Design
+r_cel_nao	In der Wahlkabine darf das Handy nicht benutzt werden.
+r_cel_sim	Das Handy ist in der Wahlkabine erlaubt, aber fotografiere deine Stimmabgabe nicht.
+r_nota_sim	Du darfst deine Notizen auf Papier mitnehmen.
+r_nota_nao	Notizen sind nicht erlaubt: Nutze Urnapad nur zur Vorbereitung zu Hause.
+r_confira	Frage bei der Wahlbehörde nach, ob Handy oder Notizen erlaubt sind.
+r_varia	Der Stimmzettel ist je nach Ort anders. Passe die Stimmen an deinen an.
+r_sem_ficha	Die Wahlen dieses Landes haben wir noch nicht geprüft. Lege die Stimmen selbst an.
+r_fonte	Offizielle Quelle
+confira	Prüfe immer alles, bevor du deine Stimme abgibst.
+pessoal	Persönliche Notiz, in der Reihenfolge der Wahl
+impresso	Gedruckt am {0}
+falta_nome	Eine Stimme hat keine Bezeichnung
+falta_nome_m	Gib jeder Stimme eine Bezeichnung oder entferne die leeren.
+nenhum_voto	Füge mindestens eine Stimme hinzu, um die Liste zu erstellen.
+renomear	Liste umbenennen
+toque_renomear	Zum Umbenennen tippen
+limpar_t	Liste leeren
+limpar_m	Alle Notizen in dieser Liste löschen? Die Stimmen bleiben erhalten.
+salva	Liste gespeichert
+salva_m	„{0}“ ist auf diesem Gerät gespeichert.
+listas	Gespeicherte Listen
+so_aqui	Nur auf diesem Gerät gespeichert
+exportar	Kopie exportieren
+importar	Kopie importieren
+nenhuma	Keine gespeicherten Listen. Tippe oben auf die Schaltfläche, um die erste zu erstellen.
+vazia	Noch nicht ausgefüllt
+em_uso	AKTIV
+abrir	Öffnen
+editando	Geöffnet
+selecionar	Alle auswählen
+excluir_m	„{0}“ löschen? Das kann nicht rückgängig gemacht werden.
+excluir_n	Ausgewählte Listen ({0}) löschen? Das kann nicht rückgängig gemacht werden.
+comp_como	Teilen als
+comp_texto	Text
+comp_pdf	PDF-Datei
+listas_n	Listen: {0}
+copiar	Text kopieren
+copiado	Text kopiert
+erro_pdf	Die PDF-Datei konnte nicht erstellt werden.
+erro	Etwas ist schiefgelaufen
+nada_exportar	Keine Listen zum Exportieren.
+erro_ler	Diese Datei ist keine Urnapad-Kopie.
+importar_m	Listen in der Datei: {0}. Listen auf diesem Gerät: {1}. Was möchtest du tun?
+juntar	Mit aktuellen zusammenführen
+substituir	Alles ersetzen
+importado	Kopie importiert
+recuperadas	Listen aus der Sicherungskopie wiederhergestellt.
+sobre	Über die App
+frase	Deine Auswahl für die Wahl, gespeichert und in der richtigen Reihenfolge.
+o_que_faz	Was Urnapad macht
+faz_1	Enthält die Wahlen deines Landes und nimmt auch eigene auf.
+faz_2	Druckt auf A4 und teilt als PDF oder Text, damit du alles auf Papier mitnehmen kannst.
+faz_3	Speichert jede Auswahl sofort, nur auf deinem Gerät.
+atualizacao	Updates
+atu_sozinho	Automatisch aktualisieren
+atu_sozinho_m	Lädt die neue Version herunter und installiert sie, wenn du die App verlässt
+atu_procurar	Nach Updates suchen
+atu_procurando	Neue Version wird gesucht…
+atu_baixando	Version {0} wird heruntergeladen: {1} %
+atu_instalando	Version {0} wird installiert. Die App wird geschlossen und kann danach wieder geöffnet werden.
+atu_pronta	Version {0} ist bereit. Sie wird installiert, wenn du die App verlässt.
+atu_permitir	Version {0} heruntergeladen. Erlaube Urnapad, Updates zu installieren.
+atu_em_dia	Du hast die neueste Version.
+atu_sem_rede	Gerade keine Internetverbindung. Die App funktioniert weiterhin.
+atu_falhou	Die Installation wurde nicht abgeschlossen. Versuche es noch einmal.
+atu_ligada	Urnapad sucht selbst nach neuen Versionen.
+atu_desligada	Automatische Updates sind deaktiviert.
+instalar	Installieren
+permitir	Zulassen
+atu_feita	Urnapad wurde auf Version {0} aktualisiert.
+ver_mudou	Änderungen ansehen
+historico	Versionsverlauf
+atual	Aktuell
+versao	Version {0}
+privacidade	Datenschutz und Hinweis
+priv_1	Urnapad erfasst und sendet deine Notizen nicht. Die Listen bleiben auf dem Gerät; Android kann sie in die Sicherung deines Google-Kontos aufnehmen.
+priv_pais	Das Land wird anhand des Mobilfunknetzes oder der Region des Geräts vorgeschlagen, ohne den Standort zu verwenden. Du kannst es ändern.
+priv_rede	Die einzige Internetanfrage geht an GitHub, um nach einer neuen Version zu suchen. Du kannst sie oben deaktivieren.
+priv_2	Diese App ist unabhängig und steht in keiner Verbindung zu Wahlbehörden, Regierungen, Parteien oder Kandidaten. Die offizielle Quelle jedes Landes steht in der Liste.
+l_site	Urnapad-Website
+l_priv	Datenschutzerklärung
+l_sugestao	Vorschlag oder Problem senden
+l_codigo	Code auf GitHub
+tecnicos	Technische Details
+feito	Erstellt von {0}
