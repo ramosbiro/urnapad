@@ -1,0 +1,134 @@
+{
+ "c": "NL",
+ "idiomas": [
+  "nl"
+ ],
+ "tipos": [
+  {
+   "id": "tweede_kamer",
+   "nome": {
+    "en": "House of Representatives",
+    "nl": "Tweede Kamerverkiezing"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "tweede_kamer",
+     "oficio": "camara",
+     "nome": {
+      "en": "House of Representatives",
+      "nl": "Tweede Kamer"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "provinciale_staten",
+   "nome": {
+    "en": "Provincial",
+    "nl": "Provinciale Statenverkiezingen"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "provinciale_staten",
+     "oficio": "assembleia",
+     "nome": {
+      "en": "Provincial Council",
+      "nl": "Provinciale Staten"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "waterschappen",
+   "nome": {
+    "en": "Water authorities",
+    "nl": "Waterschapsverkiezingen"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "waterschap",
+     "oficio": "outro",
+     "nome": {
+      "en": "Water authority board",
+      "nl": "Algemeen bestuur waterschap"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "gemeenteraad",
+   "nome": {
+    "en": "Municipal",
+    "nl": "Gemeenteraadsverkiezingen"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "gemeenteraad",
+     "oficio": "vereador",
+     "nome": {
+      "en": "Municipal Council",
+      "nl": "Gemeenteraad"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "europees_parlement",
+   "nome": {
+    "en": "European Parliament",
+    "nl": "Europees Parlementsverkiezing"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "europees_parlement",
+     "oficio": "parlamento_europeu",
+     "nome": {
+      "en": "European Parliament",
+      "nl": "Europees Parlement"
+     },
+     "voto": "nome"
+    }
+   ]
+  }
+ ],
+ "varia": true,
+ "celular": "nao_definido",
+ "anotacao": "nao_definido",
+ "regra": "O eleitor pode usar a câmera do celular e tirar foto de si com a cédula na cabine, desde que respeite o sigilo e não atrapalhe os outros; ninguém pode ser obrigado a isso, e não foi achada regra oficial sobre papel de anotação.",
+ "fontes": [
+  {
+   "o": "autoridade eleitoral",
+   "url": "https://www.kiesraad.nl/"
+  },
+  {
+   "o": "o que pode e não pode na cabine (governo)",
+   "url": "https://www.rijksoverheid.nl/vraag-en-antwoord/verkiezingen/wat-mag-er-wel-en-niet-in-het-stemhokje"
+  },
+  {
+   "o": "foto com a cédula preenchida: Kiesraad, municipais 2026",
+   "url": "https://www.kiesraad.nl/vraag-en-antwoord/gr26-veelgestelde-vragen-kiezers/gr26-veelgestelde-vragen-kiezers"
+  },
+  {
+   "o": "eleições existentes (Kiesraad)",
+   "url": "https://www.kiesraad.nl/verkiezingen"
+  },
+  {
+   "o": "lei do referendo nacional revogada",
+   "url": "https://www.kiesraad.nl/verkiezingen/raadgevend-referendum"
+  },
+  {
+   "o": "teste da cédula menor com número do candidato",
+   "url": "https://zoek.officielebekendmakingen.nl/blg-1259238.pdf"
+  }
+ ],
+ "duvidas": "'Permitido' se apoia na autorização oficial da foto na cabine; não há frase oficial sobre consultar uma lista no celular ou levar papel. Cada voto é em um só candidato, dentro da lista de um partido. Em 2026, 11 municípios testaram uma cédula menor em que se marca o partido e o NÚMERO do candidato (experimento temporário, sem adoção nacional confirmada). O Senado (Eerste Kamer) é indireto. No Caribe holandês (Bonaire, Santo Eustáquio e Saba) elegem-se conselho da ilha e colégio eleitoral, fora da ficha. Alguns municípios têm conselhos de bairro. A lei do referendo consultivo nacional foi revogada (Kiesraad); referendos locais dependem do município. Províncias e autoridades de água costumam votar no mesmo dia, ordem não oficial."
+}

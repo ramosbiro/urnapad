@@ -1,0 +1,264 @@
+{
+ "c": "GB",
+ "idiomas": [
+  "en"
+ ],
+ "tipos": [
+  {
+   "id": "uk_parliament",
+   "nome": {
+    "en": "UK Parliament"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "mp",
+     "oficio": "camara",
+     "nome": {
+      "en": "Member of Parliament"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "scottish_parliament",
+   "nome": {
+    "en": "Scottish Parliament"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "msp_constituency",
+     "oficio": "assembleia",
+     "nome": {
+      "en": "Constituency Member"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "msp_region",
+     "oficio": "assembleia",
+     "nome": {
+      "en": "Regional list"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "senedd",
+   "nome": {
+    "en": "Senedd (Welsh Parliament)"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "ms",
+     "oficio": "assembleia",
+     "nome": {
+      "en": "Senedd: party or independent"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "ni_assembly",
+   "nome": {
+    "en": "Northern Ireland Assembly"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "mla",
+     "oficio": "assembleia",
+     "nome": {
+      "en": "Member of the Legislative Assembly"
+     },
+     "voto": "ordem",
+     "max": 12
+    }
+   ]
+  },
+  {
+   "id": "council_england_wales",
+   "nome": {
+    "en": "Local council (England and Wales)"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "councillor",
+     "oficio": "vereador",
+     "nome": {
+      "en": "Councillor"
+     },
+     "voto": "varios",
+     "max": 3
+    }
+   ]
+  },
+  {
+   "id": "council_scotland",
+   "nome": {
+    "en": "Local council (Scotland)"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "councillor_scotland",
+     "oficio": "vereador",
+     "nome": {
+      "en": "Councillor"
+     },
+     "voto": "ordem",
+     "max": 12
+    }
+   ]
+  },
+  {
+   "id": "council_ni",
+   "nome": {
+    "en": "Local council (Northern Ireland)"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "councillor_ni",
+     "oficio": "vereador",
+     "nome": {
+      "en": "Councillor"
+     },
+     "voto": "ordem",
+     "max": 12
+    }
+   ]
+  },
+  {
+   "id": "mayor",
+   "nome": {
+    "en": "Mayor (England)"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "mayor",
+     "oficio": "prefeito",
+     "nome": {
+      "en": "Mayor"
+     },
+     "voto": "ordem",
+     "max": 2
+    }
+   ]
+  },
+  {
+   "id": "london_assembly",
+   "nome": {
+    "en": "London Assembly"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "london_constituency",
+     "oficio": "assembleia",
+     "nome": {
+      "en": "Constituency Member"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "london_wide",
+     "oficio": "assembleia",
+     "nome": {
+      "en": "London-wide Member"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "pcc",
+   "nome": {
+    "en": "Police and Crime Commissioner"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "pcc",
+     "oficio": "outro",
+     "nome": {
+      "en": "Police and Crime Commissioner"
+     },
+     "voto": "ordem",
+     "max": 2
+    }
+   ]
+  },
+  {
+   "id": "referendum",
+   "nome": {
+    "en": "Referendum"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "referendum",
+     "oficio": "referendo",
+     "nome": {
+      "en": "Referendum question"
+     },
+     "voto": "sim"
+    }
+   ]
+  }
+ ],
+ "varia": true,
+ "celular": "nao_definido",
+ "anotacao": "nao_definido",
+ "regra": "A Electoral Commission orienta a não permitir fotos dentro do local de votação, mas aceita o celular na cabine como lupa, leitor de texto ou lanterna para quem precisa; não foi achada regra oficial sobre papel de anotação.",
+ "fontes": [
+  {
+   "o": "autoridade eleitoral",
+   "url": "https://www.electoralcommission.org.uk/"
+  },
+  {
+   "o": "fotos no local de votação",
+   "url": "https://www.electoralcommission.org.uk/guidance-local-returning-officers-administering-a-police-and-crime-commissioner-election-england-and/polling-station-voting/information-voters/taking-selfies-polling-stations"
+  },
+  {
+   "o": "celular na cabine como recurso de acessibilidade",
+   "url": "https://www.electoralcommission.org.uk/voting-and-elections/ways-vote/accessibility-polling-stations"
+  },
+  {
+   "o": "manual das mesas, Senedd 2026 (aplicativos de leitura no celular)",
+   "url": "https://www.electoralcommission.org.uk/sites/default/files/2026-02/Polling%20Station%20Handbook%20Senedd%202026.pdf"
+  },
+  {
+   "o": "Senedd: um voto em lista fechada desde 2026",
+   "url": "https://www.electoralcommission.org.uk/media-centre/post-poll-statement-may-2026"
+  },
+  {
+   "o": "tipos de eleição",
+   "url": "https://www.electoralcommission.org.uk/voting-and-elections/how-elections-work/types-elections"
+  },
+  {
+   "o": "conselhos locais da Inglaterra e de Gales",
+   "url": "https://www.gov.uk/elections-in-the-uk/local-government"
+  },
+  {
+   "o": "Irlanda do Norte: Assembleia e conselhos por STV (2027)",
+   "url": "https://www.eoni.org.uk/elections/combined-northern-ireland-assembly-and-local-council-elections-2027/"
+  },
+  {
+   "o": "prefeitos e PCC: volta do voto suplementar (lei de 2026, s. 63)",
+   "url": "https://www.legislation.gov.uk/ukpga/2026/23/contents"
+  },
+  {
+   "o": "prefeitos de autoridades combinadas: ordem em vigor desde 18/06/2026",
+   "url": "https://www.legislation.gov.uk/uksi/2026/652/made"
+  }
+ ],
+ "duvidas": "Os sites da Electoral Commission (páginas) e legislation.gov.uk recusaram a leitura automática: essas regras foram vistas no resumo da busca; o manual do Senedd foi lido inteiro. Prefeitos: 1ª e 2ª escolha já valeram em Manchester em 30/07/2026; para Londres e prefeitos de um só município a lei manda o mesmo, mas a norma de execução não foi localizada. PCC: mesma lei; o governo anunciou a extinção do cargo em 2028, não confirmada aqui em fonte oficial. Conselhos da Inglaterra e de Gales: a cédula diz em quantos votar; 3 é o caso comum de distrito com várias vagas, não um limite legal. Ordem por preferência: 12 é só o teto de anotação. Na Irlanda do Norte, em 2027, Assembleia (cédula branca) e conselho (amarela) são no mesmo dia. Conselhos de paróquia e comunidade ficaram fora. O Representation of the People Bill (voto aos 16) ainda tramitava em novembro de 2026."
+}

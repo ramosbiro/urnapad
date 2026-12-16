@@ -1,0 +1,135 @@
+{
+ "c": "GR",
+ "idiomas": [
+  "el"
+ ],
+ "tipos": [
+  {
+   "id": "parlamento",
+   "nome": {
+    "en": "Parliamentary election",
+    "el": "Βουλευτικές εκλογές"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "deputado",
+     "oficio": "camara",
+     "nome": {
+      "en": "Member of the Hellenic Parliament",
+      "el": "Βουλευτής"
+     },
+     "voto": "lista",
+     "max": 4
+    }
+   ]
+  },
+  {
+   "id": "local",
+   "nome": {
+    "en": "Municipal and regional elections",
+    "el": "Δημοτικές και περιφερειακές εκλογές"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "prefeito",
+     "oficio": "prefeito",
+     "nome": {
+      "en": "Mayor",
+      "el": "Δήμαρχος"
+     },
+     "voto": "ordem",
+     "max": 2
+    },
+    {
+     "id": "conselho",
+     "oficio": "vereador",
+     "nome": {
+      "en": "Municipal council",
+      "el": "Δημοτικό συμβούλιο"
+     },
+     "voto": "lista",
+     "max": 4
+    },
+    {
+     "id": "comunidade",
+     "oficio": "distrito",
+     "nome": {
+      "en": "Municipal community council",
+      "el": "Συμβούλιο δημοτικής κοινότητας"
+     },
+     "voto": "lista",
+     "max": 2
+    },
+    {
+     "id": "governador",
+     "oficio": "governador",
+     "nome": {
+      "en": "Regional governor",
+      "el": "Περιφερειάρχης"
+     },
+     "voto": "ordem",
+     "max": 2
+    },
+    {
+     "id": "conselho_regional",
+     "oficio": "assembleia",
+     "nome": {
+      "en": "Regional council",
+      "el": "Περιφερειακό συμβούλιο"
+     },
+     "voto": "lista",
+     "max": 4
+    }
+   ]
+  },
+  {
+   "id": "europeia",
+   "nome": {
+    "en": "European Parliament election",
+    "el": "Ευρωεκλογές"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "eurodeputado",
+     "oficio": "parlamento_europeu",
+     "nome": {
+      "en": "Member of the European Parliament",
+      "el": "Ευρωβουλευτής"
+     },
+     "voto": "lista",
+     "max": 4
+    }
+   ]
+  }
+ ],
+ "varia": true,
+ "celular": "nao_definido",
+ "anotacao": "nao_definido",
+ "regra": "Escolhe-se a cédula de uma lista e marcam-se cruzes ao lado dos candidatos, com caneta azul ou preta; nas locais, a Lei 5314/2026 acabou com o segundo turno e criou um voto alternativo (opcional) em outra lista. Não foi achada regra oficial sobre celular ou anotação na cabine.",
+ "fontes": [
+  {
+   "o": "autoridade eleitoral",
+   "url": "https://www.ypes.gr/"
+  },
+  {
+   "o": "locais: Lei 5314/2026 (Diário Oficial A 103, 29/06/2026), arts. 31, 32, 52, 54, 56 e 57",
+   "url": "https://www.taxheaven.gr/attachment/36279"
+  },
+  {
+   "o": "europeia: até 4 cruzes, Lei 4255/2014 art. 4 (circular 311 do Ministério do Interior, 2024)",
+   "url": "https://news.uoc.gr/news/2024/11-04/%CE%95%CE%93%CE%9A%CE%A5%CE%9A%CE%9B%CE%99%CE%9F%CE%A3_311_%CE%95%CE%A5%CE%A1%CE%A9%CE%95%CE%9A%CE%9B%CE%9F%CE%93%CE%95%CE%A3.pdf"
+  },
+  {
+   "o": "parlamento: 1 a 4 cruzes conforme as cadeiras (circular do ministério reproduzida na imprensa)",
+   "url": "https://www.in.gr/2023/05/21/greece/ekloges-2023-mexri-posous-stayrous-mporeite-na-valete-sto-psifodeltio/"
+  },
+  {
+   "o": "parlamento: Decreto Presidencial 26/2012, art. 72 (não abriu na pesquisa)",
+   "url": "https://www.hellenicparliament.gr/UserFiles/f3c70a23-7696-49db-9148-f24dce6a27c8/PD%2026-2012.pdf"
+  }
+ ],
+ "duvidas": "Celular e anotação: nada encontrado em fonte oficial. Os sites do ministério e do parlamento recusaram a leitura; as cruzes na eleição nacional (1 até 3 cadeiras, 2 de 4 a 7, 3 de 8 a 12, 4 acima disso) vêm de circular oficial citada na imprensa. Se houver nova eleição nacional em menos de 18 meses, a lista é fechada, sem cruzes. Locais: 'ordem' 1 = lista escolhida, 2 = voto alternativo, que só existe com 3 ou mais listas; prefeito, conselho e comunidade ficam na mesma cédula, e governador e conselho regional em outra. Conselho municipal: até 3 cruzes, ou 4 se tiver 25 ou mais membros; comunidade até 2 (1 nas de até 300 habitantes); regional 1 a 4. A Lei 5354/2026 alterou depois a 5314; pelos títulos, só em artigos financeiros. Cédula de referendo não conferida."
+}

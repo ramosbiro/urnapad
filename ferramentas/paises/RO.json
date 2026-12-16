@@ -1,0 +1,152 @@
+{
+ "c": "RO",
+ "idiomas": [
+  "ro"
+ ],
+ "tipos": [
+  {
+   "id": "parlamento",
+   "nome": {
+    "en": "Parliamentary election",
+    "ro": "Alegeri parlamentare"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "camara",
+     "oficio": "camara",
+     "nome": {
+      "en": "Chamber of Deputies",
+      "ro": "Camera Deputaților"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "senado",
+     "oficio": "senado",
+     "nome": {
+      "en": "Senate",
+      "ro": "Senat"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "presidente",
+   "nome": {
+    "en": "Presidential election",
+    "ro": "Alegeri prezidențiale"
+   },
+   "turnos": 2,
+   "cargos": [
+    {
+     "id": "presidente",
+     "oficio": "presidente",
+     "nome": {
+      "en": "President of Romania",
+      "ro": "Președintele României"
+     },
+     "voto": "nome",
+     "segundo": true
+    }
+   ]
+  },
+  {
+   "id": "local",
+   "nome": {
+    "en": "Local elections",
+    "ro": "Alegeri locale"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "prefeito",
+     "oficio": "prefeito",
+     "nome": {
+      "en": "Mayor",
+      "ro": "Primar"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "conselho_local",
+     "oficio": "vereador",
+     "nome": {
+      "en": "Local council",
+      "ro": "Consiliul local"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "presidente_condado",
+     "oficio": "governador",
+     "nome": {
+      "en": "County council president",
+      "ro": "Președintele consiliului județean"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "conselho_condado",
+     "oficio": "assembleia",
+     "nome": {
+      "en": "County council",
+      "ro": "Consiliul județean"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "europeia",
+   "nome": {
+    "en": "European Parliament election",
+    "ro": "Alegeri europarlamentare"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "eurodeputado",
+     "oficio": "parlamento_europeu",
+     "nome": {
+      "en": "European Parliament",
+      "ro": "Parlamentul European"
+     },
+     "voto": "nome"
+    }
+   ]
+  }
+ ],
+ "varia": true,
+ "celular": "nao_definido",
+ "anotacao": "nao_definido",
+ "regra": "Vota-se com o carimbo VOTAT sobre a lista ou o nome do candidato, sozinho na cabine; fotografar ou filmar a cédula por qualquer meio durante o voto é contravenção com multa, mas as fontes oficiais lidas não proíbem em si levar o celular ou um papel.",
+ "fontes": [
+  {
+   "o": "autoridade eleitoral",
+   "url": "https://www.roaep.ro/"
+  },
+  {
+   "o": "locais e europeia 2024: as 5 cédulas, carimbo, proibição de fotografar ou filmar (instrução oficial, Prefeitura de Vrancea)",
+   "url": "https://vn.prefectura.mai.gov.ro/wp-content/uploads/sites/14/2024/06/Vrancea-PRESEDINTI-SECTII-DE-VOTARE-FINAL.pdf"
+  },
+  {
+   "o": "parlamento 2024: guia das mesas, aviso da proibição de fotografar a cédula",
+   "url": "https://db.prefectura.mai.gov.ro/wp-content/uploads/sites/43/2024/11/Ghid_20Birouri_20Electorale.pdf"
+  },
+  {
+   "o": "parlamento: Lei 208/2015",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/170037"
+  },
+  {
+   "o": "presidente 2025: comunicado 52CP do Birou Electoral Central sobre fotografar a cédula",
+   "url": "https://prezidentiale2025.bec.ro/comunicate/comunicate-ale-biroului-electoral-central/"
+  },
+  {
+   "o": "locais parciais 2025: guia das mesas, voto na cabine",
+   "url": "https://comunamihaieminescu.ro/wp-content/uploads/2025/12/2025_Ghid-BESV-alegeri-partiale-locale_2511_251202_091024.pdf"
+  }
+ ],
+ "duvidas": "Levar o celular à cabine: só há declaração do presidente da AEP na imprensa de que é permitido; não achada em documento oficial, por isso nao_definido. Anotação em papel: nada encontrado. Os textos no legislatie.just.ro e no site do BEC não abriram diretamente (vistos pelo resumo da busca). Prefeitos em turno único conforme a Lei 115/2015; havia em 2025 projetos para dois turnos, sem sinal de aprovação encontrado. Em Bucareste as quatro cédulas são prefeito geral, conselho geral, prefeito de setor e conselho de setor. A ordem dos cargos é a da instrução de 2024, não obrigatória. Cédula de referendo não conferida."
+}

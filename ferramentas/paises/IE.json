@@ -1,0 +1,146 @@
+{
+ "c": "IE",
+ "idiomas": [
+  "en"
+ ],
+ "tipos": [
+  {
+   "id": "general",
+   "nome": {
+    "en": "General (Dáil)"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "td",
+     "oficio": "camara",
+     "nome": {
+      "en": "Member of the Dáil (TD)"
+     },
+     "voto": "ordem",
+     "max": 12
+    }
+   ]
+  },
+  {
+   "id": "presidential",
+   "nome": {
+    "en": "Presidential"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "president",
+     "oficio": "presidente",
+     "nome": {
+      "en": "President of Ireland"
+     },
+     "voto": "ordem",
+     "max": 12
+    }
+   ]
+  },
+  {
+   "id": "local",
+   "nome": {
+    "en": "Local"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "councillor",
+     "oficio": "vereador",
+     "nome": {
+      "en": "Councillor"
+     },
+     "voto": "ordem",
+     "max": 12
+    }
+   ]
+  },
+  {
+   "id": "limerick_mayor",
+   "nome": {
+    "en": "Mayor of Limerick"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "mayor_limerick",
+     "oficio": "prefeito",
+     "nome": {
+      "en": "Mayor of Limerick"
+     },
+     "voto": "ordem",
+     "max": 12
+    }
+   ]
+  },
+  {
+   "id": "european",
+   "nome": {
+    "en": "European Parliament"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "mep",
+     "oficio": "parlamento_europeu",
+     "nome": {
+      "en": "Member of the European Parliament"
+     },
+     "voto": "ordem",
+     "max": 12
+    }
+   ]
+  },
+  {
+   "id": "referendum",
+   "nome": {
+    "en": "Referendum"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "referendum",
+     "oficio": "referendo",
+     "nome": {
+      "en": "Referendum question"
+     },
+     "voto": "sim"
+    }
+   ]
+  }
+ ],
+ "varia": true,
+ "celular": "nao_definido",
+ "anotacao": "nao_definido",
+ "regra": "O governo diz que a lei não proíbe expressamente fotografias, mas que fotos da cédula ou 'selfies' não são permitidas nos locais de votação; não há regra oficial achada sobre só consultar o celular ou levar papel.",
+ "fontes": [
+  {
+   "o": "autoridade eleitoral",
+   "url": "https://www.electoralcommission.ie/"
+  },
+  {
+   "o": "fotos e selfies no local de votação",
+   "url": "https://www.gov.ie/en/publication/a7cc7-dail-election-voters/"
+  },
+  {
+   "o": "como marcar 1, 2, 3 na cédula",
+   "url": "https://electoralcommission.ie/?p=6648"
+  },
+  {
+   "o": "voto por ordem de preferência: Dáil, local, europeia e presidencial",
+   "url": "https://www.citizensinformation.ie/en/government-in-ireland/elections-and-referenda/voting/proportional-representation/"
+  },
+  {
+   "o": "prefeito de Limerick eleito pelo voto direto",
+   "url": "https://www.electoralcommission.ie/limerick-directly-elected-mayor/"
+  },
+  {
+   "o": "Údarás na Gaeltachta: lei de 2026",
+   "url": "https://www.oireachtas.ie/en/bills/bill/2024/56"
+  }
+ ],
+ "duvidas": "Sem fonte oficial sobre levar anotação em papel nem sobre ter o celular na mão sem fotografar (a imprensa repete a orientação de guardá-lo). O limite de 12 é só o teto de anotação: pode-se ordenar todos os candidatos. O Senado (Seanad) é indireto, salvo as cadeiras universitárias, votadas só por graduados, e ficou fora. Uma lei de 2026 traz de volta a eleição direta da Údarás na Gaeltachta (só na Gaeltacht, prevista para 2027); a entrada em vigor não foi confirmada, por isso não entrou."
+}

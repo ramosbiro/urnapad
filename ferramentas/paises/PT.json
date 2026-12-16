@@ -1,0 +1,172 @@
+{
+ "c": "PT",
+ "idiomas": [
+  "pt"
+ ],
+ "tipos": [
+  {
+   "id": "presidencial",
+   "nome": {
+    "en": "Presidential",
+    "pt": "Eleição do Presidente da República"
+   },
+   "turnos": 2,
+   "cargos": [
+    {
+     "id": "presidente",
+     "oficio": "presidente",
+     "nome": {
+      "en": "President of the Republic",
+      "pt": "Presidente da República"
+     },
+     "voto": "nome",
+     "segundo": true
+    }
+   ]
+  },
+  {
+   "id": "legislativas",
+   "nome": {
+    "en": "Parliamentary",
+    "pt": "Eleições Legislativas"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "assembleia_republica",
+     "oficio": "camara",
+     "nome": {
+      "en": "Assembly of the Republic",
+      "pt": "Assembleia da República"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "regionais",
+   "nome": {
+    "en": "Regional (Azores and Madeira)",
+    "pt": "Regionais (Açores e Madeira)"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "assembleia_regional",
+     "oficio": "assembleia",
+     "nome": {
+      "en": "Regional Legislative Assembly",
+      "pt": "Assembleia Legislativa Regional"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "autarquicas",
+   "nome": {
+    "en": "Local",
+    "pt": "Eleições Autárquicas"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "camara_municipal",
+     "oficio": "prefeito",
+     "nome": {
+      "en": "Municipal Council (executive)",
+      "pt": "Câmara Municipal"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "assembleia_municipal",
+     "oficio": "vereador",
+     "nome": {
+      "en": "Municipal Assembly",
+      "pt": "Assembleia Municipal"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "assembleia_freguesia",
+     "oficio": "distrito",
+     "nome": {
+      "en": "Parish Assembly",
+      "pt": "Assembleia de Freguesia"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "europeias",
+   "nome": {
+    "en": "European Parliament",
+    "pt": "Eleições Europeias"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "parlamento_europeu",
+     "oficio": "parlamento_europeu",
+     "nome": {
+      "en": "European Parliament",
+      "pt": "Parlamento Europeu"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "referendo",
+   "nome": {
+    "en": "Referendum",
+    "pt": "Referendo"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "referendo",
+     "oficio": "referendo",
+     "nome": {
+      "en": "Referendum question",
+      "pt": "Pergunta do referendo"
+     },
+     "voto": "sim"
+    }
+   ]
+  }
+ ],
+ "varia": false,
+ "celular": "nao_definido",
+ "anotacao": "nao_definido",
+ "regra": "A CNE diz que a mesa não pode reter o telemóvel do eleitor (salvo quem se identifica pela aplicação id.gov.pt, que o deixa na mesa enquanto vota); a lei exige que o voto fique secreto e não foi achada regra oficial sobre usar telemóvel ou levar papel na câmara de voto.",
+ "fontes": [
+  {
+   "o": "autoridade eleitoral",
+   "url": "https://www.cne.pt/"
+  },
+  {
+   "o": "três boletins autárquicos e suas cores; cruz no quadrado",
+   "url": "https://www.cne.pt/faq2/108/5"
+  },
+  {
+   "o": "eleição do Presidente: como assinalar o voto",
+   "url": "https://www.cne.pt/faq2/108/2"
+  },
+  {
+   "o": "segundo turno presidencial e referendo de sim ou não: Constituição, arts. 126 e 115",
+   "url": "https://www.parlamento.pt/Legislacao/Paginas/ConstituicaoRepublicaPortuguesa.aspx"
+  },
+  {
+   "o": "eleição da Assembleia da República e modo de votar",
+   "url": "https://www.cne.pt/sites/default/files/dl/eleicoes/2024_ar/docs_apoio/2024_ar_caderno-apoio.pdf"
+  },
+  {
+   "o": "telemóvel: deliberação da CNE de 12-10-2025 (caderno do dia da eleição, 2026)",
+   "url": "https://www.cne.pt/sites/default/files/dl/eleicoes/2025_2029_al_int/2026_al_int_caderno-esclarecimentos-dia-da-eleicao.pdf"
+  }
+ ],
+ "duvidas": "Não há fonte oficial achada que proíba ou autorize expressamente fotografar o boletim, consultar o telemóvel ou levar papel na câmara de voto. A ordem dos três boletins autárquicos não é fixada em fonte conferida (cores: verde Câmara, amarelo Assembleia Municipal, branco Freguesia). O presidente da Câmara é o primeiro da lista mais votada; não há voto separado para ele. As eleições regionais só existem nos Açores e na Madeira; os referendos podem ser nacionais, regionais ou locais. As europeias e as regionais não foram reconferidas em página oficial própria nesta pesquisa."
+}

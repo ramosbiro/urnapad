@@ -1,0 +1,187 @@
+{
+ "c": "DE",
+ "idiomas": [
+  "de"
+ ],
+ "tipos": [
+  {
+   "id": "bundestag",
+   "nome": {
+    "en": "Federal Parliament",
+    "de": "Bundestagswahl"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "erststimme",
+     "oficio": "camara",
+     "nome": {
+      "en": "Constituency candidate (first vote)",
+      "de": "Erststimme (Wahlkreis)"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "zweitstimme",
+     "oficio": "camara",
+     "nome": {
+      "en": "Party list (second vote)",
+      "de": "Zweitstimme (Landesliste)"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "landtag",
+   "nome": {
+    "en": "State Parliament",
+    "de": "Landtagswahl"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "landtag_erststimme",
+     "oficio": "assembleia",
+     "nome": {
+      "en": "Constituency candidate (first vote)",
+      "de": "Erststimme (Wahlkreis)"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "landtag_zweitstimme",
+     "oficio": "assembleia",
+     "nome": {
+      "en": "Party list (second vote)",
+      "de": "Zweitstimme (Landesliste)"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "kommunal",
+   "nome": {
+    "en": "Local",
+    "de": "Kommunalwahl"
+   },
+   "turnos": 2,
+   "cargos": [
+    {
+     "id": "landrat",
+     "oficio": "distrito",
+     "nome": {
+      "en": "District Administrator",
+      "de": "Landrat"
+     },
+     "voto": "nome",
+     "segundo": true
+    },
+    {
+     "id": "kreistag",
+     "oficio": "distrito",
+     "nome": {
+      "en": "District Council",
+      "de": "Kreistag"
+     },
+     "voto": "varios",
+     "max": 3
+    },
+    {
+     "id": "buergermeister",
+     "oficio": "prefeito",
+     "nome": {
+      "en": "Mayor",
+      "de": "Bürgermeister"
+     },
+     "voto": "nome",
+     "segundo": true
+    },
+    {
+     "id": "gemeinderat",
+     "oficio": "vereador",
+     "nome": {
+      "en": "Municipal Council",
+      "de": "Gemeinderat / Stadtrat"
+     },
+     "voto": "varios",
+     "max": 3
+    }
+   ]
+  },
+  {
+   "id": "europawahl",
+   "nome": {
+    "en": "European Parliament",
+    "de": "Europawahl"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "eu_parlament",
+     "oficio": "parlamento_europeu",
+     "nome": {
+      "en": "European Parliament",
+      "de": "Europäisches Parlament"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "volksentscheid",
+   "nome": {
+    "en": "State or local referendum",
+    "de": "Volksentscheid / Bürgerentscheid"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "volksentscheid",
+     "oficio": "referendo",
+     "nome": {
+      "en": "Referendum question",
+      "de": "Abstimmungsfrage"
+     },
+     "voto": "sim"
+    }
+   ]
+  }
+ ],
+ "varia": true,
+ "celular": "nao_definido",
+ "anotacao": "nao_definido",
+ "regra": "É proibido fotografar ou filmar na cabine e a mesa deve recusar quem for visto fazendo isso (§ 56 da Bundeswahlordnung); a norma não cita o simples porte do celular nem papel de anotação.",
+ "fontes": [
+  {
+   "o": "autoridade eleitoral",
+   "url": "https://www.bundeswahlleiterin.de/"
+  },
+  {
+   "o": "foto e filmagem na cabine: § 56 BWO",
+   "url": "https://www.gesetze-im-internet.de/bwo_1985/__56.html"
+  },
+  {
+   "o": "primeiro e segundo voto no Bundestag: § 4 BWahlG",
+   "url": "https://www.gesetze-im-internet.de/bwahlg/__4.html"
+  },
+  {
+   "o": "Europa: um voto em lista, § 2 EuWG",
+   "url": "https://www.gesetze-im-internet.de/euwg/__2.html"
+  },
+  {
+   "o": "eleições estaduais",
+   "url": "https://www.bundeswahlleiterin.de/service/landtagswahlen.html"
+  },
+  {
+   "o": "eleições locais: votos por estado, prefeito e Landrat (bpb, órgão federal)",
+   "url": "https://www.bpb.de/themen/politisches-system/wahlen-in-deutschland/335658/kommunalwahlen/"
+  },
+  {
+   "o": "orientação da Saxônia: sem foto na cabine",
+   "url": "https://wahlen.sachsen.de/download/Presse%20Bundestagswahl%202025/LWL-MI-07-2025.pdf"
+  }
+ ],
+ "duvidas": "Sem fonte oficial sobre levar papel nem sobre só consultar o celular na cabine. O § 56 BWO vale para eleições federais; estados e municípios têm norma própria parecida. Conselhos locais: 3 votos em Brandemburgo, Mecklemburgo-Pomerânia, Baixa Saxônia, Saxônia, Saxônia-Anhalt e Turíngia; 1 voto na Renânia do Norte-Vestfália e no Sarre; tantos votos quantas cadeiras em Baviera, Baden-Württemberg, Hesse e Renânia-Palatinado (máximo 3 por candidato). Nem todo estado usa dois votos no parlamento estadual, e o voto em Landrat, o segundo turno local e os conselhos de bairro variam por estado. A ordem dos cargos locais não é oficial. Não há referendo federal geral."
+}

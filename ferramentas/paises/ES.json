@@ -1,0 +1,151 @@
+{
+ "c": "ES",
+ "idiomas": [
+  "es"
+ ],
+ "tipos": [
+  {
+   "id": "generales",
+   "nome": {
+    "en": "General",
+    "es": "Elecciones Generales"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "congreso",
+     "oficio": "camara",
+     "nome": {
+      "en": "Congress of Deputies",
+      "es": "Congreso de los Diputados"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "senado",
+     "oficio": "senado",
+     "nome": {
+      "en": "Senate",
+      "es": "Senado"
+     },
+     "voto": "varios",
+     "max": 3
+    }
+   ]
+  },
+  {
+   "id": "autonomicas",
+   "nome": {
+    "en": "Regional",
+    "es": "Elecciones Autonómicas"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "parlamento_autonomico",
+     "oficio": "assembleia",
+     "nome": {
+      "en": "Regional Parliament",
+      "es": "Parlamento autonómico"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "municipales",
+   "nome": {
+    "en": "Municipal",
+    "es": "Elecciones Municipales"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "ayuntamiento",
+     "oficio": "vereador",
+     "nome": {
+      "en": "Town Council",
+      "es": "Concejales del Ayuntamiento"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "insulares",
+   "nome": {
+    "en": "Island (Canary and Balearic Islands)",
+    "es": "Cabildos y Consejos Insulares"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "consejo_insular",
+     "oficio": "distrito",
+     "nome": {
+      "en": "Island Council",
+      "es": "Cabildo o Consejo Insular"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "europeas",
+   "nome": {
+    "en": "European Parliament",
+    "es": "Elecciones Europeas"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "parlamento_europeo",
+     "oficio": "parlamento_europeu",
+     "nome": {
+      "en": "European Parliament",
+      "es": "Parlamento Europeo"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "referendum",
+   "nome": {
+    "en": "Referendum",
+    "es": "Referéndum"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "referendum",
+     "oficio": "referendo",
+     "nome": {
+      "en": "Referendum question",
+      "es": "Pregunta del referéndum"
+     },
+     "voto": "sim"
+    }
+   ]
+  }
+ ],
+ "varia": true,
+ "celular": "nao_definido",
+ "anotacao": "nao_definido",
+ "regra": "A LOREG garante o voto secreto e deixa a passagem pela cabine a critério do eleitor, sem falar de celular nem de papel; a Junta Electoral Central (Acuerdo 211/2024) só trata de gravações no local de votação, que particulares não podem divulgar.",
+ "fontes": [
+  {
+   "o": "autoridade eleitoral",
+   "url": "https://www.juntaelectoralcentral.es/"
+  },
+  {
+   "o": "cargos e forma de voto: LOREG consolidada (arts. 81, 86, 166 e 184)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672"
+  },
+  {
+   "o": "gravação de imagens no local de votação: JEC, Acuerdo 211/2024",
+   "url": "https://www.juntaelectoralcentral.es/cs/jec/doctrina/acuerdos?anyosesion=2024&idacuerdoinstruccion=132467&idsesion=1079&template=Doctrina/JEC_Detalle"
+  }
+ ],
+ "duvidas": "Nenhuma fonte oficial achada proíbe ou autoriza expressamente celular ou anotação na cabine. O site da JEC recusou a leitura automática: o Acuerdo 211/2024 foi visto só no resumo da busca. Senado: até 3 nomes nas províncias, 2 em Gran Canaria, Mallorca, Tenerife, Ceuta e Melilla, 1 nas demais ilhas. Municípios pequenos têm lista aberta (até 2 nomes com até 100 moradores, até 4 entre 101 e 250) e há Concejo Abierto. Nas Canárias a eleição regional usa duas cédulas (ilha e autonômica; visto só em imprensa). No País Basco elegem-se também as Juntas Generales. Autonômicas, insulares e referendo não foram reconferidos em página oficial própria. Faltam os nomes em catalão, galego e basco."
+}

@@ -1,0 +1,128 @@
+{
+ "c": "DK",
+ "idiomas": [
+  "da"
+ ],
+ "tipos": [
+  {
+   "id": "parlamento",
+   "nome": {
+    "en": "Parliamentary election",
+    "da": "Folketingsvalg"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "deputado",
+     "oficio": "camara",
+     "nome": {
+      "en": "Member of the Folketing",
+      "da": "Folketingsmedlem"
+     },
+     "voto": "lista",
+     "max": 1
+    }
+   ]
+  },
+  {
+   "id": "local",
+   "nome": {
+    "en": "Municipal and regional elections",
+    "da": "Kommunale og regionale valg"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "municipio",
+     "oficio": "vereador",
+     "nome": {
+      "en": "Municipal council",
+      "da": "Kommunalbestyrelsen"
+     },
+     "voto": "lista",
+     "max": 1
+    },
+    {
+     "id": "regiao",
+     "oficio": "assembleia",
+     "nome": {
+      "en": "Regional council",
+      "da": "Regionsrådet"
+     },
+     "voto": "lista",
+     "max": 1
+    }
+   ]
+  },
+  {
+   "id": "europeia",
+   "nome": {
+    "en": "European Parliament election",
+    "da": "Europa-Parlamentsvalg"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "eurodeputado",
+     "oficio": "parlamento_europeu",
+     "nome": {
+      "en": "Member of the European Parliament",
+      "da": "Medlem af Europa-Parlamentet"
+     },
+     "voto": "lista",
+     "max": 1
+    }
+   ]
+  },
+  {
+   "id": "referendo",
+   "nome": {
+    "en": "Referendum",
+    "da": "Folkeafstemning"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "pergunta",
+     "oficio": "referendo",
+     "nome": {
+      "en": "Referendum question",
+      "da": "Spørgsmål til folkeafstemning"
+     },
+     "voto": "sim"
+    }
+   ]
+  }
+ ],
+ "varia": false,
+ "celular": "nao_definido",
+ "anotacao": "nao_definido",
+ "regra": "Faz-se um único X por cédula, num partido ou num candidato; a orientação do ministério diz que não é permitido fotografar a cédula preenchida e publicar a imagem (a mesa só pode pedir que não o faça), sem regra sobre consultar celular ou papel na cabine.",
+ "fontes": [
+  {
+   "o": "autoridade eleitoral",
+   "url": "https://www.valg.im.dk/"
+  },
+  {
+   "o": "Folketing: orientação nº 10009 de 16/10/2025, voto e fotografia (7.7)",
+   "url": "https://www.valg.im.dk/Media/638962892995916852/Uofficiel%20trykvenlig%20version%20af%20vejledning%20om%20afholdelse%20af%20folketingsvalg.pdf"
+  },
+  {
+   "o": "município (cédula branca) e região (amarela): orientação 2025, um só X",
+   "url": "https://www.valg.im.dk/Media/638912780016013802/Uofficiel%20trykvenlig%20version%20af%20vejledning%20om%20afholdelse%20af%20kommunale%20og%20regionale%20valg%20tirsdag%20den%2018.%20november%202025.pdf"
+  },
+  {
+   "o": "Parlamento Europeu: orientação nº 9106 de 28/02/2024",
+   "url": "https://www.valg.im.dk/Media/638447994663922615/Uofficiel%20trykvenlig%20version%20af%20vejledning%20om%20afholdelse%20af%20Europa-Parlamentsvalg%20s%C3%B8ndag%20den%209.%20juni%202024.pdf"
+  },
+  {
+   "o": "como marcar o X; proibida foto da cédula marcada",
+   "url": "https://www.valg.im.dk/nyhedsarkiv/2015/jun/saadan-saetter-du-dit-kryds"
+  },
+  {
+   "o": "referendos",
+   "url": "https://www.valg.im.dk/valg/folkeafstemninger"
+  }
+ ],
+ "duvidas": "A orientação de 2025 trata celular ligado do eleitor no local de votação como algo que em geral não exige intervenção, mas no contexto de propaganda; não fala de consultar celular ou anotação na cabine. O X vai em um partido OU em um candidato, não nos dois. A ordem município e região não é fixada em norma encontrada. Ilhas Faroé e Groenlândia têm eleições próprias, não incluídas."
+}

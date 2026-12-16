@@ -1,0 +1,235 @@
+{
+ "c": "FR",
+ "idiomas": [
+  "fr"
+ ],
+ "tipos": [
+  {
+   "id": "presidentielle",
+   "nome": {
+    "en": "Presidential",
+    "fr": "Élection présidentielle"
+   },
+   "turnos": 2,
+   "cargos": [
+    {
+     "id": "president",
+     "oficio": "presidente",
+     "nome": {
+      "en": "President of the Republic",
+      "fr": "Président de la République"
+     },
+     "voto": "nome",
+     "segundo": true
+    }
+   ]
+  },
+  {
+   "id": "legislatives",
+   "nome": {
+    "en": "Parliamentary",
+    "fr": "Élections législatives"
+   },
+   "turnos": 2,
+   "cargos": [
+    {
+     "id": "depute",
+     "oficio": "camara",
+     "nome": {
+      "en": "Member of the National Assembly",
+      "fr": "Député"
+     },
+     "voto": "nome",
+     "segundo": true
+    }
+   ]
+  },
+  {
+   "id": "regionales",
+   "nome": {
+    "en": "Regional",
+    "fr": "Élections régionales"
+   },
+   "turnos": 2,
+   "cargos": [
+    {
+     "id": "conseil_regional",
+     "oficio": "assembleia",
+     "nome": {
+      "en": "Regional Council",
+      "fr": "Conseil régional"
+     },
+     "voto": "nome",
+     "segundo": true
+    }
+   ]
+  },
+  {
+   "id": "departementales",
+   "nome": {
+    "en": "Departmental",
+    "fr": "Élections départementales"
+   },
+   "turnos": 2,
+   "cargos": [
+    {
+     "id": "conseil_departemental",
+     "oficio": "distrito",
+     "nome": {
+      "en": "Departmental Council (pair)",
+      "fr": "Conseil départemental (binôme)"
+     },
+     "voto": "nome",
+     "segundo": true
+    }
+   ]
+  },
+  {
+   "id": "municipales",
+   "nome": {
+    "en": "Municipal",
+    "fr": "Élections municipales"
+   },
+   "turnos": 2,
+   "cargos": [
+    {
+     "id": "conseil_municipal",
+     "oficio": "vereador",
+     "nome": {
+      "en": "Municipal Council",
+      "fr": "Conseil municipal"
+     },
+     "voto": "nome",
+     "segundo": true
+    }
+   ]
+  },
+  {
+   "id": "municipales_plm",
+   "nome": {
+    "en": "Municipal (Paris, Lyon, Marseille)",
+    "fr": "Municipales (Paris, Lyon, Marseille)"
+   },
+   "turnos": 2,
+   "cargos": [
+    {
+     "id": "conseil_arrondissement",
+     "oficio": "distrito",
+     "nome": {
+      "en": "District Council",
+      "fr": "Conseil d'arrondissement"
+     },
+     "voto": "nome",
+     "segundo": true
+    },
+    {
+     "id": "conseil_ville",
+     "oficio": "vereador",
+     "nome": {
+      "en": "City Council",
+      "fr": "Conseil de Paris ou conseil municipal"
+     },
+     "voto": "nome",
+     "segundo": true
+    }
+   ]
+  },
+  {
+   "id": "metropolitaines_lyon",
+   "nome": {
+    "en": "Lyon Metropolitan",
+    "fr": "Élections métropolitaines de Lyon"
+   },
+   "turnos": 2,
+   "cargos": [
+    {
+     "id": "conseil_metropole",
+     "oficio": "distrito",
+     "nome": {
+      "en": "Lyon Metropolitan Council",
+      "fr": "Conseil de la Métropole de Lyon"
+     },
+     "voto": "nome",
+     "segundo": true
+    }
+   ]
+  },
+  {
+   "id": "europeennes",
+   "nome": {
+    "en": "European Parliament",
+    "fr": "Élections européennes"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "parlement_europeen",
+     "oficio": "parlamento_europeu",
+     "nome": {
+      "en": "European Parliament",
+      "fr": "Parlement européen"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "referendum",
+   "nome": {
+    "en": "Referendum",
+    "fr": "Référendum"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "referendum",
+     "oficio": "referendo",
+     "nome": {
+      "en": "Referendum question",
+      "fr": "Question du référendum"
+     },
+     "voto": "sim"
+    }
+   ]
+  }
+ ],
+ "varia": true,
+ "celular": "nao_definido",
+ "anotacao": "nao_definido",
+ "regra": "O eleitor pode levar de casa a cédula que recebeu pelo correio e tem de passar pela cabine; o governo diz que não se tira foto na cabine, e o presidente da mesa é quem regula fotos e celulares na sala.",
+ "fontes": [
+  {
+   "o": "autoridade eleitoral",
+   "url": "https://www.elections.interieur.gouv.fr/"
+  },
+  {
+   "o": "cédula trazida de casa e passagem pela cabine",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F16828?lang=fr"
+  },
+  {
+   "o": "cédula de casa ou impressa pelo eleitor; fotos dependem do presidente da mesa (circular de 16/01/2020)",
+   "url": "https://meurthe-et-moselle.gouv.fr/contenu/telechargement/31853/241836/file/Circulaire%20du%2016%20janvier%202020.pdf"
+  },
+  {
+   "o": "sem foto na cabine (municipais 2026)",
+   "url": "https://www.info.gouv.fr/actualite/municipales-2026-comment-se-passe-un-vote"
+  },
+  {
+   "o": "tipos de eleição e turnos",
+   "url": "https://www.elections.interieur.gouv.fr/scrutins"
+  },
+  {
+   "o": "lista em todos os municípios (lei de 21/05/2025)",
+   "url": "https://www.info.gouv.fr/actualite/municipales-2026-un-nouveau-mode-de-scrutin-dans-les-petites-communes"
+  },
+  {
+   "o": "duas cédulas em Paris (lei de 11/08/2025)",
+   "url": "https://mairie08.paris.fr/pages/tous-savoir-sur-les-elections-municipales-de-mars-2026-33570"
+  },
+  {
+   "o": "eleição metropolitana de Lyon 2026",
+   "url": "https://www.resultats-elections.interieur.gouv.fr/metropolitaines2026/ensemble_geographique/84/69M/index.html"
+  }
+ ],
+ "duvidas": "'Permitida' vem de a própria cédula poder ser levada de casa; não há frase oficial sobre um papel de anotações comum. O celular em si não é proibido por regra nacional achada, só a foto na cabine (o texto do info.gouv.fr foi visto no resumo da busca, o site recusou a leitura automática). Senador é eleição indireta e ficou fora. Em municípios de 1.000 habitantes ou mais a mesma cédula traz também os conselheiros comunitários. Em Lyon são três votações no mesmo dia (arrondissement, município e metrópole), número visto em imprensa; a ordem não foi confirmada. Córsega, Martinica, Guiana e outros territórios têm assembleia própria. A cédula do binômio departamental e a do referendo não foram reconferidas em página oficial."
+}

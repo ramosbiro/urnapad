@@ -1,0 +1,167 @@
+{
+ "c": "IT",
+ "idiomas": [
+  "it"
+ ],
+ "tipos": [
+  {
+   "id": "politiche",
+   "nome": {
+    "en": "Parliamentary",
+    "it": "Elezioni politiche"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "camera",
+     "oficio": "camara",
+     "nome": {
+      "en": "Chamber of Deputies",
+      "it": "Camera dei deputati"
+     },
+     "voto": "lista",
+     "max": 3
+    },
+    {
+     "id": "senato",
+     "oficio": "senado",
+     "nome": {
+      "en": "Senate of the Republic",
+      "it": "Senato della Repubblica"
+     },
+     "voto": "lista",
+     "max": 3
+    }
+   ]
+  },
+  {
+   "id": "regionali",
+   "nome": {
+    "en": "Regional",
+    "it": "Elezioni regionali"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "presidente_regione",
+     "oficio": "governador",
+     "nome": {
+      "en": "President of the Region",
+      "it": "Presidente della Regione"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "consiglio_regionale",
+     "oficio": "assembleia",
+     "nome": {
+      "en": "Regional Council",
+      "it": "Consiglio regionale"
+     },
+     "voto": "lista",
+     "max": 2
+    }
+   ]
+  },
+  {
+   "id": "comunali",
+   "nome": {
+    "en": "Municipal",
+    "it": "Elezioni comunali"
+   },
+   "turnos": 2,
+   "cargos": [
+    {
+     "id": "sindaco",
+     "oficio": "prefeito",
+     "nome": {
+      "en": "Mayor",
+      "it": "Sindaco"
+     },
+     "voto": "nome",
+     "segundo": true
+    },
+    {
+     "id": "consiglio_comunale",
+     "oficio": "vereador",
+     "nome": {
+      "en": "Municipal Council",
+      "it": "Consiglio comunale"
+     },
+     "voto": "lista",
+     "max": 2
+    }
+   ]
+  },
+  {
+   "id": "europee",
+   "nome": {
+    "en": "European Parliament",
+    "it": "Elezioni europee"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "parlamento_europeo",
+     "oficio": "parlamento_europeu",
+     "nome": {
+      "en": "European Parliament",
+      "it": "Parlamento europeo"
+     },
+     "voto": "lista",
+     "max": 3
+    }
+   ]
+  },
+  {
+   "id": "referendum",
+   "nome": {
+    "en": "Referendum",
+    "it": "Referendum"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "referendum",
+     "oficio": "referendo",
+     "nome": {
+      "en": "Referendum question",
+      "it": "Quesito referendario"
+     },
+     "voto": "sim"
+    }
+   ]
+  }
+ ],
+ "varia": true,
+ "celular": "proibido",
+ "anotacao": "nao_definido",
+ "regra": "É proibido entrar na cabine com celular ou outro aparelho que fotografe ou grave: o eleitor o entrega à mesa junto com o documento e o recebe de volta depois de votar (decreto-lei 49/2008); a lei não cita anotação em papel.",
+ "fontes": [
+  {
+   "o": "autoridade eleitoral",
+   "url": "https://dait.interno.gov.it/elezioni"
+  },
+  {
+   "o": "celular na cabine: D.L. 49/2008, art. 1 (convertido na L. 96/2008)",
+   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2008-04-01;49~art1"
+  },
+  {
+   "o": "Câmara: lei 180/2026, lista e até 3 preferências",
+   "url": "https://www.normattiva.it/eli/id/2026/10/23/26A05611/ORIGINAL"
+  },
+  {
+   "o": "Senado: lei 180/2026, art. 2, lista e até 3 preferências",
+   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2026-10-09;180~art2"
+  },
+  {
+   "o": "municipais: preferências e celular (FAQ 2026)",
+   "url": "https://www.comune.lecco.it/ocmultibinary/download/7536/163502/45/50c032a7691f419adfca85d312a4b7ca.pdf/file/faq-amministrative-2026.pdf"
+  },
+  {
+   "o": "europeias: até 3 preferências (Ministério do Interior)",
+   "url": "https://dait.interno.gov.it/documenti/pub-05-europee-ed.maggio-2024.pdf"
+  }
+ ],
+ "duvidas": "Sem regra oficial achada sobre levar papel com nomes. Lei eleitoral nova (180/2026, em vigor desde 24/10/2026): preferências marcadas no quadrado ao lado do nome, sem o cabeça de lista, e de sexos diferentes; ainda não usada em eleição geral; Vale de Aosta e Trentino-Alto Ádige têm colégios uninominais. Municipais: 1 preferência até 5.000 habitantes, 2 (homem e mulher) a partir daí; segundo turno de prefeito só acima de 15.000; um projeto para dispensá-lo com 40% (Senado, A.S. 1451) não aparece como aprovado. Regionais: o máximo de 2 preferências é o mais comum, mas depende da lei de cada região e não foi conferido uma a uma, nem o eventual segundo turno regional. Cidades grandes elegem também circunscrições ou municipi."
+}

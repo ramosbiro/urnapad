@@ -1,0 +1,116 @@
+{
+ "c": "NO",
+ "idiomas": [
+  "nb",
+  "nn"
+ ],
+ "tipos": [
+  {
+   "id": "parlamento",
+   "nome": {
+    "en": "Parliamentary election",
+    "nb": "Stortingsvalg",
+    "nn": "Stortingsval"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "deputado",
+     "oficio": "camara",
+     "nome": {
+      "en": "Member of the Storting",
+      "nb": "Stortingsrepresentant",
+      "nn": "Stortingsrepresentant"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "local",
+   "nome": {
+    "en": "Municipal and county elections",
+    "nb": "Kommunestyre- og fylkestingsvalg",
+    "nn": "Kommunestyre- og fylkestingsval"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "municipio",
+     "oficio": "vereador",
+     "nome": {
+      "en": "Municipal council",
+      "nb": "Kommunestyret",
+      "nn": "Kommunestyret"
+     },
+     "voto": "lista",
+     "max": 12
+    },
+    {
+     "id": "condado",
+     "oficio": "assembleia",
+     "nome": {
+      "en": "County council",
+      "nb": "Fylkestinget",
+      "nn": "Fylkestinget"
+     },
+     "voto": "lista",
+     "max": 12
+    }
+   ]
+  },
+  {
+   "id": "sametinget",
+   "nome": {
+    "en": "Sámi Parliament election",
+    "nb": "Sametingsvalg",
+    "nn": "Sametingsval"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "sametinget",
+     "oficio": "assembleia",
+     "nome": {
+      "en": "Member of the Sámi Parliament",
+      "nb": "Sametingsrepresentant",
+      "nn": "Sametingsrepresentant"
+     },
+     "voto": "lista",
+     "max": 5
+    }
+   ]
+  }
+ ],
+ "varia": true,
+ "celular": "nao_definido",
+ "anotacao": "nao_definido",
+ "regra": "A lei eleitoral (valgloven de 2023, § 6-9) exige escolher e dobrar a cédula resguardado e sem ser visto; nenhuma regra oficial encontrada permite ou proíbe celular ou anotação na cabine.",
+ "fontes": [
+  {
+   "o": "autoridade eleitoral",
+   "url": "https://www.valg.no/"
+  },
+  {
+   "o": "cargos, voto pessoal e sigilo: valgloven 2023, §§ 6-9 e 6-10",
+   "url": "https://lovdata.no/dokument/NL/lov/2023-06-16-62"
+  },
+  {
+   "o": "sem voto pessoal nem risco de nomes na eleição do Storting desde 2025 (portal do Valgdirektoratet)",
+   "url": "https://valgmedarbeiderportalen.valg.no/ordliste/personstemme/"
+  },
+  {
+   "o": "eleição do Sametinget: § 39, reordenar os primeiros nomes",
+   "url": "https://lovdata.no/dokument/SF/forskrift/2008-12-19-1480"
+  },
+  {
+   "o": "Oslo e conselhos de distrito municipal: regulamento de eleição direta",
+   "url": "https://lovdata.no/dokument/SF/forskrift/2003-01-03-8"
+  },
+  {
+   "o": "orientação do ministério sobre a votação (nada sobre celular)",
+   "url": "https://www.regjeringen.no/contentassets/8d1f4ff9bf284a49a0cfac328660b405/no/pdfs/h-2571-b_veileder-om-stemming.pdf"
+  }
+ ],
+ "duvidas": "Celular e anotação: nada encontrado em fonte oficial. Nas eleições municipal e de condado a lei não fixa máximo de votos pessoais dentro da lista; 12 é só um limite prático do app. Na municipal também se podem escrever nomes de outras listas (até 1/4 das cadeiras, no mínimo 5). No Sametinget a pessoa não dá X: renumera os 5 primeiros nomes (ou tantos quantas forem as cadeiras, se mais de 5). Em Oslo há eleição direta do bydelsutvalg junto com a municipal, não incluída como cargo; a eleição de condado em Oslo não foi conferida. Referendos não têm lei geral; forma da cédula não confirmada."
+}

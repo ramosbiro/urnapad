@@ -1,0 +1,181 @@
+{
+ "c": "CZ",
+ "idiomas": [
+  "cs"
+ ],
+ "tipos": [
+  {
+   "id": "camara",
+   "nome": {
+    "en": "Chamber of Deputies election",
+    "cs": "Volby do Poslanecké sněmovny"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "deputado",
+     "oficio": "camara",
+     "nome": {
+      "en": "Member of the Chamber of Deputies",
+      "cs": "Poslanec"
+     },
+     "voto": "lista",
+     "max": 4
+    }
+   ]
+  },
+  {
+   "id": "senado",
+   "nome": {
+    "en": "Senate election",
+    "cs": "Volby do Senátu"
+   },
+   "turnos": 2,
+   "cargos": [
+    {
+     "id": "senador",
+     "oficio": "senado",
+     "nome": {
+      "en": "Senator",
+      "cs": "Senátor"
+     },
+     "voto": "nome",
+     "segundo": true
+    }
+   ]
+  },
+  {
+   "id": "presidente",
+   "nome": {
+    "en": "Presidential election",
+    "cs": "Volba prezidenta republiky"
+   },
+   "turnos": 2,
+   "cargos": [
+    {
+     "id": "presidente",
+     "oficio": "presidente",
+     "nome": {
+      "en": "President of the Republic",
+      "cs": "Prezident republiky"
+     },
+     "voto": "nome",
+     "segundo": true
+    }
+   ]
+  },
+  {
+   "id": "regional",
+   "nome": {
+    "en": "Regional election",
+    "cs": "Volby do zastupitelstev krajů"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "regiao",
+     "oficio": "assembleia",
+     "nome": {
+      "en": "Regional assembly",
+      "cs": "Zastupitelstvo kraje"
+     },
+     "voto": "lista",
+     "max": 4
+    }
+   ]
+  },
+  {
+   "id": "municipal",
+   "nome": {
+    "en": "Municipal election",
+    "cs": "Volby do zastupitelstev obcí"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "municipio",
+     "oficio": "vereador",
+     "nome": {
+      "en": "Municipal council",
+      "cs": "Zastupitelstvo obce"
+     },
+     "voto": "varios",
+     "max": 25
+    },
+    {
+     "id": "distrito",
+     "oficio": "distrito",
+     "nome": {
+      "en": "City district council",
+      "cs": "Zastupitelstvo městské části či obvodu"
+     },
+     "voto": "varios",
+     "max": 25
+    }
+   ]
+  },
+  {
+   "id": "europeia",
+   "nome": {
+    "en": "European Parliament election",
+    "cs": "Volby do Evropského parlamentu"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "eurodeputado",
+     "oficio": "parlamento_europeu",
+     "nome": {
+      "en": "Member of the European Parliament",
+      "cs": "Poslanec Evropského parlamentu"
+     },
+     "voto": "lista",
+     "max": 2
+    }
+   ]
+  }
+ ],
+ "varia": true,
+ "celular": "nao_definido",
+ "anotacao": "nao_definido",
+ "regra": "O eleitor prepara a cédula sozinho no espaço reservado e a põe no envelope oficial (Lei 88/2024, em vigor desde 01/01/2026); a lei não menciona celular, fotografia nem anotação pessoal nesse espaço.",
+ "fontes": [
+  {
+   "o": "autoridade eleitoral",
+   "url": "https://volby.gov.cz/"
+  },
+  {
+   "o": "Câmara (até 4 preferências) e Senado (dois turnos): Lei 247/1995",
+   "url": "https://www.zakonyprolidi.cz/cs/1995-247"
+  },
+  {
+   "o": "presidente, dois turnos: Lei 275/2012",
+   "url": "https://www.zakonyprolidi.cz/cs/2012-275"
+  },
+  {
+   "o": "regiões, até 4 preferências: Lei 130/2000",
+   "url": "https://www.zakonyprolidi.cz/cs/2000-130"
+  },
+  {
+   "o": "municípios: X em partido e/ou candidatos, Lei 491/2001",
+   "url": "https://www.zakonyprolidi.cz/cs/2001-491"
+  },
+  {
+   "o": "Parlamento Europeu, até 2 preferências: Lei 62/2003",
+   "url": "https://www.zakonyprolidi.cz/cs/2003-62"
+  },
+  {
+   "o": "cabine e administração das eleições: Lei 88/2024",
+   "url": "https://www.zakonyprolidi.cz/cs/2024-88"
+  },
+  {
+   "o": "número de vereadores (5 a 55): Lei 128/2000",
+   "url": "https://www.zakonyprolidi.cz/cs/2000-128"
+  },
+  {
+   "o": "Praga e seus distritos, número de membros: Lei 131/2000",
+   "url": "https://www.zakonyprolidi.cz/cs/2000-131"
+  }
+ ],
+ "duvidas": "O site oficial do Ministério do Interior (mv.gov.cz) estava fora do ar por ataque cibernético; as leis foram lidas no portal privado zakonyprolidi.cz, que reproduz o texto oficial. Celular e anotação: nada encontrado. Na municipal o máximo real é o número de vereadores do município (5 a 55; Praga 55 a 70) e a pessoa pode, em vez disso ou junto, marcar um partido inteiro; 45 é o teto legal dos distritos de Praga (o dos distritos das demais cidades não foi conferido). O conselho de distrito só existe em Praga e em cidades estatutárias divididas. Praga não tem eleição regional separada (não conferido nesta pesquisa). Cédula dos referendos local e regional não conferida."
+}

@@ -1,0 +1,99 @@
+{
+ "c": "SE",
+ "idiomas": [
+  "sv"
+ ],
+ "tipos": [
+  {
+   "id": "geral",
+   "nome": {
+    "en": "General elections",
+    "sv": "Val till riksdag, region och kommun"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "riksdag",
+     "oficio": "camara",
+     "nome": {
+      "en": "Member of the Riksdag",
+      "sv": "Riksdagsledamot"
+     },
+     "voto": "lista",
+     "max": 1
+    },
+    {
+     "id": "regiao",
+     "oficio": "assembleia",
+     "nome": {
+      "en": "Regional councillor",
+      "sv": "Ledamot i regionfullmäktige"
+     },
+     "voto": "lista",
+     "max": 1
+    },
+    {
+     "id": "municipio",
+     "oficio": "vereador",
+     "nome": {
+      "en": "Municipal councillor",
+      "sv": "Ledamot i kommunfullmäktige"
+     },
+     "voto": "lista",
+     "max": 1
+    }
+   ]
+  },
+  {
+   "id": "europeia",
+   "nome": {
+    "en": "European Parliament election",
+    "sv": "Val till Europaparlamentet"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "eurodeputado",
+     "oficio": "parlamento_europeu",
+     "nome": {
+      "en": "Member of the European Parliament",
+      "sv": "Ledamot av Europaparlamentet"
+     },
+     "voto": "lista",
+     "max": 1
+    }
+   ]
+  }
+ ],
+ "varia": true,
+ "celular": "nao_definido",
+ "anotacao": "nao_definido",
+ "regra": "Vota-se numa cédula de partido, com no máximo um X em um candidato; a autoridade eleitoral diz que a lei não trata de fotografia ou filmagem no local de votação, que são aceitas se não perturbarem nem arriscarem o sigilo, e não há regra específica sobre celular ou papel atrás do biombo.",
+ "fontes": [
+  {
+   "o": "autoridade eleitoral",
+   "url": "https://www.val.se/"
+  },
+  {
+   "o": "cargos, cores das cédulas e voto pessoal (Valmyndigheten)",
+   "url": "https://www.val.se/det-svenska-valsystemet/sa-funkar-rostning-i-svenska-val/sa-funkar-valsedlar-och-personrostning"
+  },
+  {
+   "o": "só um nome pode ser marcado (Valmyndigheten, 31/08/2026)",
+   "url": "https://www.val.se/servicelankar/servicelankar/pressrum/nyheter--pressmeddelanden/nyheter-nya/2026-08-31-fem-tips-till-dig-som-rostar-for-forsta-gangen"
+  },
+  {
+   "o": "lei eleitoral (Vallag 2005:837)",
+   "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/vallag-2005837_sfs-2005-837/"
+  },
+  {
+   "o": "fotografia e filmagem no local de votação (posição VAL-889)",
+   "url": "https://valcentralen.val.se/download/18.2e80123618be0306a42729f/1703696588543/Vagledande-stallningstagande-om-besok-fotografering-och-filmning-pa-rastmottagningsstalle-och-vid-rostrakning.pdf"
+  },
+  {
+   "o": "referendos",
+   "url": "https://www.val.se/det-svenska-valsystemet/grunderna-i-det-svenska-valsystemet/folkomrostningar"
+  }
+ ],
+ "duvidas": "Nenhuma fonte oficial encontrada fala de consultar celular ou anotação atrás do biombo, nem de fotografar a própria cédula. A ordem dos cargos é a usual do site oficial (amarela, azul, branca), não uma ordem obrigatória. Em Gotland o município faz o papel de região, sem eleição regional (não conferido em fonte oficial nesta pesquisa). O referendo pode ter mais de duas opções. Eleição do Sametinget (só eleitores inscritos) não incluída."
+}

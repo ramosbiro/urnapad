@@ -1,0 +1,177 @@
+{
+ "c": "PL",
+ "idiomas": [
+  "pl"
+ ],
+ "tipos": [
+  {
+   "id": "parlamento",
+   "nome": {
+    "en": "Parliamentary election",
+    "pl": "Wybory do Sejmu i Senatu"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "sejm",
+     "oficio": "camara",
+     "nome": {
+      "en": "Member of the Sejm",
+      "pl": "Poseł na Sejm"
+     },
+     "voto": "lista",
+     "max": 1
+    },
+    {
+     "id": "senat",
+     "oficio": "senado",
+     "nome": {
+      "en": "Senator",
+      "pl": "Senator"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "presidente",
+   "nome": {
+    "en": "Presidential election",
+    "pl": "Wybory Prezydenta RP"
+   },
+   "turnos": 2,
+   "cargos": [
+    {
+     "id": "presidente",
+     "oficio": "presidente",
+     "nome": {
+      "en": "President of the Republic",
+      "pl": "Prezydent Rzeczypospolitej Polskiej"
+     },
+     "voto": "nome",
+     "segundo": true
+    }
+   ]
+  },
+  {
+   "id": "local",
+   "nome": {
+    "en": "Local elections",
+    "pl": "Wybory samorządowe"
+   },
+   "turnos": 2,
+   "cargos": [
+    {
+     "id": "gmina",
+     "oficio": "vereador",
+     "nome": {
+      "en": "Municipal councillor",
+      "pl": "Radny gminy"
+     },
+     "voto": "lista",
+     "max": 1
+    },
+    {
+     "id": "powiat",
+     "oficio": "distrito",
+     "nome": {
+      "en": "County councillor",
+      "pl": "Radny powiatu"
+     },
+     "voto": "lista",
+     "max": 1
+    },
+    {
+     "id": "sejmik",
+     "oficio": "assembleia",
+     "nome": {
+      "en": "Regional assembly member",
+      "pl": "Radny sejmiku województwa"
+     },
+     "voto": "lista",
+     "max": 1
+    },
+    {
+     "id": "prefeito",
+     "oficio": "prefeito",
+     "nome": {
+      "en": "Mayor",
+      "pl": "Wójt, burmistrz, prezydent miasta"
+     },
+     "voto": "nome",
+     "segundo": true
+    }
+   ]
+  },
+  {
+   "id": "europeia",
+   "nome": {
+    "en": "European Parliament election",
+    "pl": "Wybory do Parlamentu Europejskiego"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "eurodeputado",
+     "oficio": "parlamento_europeu",
+     "nome": {
+      "en": "Member of the European Parliament",
+      "pl": "Poseł do Parlamentu Europejskiego"
+     },
+     "voto": "lista",
+     "max": 1
+    }
+   ]
+  },
+  {
+   "id": "referendo",
+   "nome": {
+    "en": "Referendum",
+    "pl": "Referendum"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "pergunta",
+     "oficio": "referendo",
+     "nome": {
+      "en": "Referendum question",
+      "pl": "Pytanie referendalne"
+     },
+     "voto": "sim"
+    }
+   ]
+  }
+ ],
+ "varia": true,
+ "celular": "nao_definido",
+ "anotacao": "nao_definido",
+ "regra": "O X vai ao lado de um único candidato; a Comissão Eleitoral (PKW) diz que o Código Eleitoral não proíbe o eleitor de tirar fotos no local de votação se não ferir a ordem e o sigilo, mas o presidente da mesa pode proibir, e não há regra específica sobre celular ou papel na cabine.",
+ "fontes": [
+  {
+   "o": "autoridade eleitoral",
+   "url": "https://pkw.gov.pl/"
+  },
+  {
+   "o": "forma de voto em todos os cargos: Código Eleitoral, arts. 227, 267, 418, 439, 440, 459 e 473",
+   "url": "https://pkw.gov.pl/uploaded_files/1566220388_kodeks_wyborczy_-_2019_10_08.pdf"
+  },
+  {
+   "o": "locais 2024: cargos, ordem, votos válidos, fotos (diretrizes PKW 102/2024)",
+   "url": "https://pkw.gov.pl/uploaded_files/1709646771_wytyczne-obwodowe-samorzad.pdf"
+  },
+  {
+   "o": "presidente 2025: fotos no local de votação, ponto 72 (diretrizes PKW 165/2025)",
+   "url": "https://pkw.gov.pl/uploaded_files/1747324061_wytyczne-obwodowe-w-kraju-tekst-ujednolicony.pdf"
+  },
+  {
+   "o": "Sejm, Senado e referendo 2023 (diretrizes PKW 211/2023)",
+   "url": "https://www.kbw.gov.pl/uploaded_files/1697160916_wytyczne-dla-obwodowych-komisji-wyborczych-tekst-ujednolicony-kbw.pdf"
+  },
+  {
+   "o": "Parlamento Europeu 2024 (diretrizes PKW 262/2024)",
+   "url": "https://pe2024.pkw.gov.pl/pe2024/statics/PKW_UCHWALY/uploaded_files/1715407466_wytyczne-dla-obwodowych-komisji-wyborczych-parlament-europejski.pdf"
+  }
+ ],
+ "duvidas": "Celular e anotação na cabine: nada específico encontrado. O texto do Código consultado é a versão de 2019 no site da PKW; a forma de voto local foi conferida com as diretrizes de 2024. Nas listas o X é obrigatório junto a um candidato. Em município de até 20 mil habitantes vota-se em um candidato, sem lista. Cidades com status de powiat não elegem conselho de powiat; Varsóvia elege também conselho de distrito. A ordem dos cargos locais é a da apuração da PKW, não de entrega das cédulas. O referendo pode trazer várias perguntas."
+}

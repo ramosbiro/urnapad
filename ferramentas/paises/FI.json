@@ -1,0 +1,173 @@
+{
+ "c": "FI",
+ "idiomas": [
+  "fi",
+  "sv"
+ ],
+ "tipos": [
+  {
+   "id": "parlamento",
+   "nome": {
+    "en": "Parliamentary election",
+    "fi": "Eduskuntavaalit",
+    "sv": "Riksdagsval"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "deputado",
+     "oficio": "camara",
+     "nome": {
+      "en": "Member of Parliament",
+      "fi": "Kansanedustaja",
+      "sv": "Riksdagsledamot"
+     },
+     "voto": "num",
+     "digitos": 3
+    }
+   ]
+  },
+  {
+   "id": "presidente",
+   "nome": {
+    "en": "Presidential election",
+    "fi": "Presidentinvaali",
+    "sv": "Presidentval"
+   },
+   "turnos": 2,
+   "cargos": [
+    {
+     "id": "presidente",
+     "oficio": "presidente",
+     "nome": {
+      "en": "President of the Republic",
+      "fi": "Tasavallan presidentti",
+      "sv": "Republikens president"
+     },
+     "voto": "num",
+     "digitos": 2,
+     "segundo": true
+    }
+   ]
+  },
+  {
+   "id": "condado_municipal",
+   "nome": {
+    "en": "County and municipal elections",
+    "fi": "Alue- ja kuntavaalit",
+    "sv": "Välfärdsområdes- och kommunalval"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "condado",
+     "oficio": "assembleia",
+     "nome": {
+      "en": "County councillor",
+      "fi": "Aluevaltuutettu",
+      "sv": "Välfärdsområdesfullmäktigeledamot"
+     },
+     "voto": "num",
+     "digitos": 4
+    },
+    {
+     "id": "vereador",
+     "oficio": "vereador",
+     "nome": {
+      "en": "Municipal councillor",
+      "fi": "Kunnanvaltuutettu",
+      "sv": "Kommunfullmäktigeledamot"
+     },
+     "voto": "num",
+     "digitos": 4
+    }
+   ]
+  },
+  {
+   "id": "europeia",
+   "nome": {
+    "en": "European Parliament election",
+    "fi": "Europarlamenttivaalit",
+    "sv": "Europaparlamentsval"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "eurodeputado",
+     "oficio": "parlamento_europeu",
+     "nome": {
+      "en": "Member of the European Parliament",
+      "fi": "Euroopan parlamentin jäsen",
+      "sv": "Ledamot av Europaparlamentet"
+     },
+     "voto": "num",
+     "digitos": 3
+    }
+   ]
+  },
+  {
+   "id": "aland",
+   "nome": {
+    "en": "Åland elections",
+    "fi": "Ahvenanmaan vaalit",
+    "sv": "Lagtingsval och kommunalval på Åland"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "lagting",
+     "oficio": "assembleia",
+     "nome": {
+      "en": "Member of the Åland Parliament",
+      "fi": "Maakuntapäivien jäsen",
+      "sv": "Lagtingsledamot"
+     },
+     "voto": "num",
+     "digitos": 3
+    },
+    {
+     "id": "vereador_aland",
+     "oficio": "vereador",
+     "nome": {
+      "en": "Municipal councillor",
+      "fi": "Kunnanvaltuutettu",
+      "sv": "Kommunfullmäktigeledamot"
+     },
+     "voto": "num",
+     "digitos": 3
+    }
+   ]
+  }
+ ],
+ "varia": true,
+ "celular": "nao_definido",
+ "anotacao": "nao_definido",
+ "regra": "Escreve-se só o número do candidato na cédula; a instrução do Ministério da Justiça diz que fotografar ou filmar dentro da cabine não é permitido, sem proibir em si o celular ou a anotação em papel. A lista oficial de candidatos com os números fica afixada na cabine.",
+ "fontes": [
+  {
+   "o": "autoridade eleitoral",
+   "url": "https://vaalit.fi/"
+  },
+  {
+   "o": "condado e município: número do candidato, ordem das listas na cabine, proibição de fotografar na cabine (Ministério da Justiça, instrução 2025 às mesas, cópia no site do município)",
+   "url": "https://korsholm.fi/wp-content/uploads/2025/01/Vaaliohje-Vaalilautakunnan-tehtavat.pdf"
+  },
+  {
+   "o": "presidente: número do candidato e segundo turno (guia oficial 2024)",
+   "url": "https://vaalit.fi/documents/5430845/0/Presidentinvaali+2024+selkoesite+FI.pdf/3caad99e-d121-9268-7491-079a7f57d0c7/Presidentinvaali+2024+selkoesite+FI.pdf?t=1698652235376"
+  },
+  {
+   "o": "parlamento: instrução às mesas 2023, mesma regra da cabine",
+   "url": "https://vaalit.fi/documents/5430845/149444461/Vaalilautakunnan+teht%C3%A4v%C3%A4t.pdf/7b2b5502-b492-b706-0fa2-736dc599f8e2?t=1675857892770"
+  },
+  {
+   "o": "regra geral: voto no número do candidato (Prefeitura de Helsinque)",
+   "url": "https://www.hel.fi/en/decision-making/get-involved/elections-and-voting/key-principles-of-elections"
+  },
+  {
+   "o": "Åland: número do candidato, cédulas separadas",
+   "url": "https://www.val.ax/sites/default/files/attachments/page/Engelska_1.pdf"
+  }
+ ],
+ "duvidas": "Nenhuma fonte oficial encontrada diz se a pessoa pode consultar o celular ou um papel próprio na cabine (só a fotografia está vedada). O site vaalit.fi recusou a leitura direta: as instruções de presidente e parlamento foram vistas só pelo resumo da busca. 'digitos' é estimativa: em 2025 os números municipais começaram em 2 e os de condado em 2002 (4 algarismos); para parlamento, europeia e Åland supõe-se até 3, e presidente até 2. Helsinque não vota para condado e Åland tem eleições próprias. Forma da cédula do referendo consultivo não confirmada (pode ter mais de duas opções). Parlamento Sámi não incluído."
+}
