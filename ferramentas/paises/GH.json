@@ -1,0 +1,83 @@
+{
+ "c": "GH",
+ "idiomas": [
+  "en"
+ ],
+ "tipos": [
+  {
+   "id": "general",
+   "nome": {
+    "en": "Presidential and parliamentary"
+   },
+   "turnos": 2,
+   "cargos": [
+    {
+     "id": "president",
+     "oficio": "presidente",
+     "nome": {
+      "en": "President"
+     },
+     "voto": "nome",
+     "segundo": true
+    },
+    {
+     "id": "mp",
+     "oficio": "camara",
+     "nome": {
+      "en": "Member of Parliament"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "district",
+   "nome": {
+    "en": "District level elections"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "assembly_member",
+     "oficio": "vereador",
+     "nome": {
+      "en": "District Assembly member"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "unit_committee",
+     "oficio": "distrito",
+     "nome": {
+      "en": "Unit Committee members"
+     },
+     "voto": "varios",
+     "max": 5
+    }
+   ]
+  }
+ ],
+ "varia": false,
+ "celular": "nao_definido",
+ "anotacao": "nao_definido",
+ "regra": "A comissão eleitoral orienta marcar com o polegar, na cabine, ao lado do candidato; não foi achado texto oficial em vigor sobre celular ou papel com anotações na cabine.",
+ "fontes": [
+  {
+   "o": "autoridade eleitoral: Electoral Commission (página inicial)",
+   "url": "https://ec.gov.gh/"
+  },
+  {
+   "o": "como votar: cédula presidencial primeiro, depois a parlamentar",
+   "url": "https://ec.gov.gh/?p=135"
+  },
+  {
+   "o": "sistema eleitoral, segundo turno presidencial e eleições distritais",
+   "url": "https://ec.gov.gh/electoral-system/"
+  },
+  {
+   "o": "um candidato na assembleia distrital e até cinco no comitê de unidade",
+   "url": "https://ec.gov.gh/election-language/"
+  }
+ ],
+ "duvidas": "A proibição de celular na cabine aparece só em notícias sobre a comissão, não em texto oficial localizado; o regulamento em vigor (C.I. 127) não foi lido. A imprensa descreve a cédula do comitê de unidade entregue antes da cédula da assembleia; a ordem aqui é a da página da comissão. Os chefes executivos distritais não são eleitos por voto direto. Há referendo previsto, mas a forma da cédula não foi confirmada."
+}

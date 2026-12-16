@@ -1,0 +1,146 @@
+{
+ "c": "TL",
+ "idiomas": [
+  "pt"
+ ],
+ "tipos": [
+  {
+   "id": "presidencial",
+   "nome": {
+    "en": "Presidential",
+    "pt": "Eleição do Presidente da República"
+   },
+   "turnos": 2,
+   "cargos": [
+    {
+     "id": "presidente",
+     "oficio": "presidente",
+     "nome": {
+      "en": "President of the Republic",
+      "pt": "Presidente da República"
+     },
+     "voto": "nome",
+     "segundo": true
+    }
+   ]
+  },
+  {
+   "id": "parlamentar",
+   "nome": {
+    "en": "Parliamentary",
+    "pt": "Eleição do Parlamento Nacional"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "parlamento",
+     "oficio": "camara",
+     "nome": {
+      "en": "National Parliament",
+      "pt": "Parlamento Nacional"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "municipal",
+   "nome": {
+    "en": "Municipal",
+    "pt": "Eleições Municipais"
+   },
+   "turnos": 2,
+   "cargos": [
+    {
+     "id": "presidente_municipio",
+     "oficio": "prefeito",
+     "nome": {
+      "en": "Municipal President and Vice-President",
+      "pt": "Presidente e Vice do Município"
+     },
+     "voto": "nome",
+     "segundo": true
+    },
+    {
+     "id": "assembleia_municipal",
+     "oficio": "vereador",
+     "nome": {
+      "en": "Municipal Assembly",
+      "pt": "Assembleia Municipal"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "sucos",
+   "nome": {
+    "en": "Community leaders (sucos)",
+    "pt": "Eleição dos líderes comunitários"
+   },
+   "turnos": 2,
+   "cargos": [
+    {
+     "id": "delegados_aldeia",
+     "oficio": "distrito",
+     "nome": {
+      "en": "Aldeia delegates (woman and man)",
+      "pt": "Delegada e delegado da Aldeia"
+     },
+     "voto": "varios",
+     "max": 2
+    },
+    {
+     "id": "chefe_aldeia",
+     "oficio": "distrito",
+     "nome": {
+      "en": "Aldeia Chief",
+      "pt": "Chefe de Aldeia"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "chefe_suco",
+     "oficio": "distrito",
+     "nome": {
+      "en": "Suco Chief",
+      "pt": "Chefe de Suco"
+     },
+     "voto": "nome",
+     "segundo": true
+    }
+   ]
+  }
+ ],
+ "varia": false,
+ "celular": "proibido",
+ "anotacao": "nao_definido",
+ "regra": "O decreto da votação manda o eleitor entregar ao controlador da fila, à entrada da estação de voto, qualquer aparelho móvel que capte imagens, devolvido à saída; não foi achada regra sobre papel com anotações.",
+ "fontes": [
+  {
+   "o": "autoridade eleitoral: Comissão Nacional de Eleições (página inicial)",
+   "url": "https://cne.tl/pt/home"
+  },
+  {
+   "o": "entrega do aparelho e modo de votar (sinal ou furo no quadrado): Decreto do Governo n.º 7/2017, com a alteração de 2022, arts. 38 e 39 (tradução)",
+   "url": "https://www.laohamutuk.org/Justice/2022/PresElec/GovDec7-2017%20voting%2C%20counting%20and%20tabulation%20procedures%20as%20amended%202022En.pdf"
+  },
+  {
+   "o": "segunda volta presidencial e eleição do Parlamento: Constituição (tradução)",
+   "url": "https://www.constituteproject.org/constitution/East_Timor_2002"
+  },
+  {
+   "o": "eleições municipais: Lei n.º 22/2021, Lei Eleitoral Municipal",
+   "url": "https://mj.gov.tl/jornal/public/docs/2021/serie_1/SERIE_I_NO_44.pdf"
+  },
+  {
+   "o": "alterações de 2026 às leis do Parlamento e municipal: Lei n.º 7/2026",
+   "url": "https://www.mj.gov.tl/jornal/public/docs/2026/serie_1/SERIE_I_NO_21_A.pdf"
+  },
+  {
+   "o": "delegados, Chefe de Aldeia e Chefe de Suco: Lei n.º 9/2016, Lei dos Sucos",
+   "url": "https://estatal.gov.tl/wp-content/uploads/2020/08/Lei-n.%C2%BA-92016-de-8-de-Julho-Lei-dos-Sucos.pdf"
+  }
+ ],
+ "duvidas": "O decreto que manda entregar o aparelho foi lido para a eleição presidencial, em tradução inglesa não oficial; os das outras eleições não foram lidos. A lei municipal está em vigor e o Governo prevê as eleições para 2027, mas não se confirmou que alguma já tenha ocorrido, nem a ordem ou o número de boletins. A ordem nas eleições de suco segue a da lei. Não se confirmou se há nova votação para Chefe de Aldeia sem maioria. Os termos em tétum não foram conferidos em documento oficial. O portal da CNE não abriu na conferência. A forma do boletim de referendo não foi confirmada."
+}

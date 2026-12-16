@@ -1,0 +1,93 @@
+{
+ "c": "MZ",
+ "idiomas": [
+  "pt"
+ ],
+ "tipos": [
+  {
+   "id": "gerais",
+   "nome": {
+    "en": "General",
+    "pt": "Eleições Gerais"
+   },
+   "turnos": 2,
+   "cargos": [
+    {
+     "id": "presidente",
+     "oficio": "presidente",
+     "nome": {
+      "en": "President of the Republic",
+      "pt": "Presidente da República"
+     },
+     "voto": "nome",
+     "segundo": true
+    },
+    {
+     "id": "assembleia_republica",
+     "oficio": "camara",
+     "nome": {
+      "en": "Assembly of the Republic",
+      "pt": "Assembleia da República"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "assembleia_provincial",
+     "oficio": "assembleia",
+     "nome": {
+      "en": "Provincial Assembly and Governor",
+      "pt": "Assembleia Provincial e Governador"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "autarquicas",
+   "nome": {
+    "en": "Municipal",
+    "pt": "Eleições Autárquicas"
+   },
+   "turnos": 2,
+   "cargos": [
+    {
+     "id": "autarquia",
+     "oficio": "prefeito",
+     "nome": {
+      "en": "Municipal Assembly and Council President",
+      "pt": "Assembleia e Presidente do Conselho"
+     },
+     "voto": "nome",
+     "segundo": true
+    }
+   ]
+  }
+ ],
+ "varia": true,
+ "celular": "proibido",
+ "anotacao": "nao_definido",
+ "regra": "As leis das eleições gerais, provinciais e autárquicas proíbem expressamente usar telemóvel e máquina fotográfica nas cabines de votação; não foi achada regra sobre papel com anotações.",
+ "fontes": [
+  {
+   "o": "autoridade eleitoral: Comissão Nacional de Eleições (página inicial)",
+   "url": "https://www.cne.org.mz/"
+  },
+  {
+   "o": "Presidente e Assembleia da República, boletim e telemóvel: Lei n.º 2/2019, que republica a Lei n.º 8/2013 (arts. 60 e 67)",
+   "url": "https://www.cipmoz.org/wp-content/uploads/2023/eleicoes/3E)%20Lei%202_2019%20Altera%20republica%20Lei%208_2013.pdf"
+  },
+  {
+   "o": "Assembleia Provincial e Governador, boletim e telemóvel: Lei n.º 3/2019",
+   "url": "https://www.cipmoz.org/wp-content/uploads/2023/eleicoes/8E)%20Lei%203_2019%20Eleicoes%20Assembleia%20Provincial%20e%20Governo%20Provincia.pdf"
+  },
+  {
+   "o": "autarquias, boletim, segundo sufrágio e telemóvel: Lei n.º 7/2018",
+   "url": "https://www.cipmoz.org/wp-content/uploads/2023/eleicoes/12E)%20Lei%207_2018%20Eleicoes%20titulares%20Autarquais%20Locais.pdf"
+  },
+  {
+   "o": "segunda volta presidencial: Constituição (tradução)",
+   "url": "https://www.constituteproject.org/constitution/Mozambique_2007"
+  }
+ ],
+ "duvidas": "O Governador e o Presidente do Conselho Autárquico não têm voto à parte: são o cabeça de lista da lista mais votada; o segundo sufrágio autárquico serve só para o Presidente do Conselho. As leis de 2018 e 2019 foram lidas em cópias do Boletim da República; as alterações seguintes (Lei n.º 14/2018 e revisão de 2024) não foram lidas no texto oficial, nem se confirmou se houve outra em 2026. O portal da CNE não respondeu na conferência. A ordem dos boletins não foi confirmada. Na cidade de Maputo a votação provincial pode não existir (não conferido). A Constituição prevê referendo, mas a forma do boletim não foi confirmada."
+}

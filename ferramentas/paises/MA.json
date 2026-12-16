@@ -1,0 +1,59 @@
+{
+ "c": "MA",
+ "idiomas": [
+  "ar"
+ ],
+ "tipos": [
+  {
+   "id": "legislative",
+   "nome": {
+    "en": "House of Representatives",
+    "ar": "انتخابات مجلس النواب"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "liste_locale",
+     "oficio": "camara",
+     "nome": {
+      "en": "Local list",
+      "ar": "اللائحة المحلية"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "liste_regionale",
+     "oficio": "camara",
+     "nome": {
+      "en": "Regional list",
+      "ar": "اللائحة الجهوية"
+     },
+     "voto": "nome"
+    }
+   ]
+  }
+ ],
+ "varia": true,
+ "celular": "proibido",
+ "anotacao": "nao_definido",
+ "regra": "A lei orgânica da Câmara dos Representantes (art. 50, texto de 2025) proíbe entrar com telefone celular ou aparelho semelhante no local de votação, com apreensão do aparelho e pena de prisão e multa; não foi achada regra sobre papel com anotações.",
+ "fontes": [
+  {
+   "o": "autoridade eleitoral: portal das eleições do Ministério do Interior (página inicial)",
+   "url": "https://www.elections.ma/"
+  },
+  {
+   "o": "telefone no local de votação: Lei Orgânica n.º 53.25, art. 50 (Corte Constitucional)",
+   "url": "https://www.cour-constitutionnelle.ma/documents/Lois/LO_5325.pdf"
+  },
+  {
+   "o": "circunscrições locais e regionais, voto em lista sem preferência (portal do governo, 2026)",
+   "url": "https://maroc.ma/fr/actualites/mode-de-scrutin-un-gage-de-la-pleine-expression-des-choix-des-electeurs"
+  },
+  {
+   "o": "conselhos das regiões e das comunas por sufrágio universal direto: Constituição (tradução)",
+   "url": "https://www.constituteproject.org/constitution/Morocco_2011"
+  }
+ ],
+ "duvidas": "O portal eleitoral e o do Ministério da Justiça não abriram na conferência. A imprensa descreve uma cédula única para a Câmara, com espaço separado para as listas locais e as regionais; não foi lido o decreto n.º 2.11.605, que fixa como marcar cada parte. Nas comunas menores vota-se em candidato e nas maiores em lista, com regra própria para assentos de mulheres; a cédula comunal e regional não foi conferida em fonte oficial. O texto do art. 50 foi lido na lei modificativa, que abrevia parte do artigo e vale para a eleição da Câmara. O amazigue também é língua oficial, mas os termos não foram conferidos. A forma da cédula de referendo não foi confirmada."
+}

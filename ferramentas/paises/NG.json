@@ -1,0 +1,113 @@
+{
+ "c": "NG",
+ "idiomas": [
+  "en"
+ ],
+ "tipos": [
+  {
+   "id": "national",
+   "nome": {
+    "en": "Presidential and National Assembly"
+   },
+   "turnos": 2,
+   "cargos": [
+    {
+     "id": "president",
+     "oficio": "presidente",
+     "nome": {
+      "en": "President"
+     },
+     "voto": "nome",
+     "segundo": true
+    },
+    {
+     "id": "senate",
+     "oficio": "senado",
+     "nome": {
+      "en": "Senate"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "house",
+     "oficio": "camara",
+     "nome": {
+      "en": "House of Representatives"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "state",
+   "nome": {
+    "en": "Governorship and State Assembly"
+   },
+   "turnos": 2,
+   "cargos": [
+    {
+     "id": "governor",
+     "oficio": "governador",
+     "nome": {
+      "en": "Governor"
+     },
+     "voto": "nome",
+     "segundo": true
+    },
+    {
+     "id": "state_assembly",
+     "oficio": "assembleia",
+     "nome": {
+      "en": "State House of Assembly"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "area_council",
+   "nome": {
+    "en": "FCT Area Council (Abuja)"
+   },
+   "turnos": 2,
+   "cargos": [
+    {
+     "id": "chairman",
+     "oficio": "prefeito",
+     "nome": {
+      "en": "Area Council Chairman"
+     },
+     "voto": "nome",
+     "segundo": true
+    },
+    {
+     "id": "councillor",
+     "oficio": "vereador",
+     "nome": {
+      "en": "Councillor"
+     },
+     "voto": "nome"
+    }
+   ]
+  }
+ ],
+ "varia": true,
+ "celular": "proibido",
+ "anotacao": "nao_definido",
+ "regra": "O regulamento da comissão eleitoral (INEC) de 2026 proíbe telefones e outros aparelhos que tirem fotos na cabine de votação; pode-se levar o telefone ao local, mas não à cabine. Não foi achada regra sobre papel com anotações.",
+ "fontes": [
+  {
+   "o": "autoridade eleitoral: Independent National Electoral Commission (página inicial)",
+   "url": "https://inecnigeria.org/"
+  },
+  {
+   "o": "cargos, voto com o polegar e telefone na cabine: Electoral Act 2026 e regulamento da INEC de 2026, cláusulas 19, 29 e 33 (edição PLAC)",
+   "url": "https://placng.org/i/wp-content/uploads/2026/12/Electoral-Act-2026-Including-INEC-Regulations-and-Guidelines-for-the-Conduct-of-Elections-2026.pdf"
+  },
+  {
+   "o": "segunda votação para Presidente e Governador: Constituição",
+   "url": "https://www.constituteproject.org/constitution/Nigeria_2011"
+  }
+ ],
+ "duvidas": "O arquivo do regulamento no portal da INEC não abriu na conferência; o texto foi lido na edição da organização PLAC. Alguns estados elegem o governador em data própria. Nos estados, os governos locais têm eleições organizadas pelas comissões estaduais, cujas cédulas não foram conferidas: o tipo municipal aqui vale só para o território da capital federal. A ordem das cédulas segue a dos formulários da INEC, não uma ordem legal."
+}

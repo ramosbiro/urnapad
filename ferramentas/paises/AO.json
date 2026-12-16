@@ -1,0 +1,46 @@
+{
+ "c": "AO",
+ "idiomas": [
+  "pt"
+ ],
+ "tipos": [
+  {
+   "id": "gerais",
+   "nome": {
+    "en": "General",
+    "pt": "Eleições Gerais"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "presidente_deputados",
+     "oficio": "presidente",
+     "nome": {
+      "en": "President and MPs (one list)",
+      "pt": "Presidente e deputados (mesma lista)"
+     },
+     "voto": "nome"
+    }
+   ]
+  }
+ ],
+ "varia": false,
+ "celular": "nao_definido",
+ "anotacao": "nao_definido",
+ "regra": "A lei manda marcar, na cabine, um X, uma cruz, um visto ou outro sinal claro no quadrado da candidatura; não foi achada regra oficial sobre telemóvel ou papel com anotações na cabine.",
+ "fontes": [
+  {
+   "o": "autoridade eleitoral: Comissão Nacional Eleitoral (página inicial)",
+   "url": "https://www.cne.ao/"
+  },
+  {
+   "o": "voto único, boletim e modo de votação: Lei n.º 36/11, arts. 16, 17, 21 e 111",
+   "url": "https://cne.ao/storage/legislations/CNE-Legisla%C3%A7%C3%A3o-561ebf28f6d7b4.pdf"
+  },
+  {
+   "o": "alteração de 2025 à lei das eleições gerais: Lei Orgânica n.º 3/25 (reprodução)",
+   "url": "https://angolex.com/paginas/leis/alteracao-da-lei-organica-sobre-as-eleicoes-gerais-3a-25a.html"
+  }
+ ],
+ "duvidas": "Há um só voto e um só boletim: o cabeça de lista da candidatura mais votada é eleito Presidente, e os deputados saem da mesma votação (círculo nacional e círculos provinciais). A alteração de 2025 foi lida numa reprodução não oficial e não muda os artigos do boletim nem do modo de votação. Autarquias e referendo estão previstos na Constituição, mas não foi confirmada lei em aplicação nem a forma do boletim; ficaram de fora."
+}

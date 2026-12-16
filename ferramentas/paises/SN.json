@@ -1,0 +1,106 @@
+{
+ "c": "SN",
+ "idiomas": [
+  "fr"
+ ],
+ "tipos": [
+  {
+   "id": "presidentielle",
+   "nome": {
+    "en": "Presidential",
+    "fr": "Élection présidentielle"
+   },
+   "turnos": 2,
+   "cargos": [
+    {
+     "id": "president",
+     "oficio": "presidente",
+     "nome": {
+      "en": "President of the Republic",
+      "fr": "Président de la République"
+     },
+     "voto": "nome",
+     "segundo": true
+    }
+   ]
+  },
+  {
+   "id": "legislatives",
+   "nome": {
+    "en": "Parliamentary",
+    "fr": "Élections législatives"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "assemblee_nationale",
+     "oficio": "camara",
+     "nome": {
+      "en": "National Assembly",
+      "fr": "Assemblée nationale"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "territoriales",
+   "nome": {
+    "en": "Municipal and departmental",
+    "fr": "Élections municipales, départementales"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "conseil_municipal",
+     "oficio": "vereador",
+     "nome": {
+      "en": "Municipal Council (and Mayor)",
+      "fr": "Conseil municipal (et maire)"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "conseil_departemental",
+     "oficio": "distrito",
+     "nome": {
+      "en": "Departmental Council",
+      "fr": "Conseil départemental"
+     },
+     "voto": "nome"
+    }
+   ]
+  }
+ ],
+ "varia": true,
+ "celular": "nao_definido",
+ "anotacao": "nao_definido",
+ "regra": "O eleitor pega um envelope e as cédulas (ao menos cinco, se houver cinco ou mais listas), passa obrigatoriamente pela cabine e põe uma só cédula no envelope; não foi achada regra oficial sobre telefone ou papel com anotações.",
+ "fontes": [
+  {
+   "o": "autoridade eleitoral: Direction générale des Élections (página inicial)",
+   "url": "https://dge.sn/"
+  },
+  {
+   "o": "cédula em envelope, cabine e eleição dos conselhos: Código Eleitoral, Lei n.º 2021-35 (Journal officiel n.º 7442, art. L.78)",
+   "url": "https://www.vie-publique.sn/docs/334d654c-3429-45eb-a809-9ff5e6015257/JO-7442-du-24-juillet-2021.pdf"
+  },
+  {
+   "o": "votos municipal e departamental: guia da DGE para 23-01-2022",
+   "url": "https://dge.sn/wp-content/uploads/2024/09/Guide-pratique-pour-le-fonctionnement-et-lorganisation-dun-bureau-de-vote-elections-departemental-et-municipales-23-janvier-2022.pdf"
+  },
+  {
+   "o": "voto nas legislativas: guia da DGE para 17-11-2024",
+   "url": "https://dge.sn/wp-content/uploads/2024/11/OK-Guide-bureau-de-vote-legislatives-17-novembre-2024.pdf"
+  },
+  {
+   "o": "alteração de 2026 ao Código Eleitoral: Lei n.º 2026-10 (Journal officiel n.º 7908)",
+   "url": "https://www.vie-publique.sn/docs/de864502-49f7-4979-92d8-a871ec1009fb/JO-7908-du-15-mai-2026.pdf"
+  },
+  {
+   "o": "segundo turno presidencial: Constituição (tradução)",
+   "url": "https://www.constituteproject.org/constitution/Senegal_2016"
+  }
+ ],
+ "duvidas": "Um anteprojeto de 2026 prevê cédula única sem envelope; não foi achada a sua aprovação. O prefeito e o presidente do conselho departamental são o primeiro da lista mais votada, sem voto à parte. O guia de 2022 diz que se vota primeiro na municipal e depois na departamental, ou o contrário, e que em algumas cidades há um terceiro voto (Ville), não incluído aqui. A imprensa fala em possível adiamento das eleições territoriais de janeiro de 2027. A forma da cédula de referendo não foi confirmada."
+}

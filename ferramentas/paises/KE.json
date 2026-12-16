@@ -1,0 +1,101 @@
+{
+ "c": "KE",
+ "idiomas": [
+  "en",
+  "sw"
+ ],
+ "tipos": [
+  {
+   "id": "general",
+   "nome": {
+    "en": "General election",
+    "sw": "Uchaguzi Mkuu"
+   },
+   "turnos": 2,
+   "cargos": [
+    {
+     "id": "president",
+     "oficio": "presidente",
+     "nome": {
+      "en": "President",
+      "sw": "Rais"
+     },
+     "voto": "nome",
+     "segundo": true
+    },
+    {
+     "id": "national_assembly",
+     "oficio": "camara",
+     "nome": {
+      "en": "Member of the National Assembly",
+      "sw": "Mbunge"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "woman_rep",
+     "oficio": "camara",
+     "nome": {
+      "en": "County Woman Representative",
+      "sw": "Mwakilishi wa Wanawake"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "senator",
+     "oficio": "senado",
+     "nome": {
+      "en": "Senator",
+      "sw": "Seneta"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "governor",
+     "oficio": "governador",
+     "nome": {
+      "en": "County Governor",
+      "sw": "Gavana"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "mca",
+     "oficio": "assembleia",
+     "nome": {
+      "en": "Member of County Assembly",
+      "sw": "Mwakilishi wa Wadi"
+     },
+     "voto": "nome"
+    }
+   ]
+  }
+ ],
+ "varia": false,
+ "celular": "nao_definido",
+ "anotacao": "nao_definido",
+ "regra": "A comissão eleitoral (IEBC) afirma que ninguém pode fotografar cédulas na cabine e que registrar a cédula marcada, nos casos da lei, é crime; não foi achado texto oficial que proíba ter o celular na cabine nem regra sobre papel com anotações.",
+ "fontes": [
+  {
+   "o": "autoridade eleitoral: Independent Electoral and Boundaries Commission (página inicial)",
+   "url": "https://www.iebc.or.ke/"
+  },
+  {
+   "o": "seis cédulas, entrega conjunta e modo de marcar: Elections (General) Regulations, regras 68 a 70 (IEBC)",
+   "url": "https://www.iebc.or.ke/uploads/resources/902SFZiDqt.pdf"
+  },
+  {
+   "o": "modelos das cédulas: regulamento de 2017 (IEBC)",
+   "url": "https://www.iebc.or.ke/uploads/resources/nRFTg2jLF0.pdf"
+  },
+  {
+   "o": "foto da cédula na cabine: nota da IEBC de maio de 2026",
+   "url": "https://www.iebc.or.ke/uploads/resources/WC0dQS3TBV.pdf"
+  },
+  {
+   "o": "segunda votação presidencial: Constituição, art. 138",
+   "url": "https://www.constituteproject.org/constitution/Kenya_2010"
+  }
+ ],
+ "duvidas": "As seis cédulas são entregues ao mesmo tempo; a ordem aqui é a do regulamento, não uma ordem de marcação. A imprensa noticiou que a IEBC considera proibido o uso de celular no local de votação e estuda restrições para 2027, mas as notas oficiais lidas só falam de fotografar ou gravar a cédula. A lei (Elections Act, arts. 49 a 51) prevê referendo com pergunta de sim ou não, mas admite outras respostas, e o modelo da cédula não mostra sim e não; por isso o referendo ficou de fora. Os termos em suaíli não foram conferidos em documento oficial."
+}

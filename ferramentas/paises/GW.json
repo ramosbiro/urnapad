@@ -1,0 +1,70 @@
+{
+ "c": "GW",
+ "idiomas": [
+  "pt"
+ ],
+ "tipos": [
+  {
+   "id": "presidencial",
+   "nome": {
+    "en": "Presidential",
+    "pt": "Eleições Presidenciais"
+   },
+   "turnos": 2,
+   "cargos": [
+    {
+     "id": "presidente",
+     "oficio": "presidente",
+     "nome": {
+      "en": "President of the Republic",
+      "pt": "Presidente da República"
+     },
+     "voto": "nome",
+     "segundo": true
+    }
+   ]
+  },
+  {
+   "id": "legislativas",
+   "nome": {
+    "en": "Parliamentary",
+    "pt": "Eleições Legislativas"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "assembleia_nacional",
+     "oficio": "camara",
+     "nome": {
+      "en": "National Assembly",
+      "pt": "Assembleia Nacional"
+     },
+     "voto": "nome"
+    }
+   ]
+  }
+ ],
+ "varia": false,
+ "celular": "nao_definido",
+ "anotacao": "nao_definido",
+ "regra": "A lei eleitoral manda a mesa entregar um boletim e indicar a cabine, onde o eleitor assinala o quadro da sua escolha; não foi achada regra oficial sobre telemóvel ou papel com anotações.",
+ "fontes": [
+  {
+   "o": "autoridade eleitoral",
+   "url": "https://cne.gw/"
+  },
+  {
+   "o": "autoridade eleitoral: Comissão Nacional de Eleições (página inicial)",
+   "url": "http://cne.gw/"
+  },
+  {
+   "o": "boletins, modo de votação e duas voltas: legislação eleitoral publicada pela CNE (arts. 74, 101, 102 e 126)",
+   "url": "http://cne.gw/images/PDF/legislacaoeleitoal.pdf"
+  },
+  {
+   "o": "eleição do Presidente e dos deputados: Lei n.º 05/2026, Constituição (arts. 71, 72 e 90), Boletim Oficial de 24-02-2026",
+   "url": "https://faolex.fao.org/docs/pdf/gbs247821.pdf"
+  }
+ ],
+ "duvidas": "A lei eleitoral lida é a que está no portal da CNE; a revisão anunciada em 2026 não foi localizada, e o boletim pode mudar. A imprensa noticiou que as eleições previstas para dezembro de 2026 foram remarcadas para novembro de 2028; não se achou o decreto. O nome do parlamento segue a Constituição publicada em 2026 (na lei eleitoral: Assembleia Nacional Popular). As autarquias têm assembleia eleita por voto direto na Constituição, mas não foi confirmada a forma do boletim, nem a do referendo; ficaram de fora."
+}

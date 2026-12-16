@@ -1,0 +1,125 @@
+{
+ "c": "EG",
+ "idiomas": [
+  "ar"
+ ],
+ "tipos": [
+  {
+   "id": "presidential",
+   "nome": {
+    "en": "Presidential",
+    "ar": "الانتخابات الرئاسية"
+   },
+   "turnos": 2,
+   "cargos": [
+    {
+     "id": "president",
+     "oficio": "presidente",
+     "nome": {
+      "en": "President of the Republic",
+      "ar": "رئيس الجمهورية"
+     },
+     "voto": "nome",
+     "segundo": true
+    }
+   ]
+  },
+  {
+   "id": "house",
+   "nome": {
+    "en": "House of Representatives",
+    "ar": "انتخابات مجلس النواب"
+   },
+   "turnos": 2,
+   "cargos": [
+    {
+     "id": "house_individual",
+     "oficio": "camara",
+     "nome": {
+      "en": "House: individual candidates",
+      "ar": "مجلس النواب: النظام الفردي"
+     },
+     "voto": "varios",
+     "max": 4,
+     "segundo": true
+    },
+    {
+     "id": "house_list",
+     "oficio": "camara",
+     "nome": {
+      "en": "House: list",
+      "ar": "مجلس النواب: نظام القوائم"
+     },
+     "voto": "nome",
+     "segundo": true
+    }
+   ]
+  },
+  {
+   "id": "senate",
+   "nome": {
+    "en": "Senate",
+    "ar": "انتخابات مجلس الشيوخ"
+   },
+   "turnos": 2,
+   "cargos": [
+    {
+     "id": "senate_individual",
+     "oficio": "senado",
+     "nome": {
+      "en": "Senate: individual candidates",
+      "ar": "مجلس الشيوخ: النظام الفردي"
+     },
+     "voto": "varios",
+     "max": 10,
+     "segundo": true
+    },
+    {
+     "id": "senate_list",
+     "oficio": "senado",
+     "nome": {
+      "en": "Senate: list",
+      "ar": "مجلس الشيوخ: نظام القوائم"
+     },
+     "voto": "nome",
+     "segundo": true
+    }
+   ]
+  }
+ ],
+ "varia": true,
+ "celular": "nao_definido",
+ "anotacao": "nao_definido",
+ "regra": "Um guia de 2018 da autoridade eleitoral manda o presidente da mesa impedir que o eleitor fotografe a cédula com o celular; não foi achado texto oficial que proíba ter o aparelho na cabine nem regra sobre papel com anotações.",
+ "fontes": [
+  {
+   "o": "autoridade eleitoral: National Elections Authority (página inicial)",
+   "url": "https://www.elections.eg/"
+  },
+  {
+   "o": "Câmara: número obrigatório de candidatos e cédula separada para a lista, Lei n.º 46/2014, art. 22",
+   "url": "https://www.elections.eg/images/pdfs/laws/prlaman-46-2014.pdf"
+  },
+  {
+   "o": "Câmara: vagas por distrito (1 a 4), Lei n.º 174/2020 com as tabelas de 2025",
+   "url": "https://www.elections.eg/images/pdfs/laws/senate_2025/174-2020.pdf"
+  },
+  {
+   "o": "Senado: número obrigatório de candidatos, cédula separada e vagas por província (1 a 10) e segundo turno, Lei n.º 141/2020, arts. 23 e 24",
+   "url": "https://www.elections.eg/images/pdfs/laws/Senate-2020-141.pdf.pdf"
+  },
+  {
+   "o": "segundo turno na Câmara: Lei n.º 46/2014, art. 23 (tradução)",
+   "url": "https://eg.andersen.com/wp-content/uploads/2025/11/Law-No.-46-of-2014.pdf"
+  },
+  {
+   "o": "Presidente eleito por maioria absoluta: Constituição, art. 143 (tradução)",
+   "url": "https://www.constituteproject.org/constitution/Egypt_2019"
+  },
+  {
+   "o": "foto da cédula: guia da autoridade eleitoral, eleição presidencial de 2018",
+   "url": "https://www.elections.eg/images/pdfs/PE18_Election-Guidelines_en.pdf"
+  }
+ ],
+ "duvidas": "Nas cédulas de candidatos, o eleitor deve marcar exatamente o número de vagas do seu distrito: até 4 na Câmara e até 10 no Senado (Cairo); o limite aqui é o maior do país. A ordem das duas cédulas não foi confirmada. O segundo turno presidencial foi deduzido da maioria absoluta exigida pela Constituição, sem ler a lei presidencial. Os conselhos locais são eleitos por voto direto na Constituição, mas a forma da cédula não foi confirmada; ficaram de fora, assim como o referendo."
+}

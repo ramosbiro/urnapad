@@ -1,0 +1,121 @@
+{
+ "c": "CV",
+ "idiomas": [
+  "pt"
+ ],
+ "tipos": [
+  {
+   "id": "presidencial",
+   "nome": {
+    "en": "Presidential",
+    "pt": "Eleições Presidenciais"
+   },
+   "turnos": 2,
+   "cargos": [
+    {
+     "id": "presidente",
+     "oficio": "presidente",
+     "nome": {
+      "en": "President of the Republic",
+      "pt": "Presidente da República"
+     },
+     "voto": "nome",
+     "segundo": true
+    }
+   ]
+  },
+  {
+   "id": "legislativas",
+   "nome": {
+    "en": "Parliamentary",
+    "pt": "Eleições Legislativas"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "assembleia_nacional",
+     "oficio": "camara",
+     "nome": {
+      "en": "National Assembly",
+      "pt": "Assembleia Nacional"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "autarquicas",
+   "nome": {
+    "en": "Local",
+    "pt": "Eleições Autárquicas"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "assembleia_municipal",
+     "oficio": "vereador",
+     "nome": {
+      "en": "Municipal Assembly",
+      "pt": "Assembleia Municipal"
+     },
+     "voto": "nome"
+    },
+    {
+     "id": "camara_municipal",
+     "oficio": "prefeito",
+     "nome": {
+      "en": "Municipal Council (executive)",
+      "pt": "Câmara Municipal"
+     },
+     "voto": "nome"
+    }
+   ]
+  },
+  {
+   "id": "referendo",
+   "nome": {
+    "en": "Referendum",
+    "pt": "Referendo"
+   },
+   "turnos": 1,
+   "cargos": [
+    {
+     "id": "referendo",
+     "oficio": "referendo",
+     "nome": {
+      "en": "Referendum question",
+      "pt": "Pergunta do referendo"
+     },
+     "voto": "sim"
+    }
+   ]
+  }
+ ],
+ "varia": false,
+ "celular": "nao_definido",
+ "anotacao": "nao_definido",
+ "regra": "O Código Eleitoral manda o eleitor entrar sozinho na câmara de voto e marcar uma cruz no quadrado da candidatura; não foi achada regra oficial sobre telemóvel ou papel com anotações.",
+ "fontes": [
+  {
+   "o": "autoridade eleitoral: Comissão Nacional de Eleições (página inicial)",
+   "url": "https://cne.cv/"
+  },
+  {
+   "o": "eleições, duas voltas e dois boletins autárquicos: Guia do Cidadão Eleitor (CNE)",
+   "url": "https://cne.cv/wp-content/uploads/2020/04/guia_do_cidadao_Eleitoral.pdf"
+  },
+  {
+   "o": "modo de votação: Código Eleitoral, revisão de 2007 (Boletim Oficial)",
+   "url": "https://boe.incv.cv/Bulletins/Download/321"
+  },
+  {
+   "o": "modo de votação e segundo sufrágio: Código Eleitoral, alteração de 2010 (Boletim Oficial)",
+   "url": "https://boe.incv.cv/Bulletins/Download/212"
+  },
+  {
+   "o": "referendo com resposta sim ou não: Constituição (tradução)",
+   "url": "https://www.constituteproject.org/constitution/Cape_Verde_1992"
+  }
+ ],
+ "duvidas": "A ordem dos dois boletins autárquicos segue o guia da CNE, não uma ordem legal. O Presidente da Câmara é o primeiro da lista mais votada; não há voto separado. Não foi lido texto consolidado do Código Eleitoral posterior a 2010; a imprensa noticiou proposta de nova alteração, sem que se confirmasse a sua aprovação."
+}
