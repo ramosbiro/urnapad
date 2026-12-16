@@ -1,9 +1,9 @@
 {
   "nome": "Urnapad",
-  "versao": "3.0",
-  "codigo": 13,
+  "versao": "3.1",
+  "codigo": 14,
   "data": "16/12/2026",
-  "apk": "https://github.com/ramosbiro/urnapad/releases/download/v3.0/Urnapad-3.0.apk",
-  "sha256": "6cef0b457f6a688b29bf1de131f577c2aa622d842fb2e8bcc2b6fab78c673b50",
-  "tamanho": 3382641
+  "apk": "https://github.com/ramosbiro/urnapad/releases/download/v3.1/Urnapad-3.1.apk",
+  "sha256": "f44d8461e43514570f2adb2576e5aca7acbce1a9b61f1a93871e077979ecf346",
+  "tamanho": 3448213
 }
