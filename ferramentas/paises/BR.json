@@ -1,12 +1,136 @@
-{"c":"BR","idiomas":["pt"],"tipos":[
- {"id":"geral","nome":{"pt":"Geral","en":"General","es":"General"},"turnos":2,"cargos":[
-  {"id":"dep_fed","oficio":"camara","nome":{"pt":"Deputado Federal","en":"Federal Deputy","es":"Diputado federal"},"voto":"num","digitos":4},
-  {"id":"dep_est","oficio":"assembleia","nome":{"pt":"Deputado Estadual ou Distrital","en":"State or District Deputy","es":"Diputado estatal o distrital"},"voto":"num","digitos":5},
-  {"id":"sen_1","oficio":"senado","nome":{"pt":"Senador (1ª vaga)","en":"Senator (1st seat)","es":"Senador (1.ª plaza)"},"voto":"num","digitos":3},
-  {"id":"sen_2","oficio":"senado","nome":{"pt":"Senador (2ª vaga)","en":"Senator (2nd seat)","es":"Senador (2.ª plaza)"},"voto":"num","digitos":3},
-  {"id":"gov","oficio":"governador","nome":{"pt":"Governador","en":"Governor","es":"Gobernador"},"voto":"num","digitos":2,"segundo":true},
-  {"id":"pres","oficio":"presidente","nome":{"pt":"Presidente da República","en":"President","es":"Presidente"},"voto":"num","digitos":2,"segundo":true}]},
- {"id":"municipal","nome":{"pt":"Municipal","en":"Municipal","es":"Municipal"},"turnos":2,"cargos":[
-  {"id":"vereador","oficio":"vereador","nome":{"pt":"Vereador","en":"City Councilor","es":"Concejal"},"voto":"num","digitos":5},
-  {"id":"prefeito","oficio":"prefeito","nome":{"pt":"Prefeito","en":"Mayor","es":"Alcalde"},"voto":"num","digitos":2,"segundo":true}]}],
- "varia":false,"celular":"proibido","anotacao":"permitida","regra":"","fontes":[{"o":"ordem e cargos","url":"https://www.tse.jus.br/"}],"duvidas":""}
+{
+ "c": "BR",
+ "idiomas": [
+  "pt"
+ ],
+ "tipos": [
+  {
+   "id": "geral",
+   "nome": {
+    "pt": "Geral",
+    "en": "General",
+    "es": "General"
+   },
+   "turnos": 2,
+   "cargos": [
+    {
+     "id": "dep_fed",
+     "oficio": "camara",
+     "nome": {
+      "pt": "Deputado Federal",
+      "en": "Federal Deputy",
+      "es": "Diputado federal"
+     },
+     "voto": "num",
+     "digitos": 4
+    },
+    {
+     "id": "dep_est",
+     "oficio": "assembleia",
+     "nome": {
+      "pt": "Deputado Estadual ou Distrital",
+      "en": "State or District Deputy",
+      "es": "Diputado estatal o distrital"
+     },
+     "voto": "num",
+     "digitos": 5
+    },
+    {
+     "id": "sen_1",
+     "oficio": "senado",
+     "nome": {
+      "pt": "Senador (1ª vaga)",
+      "en": "Senator (1st seat)",
+      "es": "Senador (1.ª plaza)"
+     },
+     "voto": "num",
+     "digitos": 3
+    },
+    {
+     "id": "sen_2",
+     "oficio": "senado",
+     "nome": {
+      "pt": "Senador (2ª vaga)",
+      "en": "Senator (2nd seat)",
+      "es": "Senador (2.ª plaza)"
+     },
+     "voto": "num",
+     "digitos": 3
+    },
+    {
+     "id": "gov",
+     "oficio": "governador",
+     "nome": {
+      "pt": "Governador",
+      "en": "Governor",
+      "es": "Gobernador"
+     },
+     "voto": "num",
+     "digitos": 2,
+     "segundo": true
+    },
+    {
+     "id": "pres",
+     "oficio": "presidente",
+     "nome": {
+      "pt": "Presidente da República",
+      "en": "President",
+      "es": "Presidente"
+     },
+     "voto": "num",
+     "digitos": 2,
+     "segundo": true
+    }
+   ]
+  },
+  {
+   "id": "municipal",
+   "nome": {
+    "pt": "Municipal",
+    "en": "Municipal",
+    "es": "Municipal"
+   },
+   "turnos": 2,
+   "cargos": [
+    {
+     "id": "vereador",
+     "oficio": "vereador",
+     "nome": {
+      "pt": "Vereador",
+      "en": "City Councilor",
+      "es": "Concejal"
+     },
+     "voto": "num",
+     "digitos": 5
+    },
+    {
+     "id": "prefeito",
+     "oficio": "prefeito",
+     "nome": {
+      "pt": "Prefeito",
+      "en": "Mayor",
+      "es": "Alcalde"
+     },
+     "voto": "num",
+     "digitos": 2,
+     "segundo": true
+    }
+   ]
+  }
+ ],
+ "varia": false,
+ "celular": "proibido",
+ "anotacao": "permitida",
+ "regra": "Celular proibido na cabine, mesmo desligado; a cola impressa é permitida.",
+ "fontes": [
+  {
+   "o": "ordem, cargos e cola impressa",
+   "url": "https://www.tse.jus.br/comunicacao/noticias/2026/Setembro/manual-do-eleitor-veja-como-se-preparar-para-a-votacao"
+  },
+  {
+   "o": "celular na cabine",
+   "url": "https://www.tse.jus.br/comunicacao/noticias/2026/Outubro/faltam-3-dias-uso-de-celular-e-de-outros-dispositivos-eletronicos-e-proibido-na-cabine-de-votacao"
+  }
+ ],
+ "duvidas": ""
+}
